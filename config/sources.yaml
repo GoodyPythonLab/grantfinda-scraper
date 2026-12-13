@@ -1,0 +1,697 @@
+# Grant Finda sources. Edit this file to add, remove or switch off sources: no code changes needed.
+#
+# Every source has: name (unique), type, url, country (the app market, "NG" for now), scope, enabled.
+# Types: grantsgov | eu_portal | watchlist | rss | submissions
+# Watchlist pages may also set funder, opportunity_type, applicant_types, sectors and
+# eligible_countries: these are defaults used when the page text does not say otherwise.
+#
+# URLs were checked on 2026-12-13 (HTTP 200 and robots.txt allows GrantFindaBot) unless a note says otherwise.
+
+bot:
+  name: GrantFindaBot
+  version: "1.0"
+  # Used in the User-Agent. In GitHub Actions the real repository URL is detected automatically.
+  repo_url: https://github.com/GoodyPythonLab/grantfinda-scraper
+
+fetch:
+  delay_min_seconds: 1.5        # wait between two requests to the same host
+  delay_max_seconds: 2.0
+  timeout_seconds: 20
+  max_retries: 2
+  max_crawl_delay_seconds: 10   # robots.txt Crawl-delay is honoured up to this value
+
+limits:
+  max_pages_per_run: 120        # HTML pages (watchlist + aggregator articles) fetched per run
+  max_items_total: 2000
+  page_size: 300
+  closing_soon_days: 14
+  priority_deadline_days: 60    # deadlines within this window are listed first
+  stale_no_deadline_days: 90    # items without a deadline disappear after this many days unseen
+  state_forget_days: 180
+
+ai:
+  enabled: true
+  default_model: gemini-flash-latest   # overridden by the GEMINI_MODEL environment variable
+  max_calls_per_run: 40                # 4 runs a day x 40 = 160 calls, inside the free tier's daily limit
+  min_seconds_between_calls: 7         # about 8 requests per minute
+  max_input_chars: 12000
+
+# Extra domains treated as official when an organiser submission links to them.
+official_domains: []
+
+sources:
+  # ------------------------------------------------------------------ tier 1: official APIs
+  - name: Grants.gov
+    type: grantsgov
+    url: https://api.grants.gov/v1/api/search2
+    country: NG
+    scope: global
+    enabled: true
+    options:
+      rows_per_query: 50
+      max_items: 80
+      max_detail_requests: 40     # fetchOpportunity calls per run (only new or changed items)
+      stale_days: 365             # drop items with no close date that were posted over a year ago
+      queries:
+        - {keyword: "Nigeria"}
+        - {keyword: "Africa"}
+        - {keyword: "West Africa"}
+        - {keyword: "foreign organizations", eligibilities: "99|25"}
+        - {keyword: "international", eligibilities: "99"}
+        - {keyword: "developing countries", eligibilities: "99|25"}
+        - {agencies: "DOS-NGA"}   # U.S. Mission Nigeria
+
+  - name: EU Funding & Tenders
+    type: eu_portal
+    url: https://api.tech.ec.europa.eu/search-api/prod/rest/search
+    country: NG
+    scope: global
+    enabled: true
+    options:
+      types: ["1", "2", "8"]      # calls for proposals, topics, cascade funding
+      page_size: 50
+      max_pages_per_query: 2
+      max_items: 300
+      queries:
+        - "Africa"
+        - "Nigeria"
+        - "sub-Saharan"
+        - "low and middle income countries"
+        - "Global Gateway"
+        - "third countries"
+
+  # ------------------------------------------------------------------ tier 2: funder watchlist (Nigeria)
+  - name: Tony Elumelu Foundation – TEF Entrepreneurship Programme
+    type: watchlist
+    url: https://www.tonyelumelufoundation.org/tef-entrepreneurship-programme
+    funder: Tony Elumelu Foundation
+    opportunity_type: grant
+    applicant_types: [startup, sme]
+    eligible_countries: [ALL]
+    scope: africa
+    country: NG
+    enabled: true
+
+  - name: Bank of Industry
+    type: watchlist
+    url: https://www.boi.ng/
+    funder: Bank of Industry
+    opportunity_type: government_programme
+    applicant_types: [sme, startup]
+    eligible_countries: [NG]
+    scope: nigeria
+    country: NG
+    enabled: true
+
+  - name: SMEDAN
+    type: watchlist
+    url: https://smedan.gov.ng/
+    funder: Small and Medium Enterprises Development Agency of Nigeria (SMEDAN)
+    opportunity_type: government_programme
+    applicant_types: [sme, startup]
+    eligible_countries: [NG]
+    scope: nigeria
+    country: NG
+    enabled: true
+
+  - name: TETFund
+    type: watchlist
+    url: https://tetfund.gov.ng/
+    funder: Tertiary Education Trust Fund (TETFund)
+    opportunity_type: government_programme
+    applicant_types: [researcher]
+    sectors: [research, education]
+    eligible_countries: [NG]
+    scope: nigeria
+    country: NG
+    enabled: true
+
+  - name: Lagos State Employment Trust Fund (LSETF)
+    type: watchlist
+    url: https://lsetf.ng/
+    funder: Lagos State Employment Trust Fund
+    opportunity_type: government_programme
+    applicant_types: [sme, startup, individual]
+    eligible_countries: [NG]
+    scope: nigeria
+    country: NG
+    enabled: false     # page is rendered by JavaScript: no text without a browser
+
+  - name: NIRSAL
+    type: watchlist
+    url: https://nirsal.com/
+    funder: Nigeria Incentive-Based Risk Sharing System for Agricultural Lending (NIRSAL)
+    opportunity_type: government_programme
+    applicant_types: [sme, individual]
+    sectors: [agriculture]
+    eligible_countries: [NG]
+    scope: nigeria
+    country: NG
+    enabled: true
+
+  - name: Nigeria Startup Act portal
+    type: watchlist
+    url: https://startup.gov.ng/
+    funder: Federal Government of Nigeria (Nigeria Startup Act)
+    opportunity_type: government_programme
+    applicant_types: [startup]
+    sectors: [technology]
+    eligible_countries: [NG]
+    scope: nigeria
+    country: NG
+    enabled: true
+
+  - name: Federal Ministry of Communications, Innovation and Digital Economy
+    type: watchlist
+    url: https://fmcide.gov.ng/
+    funder: Federal Ministry of Communications, Innovation and Digital Economy
+    opportunity_type: government_programme
+    applicant_types: [startup, individual]
+    sectors: [technology]
+    eligible_countries: [NG]
+    scope: nigeria
+    country: NG
+    enabled: true
+
+  - name: FATE Foundation
+    type: watchlist
+    url: https://fatefoundation.org/
+    funder: FATE Foundation
+    opportunity_type: accelerator
+    applicant_types: [startup, sme]
+    eligible_countries: [NG]
+    scope: nigeria
+    country: NG
+    enabled: true
+
+  - name: Orange Corners Nigeria
+    type: watchlist
+    url: https://www.orangecorners.com/country/nigeria/
+    funder: Orange Corners (Netherlands Ministry of Foreign Affairs)
+    opportunity_type: accelerator
+    applicant_types: [startup, individual]
+    eligible_countries: [NG]
+    scope: nigeria
+    country: NG
+    enabled: true
+
+  - name: Ventures Platform
+    type: watchlist
+    url: https://www.venturesplatform.com/
+    funder: Ventures Platform
+    opportunity_type: equity_investment
+    funding_model: equity
+    applicant_types: [startup]
+    eligible_countries: [ALL]
+    scope: africa
+    country: NG
+    enabled: true
+
+  - name: Ashoka Nigeria
+    type: watchlist
+    url: https://www.ashoka.org/en-ng
+    funder: Ashoka
+    opportunity_type: fellowship
+    applicant_types: [individual, ngo]
+    sectors: [social_impact]
+    eligible_countries: [NG]
+    scope: nigeria
+    country: NG
+    enabled: true
+
+  # ------------------------------------------------------------------ tier 2: funder watchlist (Africa)
+  - name: Mastercard Foundation
+    type: watchlist
+    url: https://mastercardfdn.org/en/
+    funder: Mastercard Foundation
+    opportunity_type: grant
+    applicant_types: [individual, student, ngo]
+    sectors: [youth, education]
+    scope: africa
+    country: NG
+    enabled: true
+
+  - name: Google for Startups Accelerator Africa
+    type: watchlist
+    url: https://startup.google.com/programs/accelerator/africa/
+    funder: Google for Startups
+    opportunity_type: accelerator
+    funding_model: in_kind
+    applicant_types: [startup]
+    sectors: [technology]
+    scope: africa
+    country: NG
+    enabled: true
+
+  - name: Africa's Business Heroes
+    type: watchlist
+    url: https://africabusinessheroes.org/en/
+    funder: Jack Ma Foundation (Africa's Business Heroes)
+    opportunity_type: pitch_competition
+    applicant_types: [startup, sme]
+    scope: africa
+    country: NG
+    enabled: true
+
+  - name: Africa Prize for Engineering Innovation
+    type: watchlist
+    url: https://africaprize.raeng.org.uk/
+    funder: Royal Academy of Engineering
+    opportunity_type: prize
+    applicant_types: [startup, individual]
+    sectors: [technology]
+    scope: africa
+    country: NG
+    enabled: false     # page is rendered by JavaScript: no text without a browser
+
+  - name: African Women's Development Fund
+    type: watchlist
+    url: https://awdf.org/
+    funder: African Women's Development Fund
+    opportunity_type: grant
+    applicant_types: [ngo]
+    sectors: [women]
+    scope: africa
+    country: NG
+    enabled: true
+
+  - name: African Academy of Sciences
+    type: watchlist
+    url: https://www.aasciences.africa/
+    funder: African Academy of Sciences
+    opportunity_type: grant
+    applicant_types: [researcher]
+    sectors: [research]
+    scope: africa
+    country: NG
+    enabled: true
+
+  - name: Africa No Filter
+    type: watchlist
+    url: https://africanofilter.org/
+    funder: Africa No Filter
+    opportunity_type: grant
+    applicant_types: [creative, individual]
+    sectors: [media, creative_arts]
+    scope: africa
+    country: NG
+    enabled: true
+
+  - name: AECF (Africa Enterprise Challenge Fund)
+    type: watchlist
+    url: https://www.aecfafrica.org/
+    funder: Africa Enterprise Challenge Fund
+    opportunity_type: grant
+    applicant_types: [sme, startup]
+    scope: africa
+    country: NG
+    enabled: true
+
+  - name: African Culture Fund
+    type: watchlist
+    url: https://www.africanculturefund.net/
+    funder: African Culture Fund
+    opportunity_type: grant
+    applicant_types: [creative, ngo]
+    sectors: [creative_arts]
+    scope: africa
+    country: NG
+    enabled: true
+
+  - name: timbuktoo (UNDP Africa)
+    type: watchlist
+    url: https://timbuktoo.africa/
+    funder: UNDP timbuktoo
+    opportunity_type: accelerator
+    applicant_types: [startup]
+    scope: africa
+    country: NG
+    enabled: false     # page is rendered by JavaScript: no text without a browser
+
+  - name: AYuTe Africa Challenge
+    type: watchlist
+    url: https://ayute.africa/
+    funder: Heifer International
+    opportunity_type: prize
+    applicant_types: [startup, sme]
+    sectors: [agriculture, technology]
+    scope: africa
+    country: NG
+    enabled: true
+
+  - name: Obama Foundation Leaders Africa
+    type: watchlist
+    url: https://www.obama.org/programs/leaders/africa/
+    funder: Obama Foundation
+    opportunity_type: fellowship
+    applicant_types: [individual]
+    scope: africa
+    country: NG
+    enabled: true
+
+  - name: Mandela Washington Fellowship
+    type: watchlist
+    url: https://www.mandelawashingtonfellowship.org/
+    funder: U.S. Department of State (YALI)
+    opportunity_type: fellowship
+    applicant_types: [individual]
+    sectors: [youth]
+    scope: africa
+    country: NG
+    enabled: true
+
+  - name: Founders Factory Africa
+    type: watchlist
+    url: https://www.foundersfactory.africa/
+    funder: Founders Factory Africa
+    opportunity_type: accelerator
+    applicant_types: [startup]
+    scope: africa
+    country: NG
+    enabled: true
+
+  - name: Meltwater Entrepreneurial School of Technology (MEST)
+    type: watchlist
+    url: https://meltwater.org/
+    funder: MEST Africa
+    opportunity_type: accelerator
+    applicant_types: [startup, individual]
+    sectors: [technology]
+    scope: africa
+    country: NG
+    enabled: true
+
+  # ------------------------------------------------------------------ tier 2: funder watchlist (global, open to Nigerians)
+  - name: Hult Prize
+    type: watchlist
+    url: https://www.hultprize.org/
+    funder: Hult Prize Foundation
+    opportunity_type: prize
+    applicant_types: [student, startup]
+    eligible_countries: [ALL]
+    scope: global
+    country: NG
+    enabled: true
+
+  - name: Wellcome funding schemes
+    type: watchlist
+    url: https://wellcome.org/research-funding/schemes
+    funder: Wellcome
+    opportunity_type: grant
+    applicant_types: [researcher]
+    sectors: [health, research]
+    eligible_countries: [ALL]
+    scope: global
+    country: NG
+    enabled: true
+
+  - name: Grand Challenges Canada
+    type: watchlist
+    url: https://www.grandchallenges.ca/apply-for-funding/
+    funder: Grand Challenges Canada
+    opportunity_type: grant
+    applicant_types: [startup, ngo, researcher]
+    sectors: [health]
+    eligible_countries: [ALL]
+    scope: global
+    country: NG
+    enabled: true
+
+  - name: Gates Foundation Grand Challenges
+    type: watchlist
+    url: https://www.grandchallenges.org/
+    funder: Gates Foundation
+    opportunity_type: grant
+    applicant_types: [researcher, ngo, startup]
+    sectors: [health, research]
+    eligible_countries: [ALL]
+    scope: global
+    country: NG
+    enabled: true
+
+  - name: IDRC funding
+    type: watchlist
+    url: https://idrc-crdi.ca/en/funding
+    funder: International Development Research Centre (IDRC)
+    opportunity_type: grant
+    applicant_types: [researcher, ngo]
+    sectors: [research]
+    eligible_countries: [ALL]
+    scope: global
+    country: NG
+    enabled: true
+
+  - name: Global Innovation Fund
+    type: watchlist
+    url: https://www.globalinnovation.fund/apply-for-funding/
+    funder: Global Innovation Fund
+    opportunity_type: grant
+    funding_model: mixed
+    applicant_types: [startup, sme, ngo]
+    eligible_countries: [ALL]
+    scope: global
+    country: NG
+    enabled: true
+
+  - name: UNICEF Venture Fund
+    type: watchlist
+    url: https://www.unicef.org/innovation/venturefund
+    funder: UNICEF
+    opportunity_type: grant      # equity-free investment
+    funding_model: non_dilutive
+    applicant_types: [startup]
+    sectors: [technology]
+    eligible_countries: [ALL]
+    scope: global
+    country: NG
+    enabled: true
+
+  - name: GSMA Innovation Fund
+    type: watchlist
+    url: https://www.gsma.com/solutions-and-impact/connectivity-for-good/mobile-for-development/gsma-innovation-fund/
+    funder: GSMA
+    opportunity_type: grant
+    applicant_types: [startup, sme]
+    sectors: [technology]
+    eligible_countries: [ALL]
+    scope: global
+    country: NG
+    enabled: true
+
+  - name: WFP Innovation Accelerator
+    type: watchlist
+    url: https://innovation.wfp.org/apply
+    funder: World Food Programme
+    opportunity_type: accelerator
+    applicant_types: [startup, ngo]
+    sectors: [agriculture]
+    eligible_countries: [ALL]
+    scope: global
+    country: NG
+    enabled: true
+
+  - name: Echoing Green Fellowship
+    type: watchlist
+    url: https://echoinggreen.org/fellowship/
+    funder: Echoing Green
+    opportunity_type: fellowship
+    applicant_types: [individual, startup]
+    sectors: [social_impact]
+    eligible_countries: [ALL]
+    scope: global
+    country: NG
+    enabled: true
+
+  - name: Commonwealth Scholarship Commission
+    type: watchlist
+    url: https://cscuk.fcdo.gov.uk/scholarships/
+    funder: Commonwealth Scholarship Commission in the UK
+    opportunity_type: fellowship
+    applicant_types: [student, researcher]
+    sectors: [education]
+    scope: global
+    country: NG
+    enabled: true
+
+  - name: Chevening
+    type: watchlist
+    url: https://www.chevening.org/scholarships/
+    funder: UK Foreign, Commonwealth & Development Office (Chevening)
+    opportunity_type: fellowship
+    applicant_types: [student, individual]
+    sectors: [education]
+    scope: global
+    country: NG
+    enabled: true
+
+  - name: Prince Claus Fund
+    type: watchlist
+    url: https://princeclausfund.nl/
+    funder: Prince Claus Fund
+    opportunity_type: grant
+    applicant_types: [creative]
+    sectors: [creative_arts]
+    eligible_countries: [ALL]
+    scope: global
+    country: NG
+    enabled: true
+
+  - name: Catalyst Fund
+    type: watchlist
+    url: https://www.thecatalystfund.com/
+    funder: BFA Global (Catalyst Fund)
+    opportunity_type: accelerator
+    applicant_types: [startup]
+    sectors: [fintech, climate]
+    scope: africa
+    country: NG
+    enabled: true
+
+  - name: Seedstars programs
+    type: watchlist
+    url: https://www.seedstars.com/programs/
+    funder: Seedstars
+    opportunity_type: accelerator
+    applicant_types: [startup]
+    eligible_countries: [ALL]
+    scope: global
+    country: NG
+    enabled: true
+
+  - name: Y Combinator
+    type: watchlist
+    url: https://www.ycombinator.com/apply
+    funder: Y Combinator
+    opportunity_type: accelerator
+    funding_model: equity
+    applicant_types: [startup]
+    eligible_countries: [ALL]
+    scope: global
+    country: NG
+    enabled: true
+
+  - name: Mozilla Foundation
+    type: watchlist
+    url: https://www.mozillafoundation.org/en/
+    funder: Mozilla Foundation
+    opportunity_type: grant
+    applicant_types: [individual, ngo, researcher]
+    sectors: [technology]
+    eligible_countries: [ALL]
+    scope: global
+    country: NG
+    enabled: true
+
+  # ---- watchlist pages that could not be used on 2026-12-13 (kept for reference; enable when fixed)
+  - name: UNDP Nigeria
+    type: watchlist
+    url: https://www.undp.org/nigeria
+    funder: UNDP Nigeria
+    scope: nigeria
+    enabled: false     # HTTP 403 to bots (and robots.txt also 403)
+  - name: British Council Nigeria programmes
+    type: watchlist
+    url: https://www.britishcouncil.org.ng/programmes
+    funder: British Council
+    scope: nigeria
+    enabled: false     # HTTP 403
+  - name: U.S. Mission Nigeria grants
+    type: watchlist
+    url: https://ng.usembassy.gov/embassy/grants/
+    funder: U.S. Mission Nigeria
+    scope: nigeria
+    enabled: false     # HTTP 403; its grants are also published on Grants.gov (agency DOS-NGA), which is collected
+  - name: Anzisha Prize
+    type: watchlist
+    url: https://anzisha.org/
+    funder: African Leadership Academy
+    scope: africa
+    enabled: false     # HTTP 403
+  - name: Afreximbank CANEX
+    type: watchlist
+    url: https://www.afreximbank.com/canex/
+    funder: Afreximbank
+    scope: africa
+    enabled: false     # HTTP 403
+  - name: Development Bank of Nigeria
+    type: watchlist
+    url: https://www.devbankng.com/
+    funder: Development Bank of Nigeria
+    scope: nigeria
+    enabled: false     # robots.txt returns 403, so treated as disallowed
+  - name: NCDMB
+    type: watchlist
+    url: https://ncdmb.gov.ng/
+    funder: Nigerian Content Development and Monitoring Board
+    scope: nigeria
+    enabled: false     # robots.txt disallows the page
+  - name: NITDA
+    type: watchlist
+    url: https://nitda.gov.ng/
+    funder: National Information Technology Development Agency
+    scope: nigeria
+    enabled: false     # connection failed from the test machine
+  - name: African Development Bank calls
+    type: watchlist
+    url: https://www.afdb.org/en/calls-for-proposals
+    funder: African Development Bank
+    scope: africa
+    enabled: false     # HTTP 404: the AfDB has no stable public "calls" page; find the current URL before enabling
+  - name: Bank of Agriculture
+    type: watchlist
+    url: https://www.boanig.com/
+    funder: Bank of Agriculture
+    scope: nigeria
+    enabled: false     # connection timed out
+  - name: NEXIM Bank
+    type: watchlist
+    url: https://neximbank.com.ng/
+    funder: Nigerian Export-Import Bank
+    scope: nigeria
+    enabled: false     # HTTP 403
+
+  # ------------------------------------------------------------------ tier 3: aggregator RSS (discovery only)
+  # Only facts and our own summary are stored, and the funder's official page is looked up in each article.
+  - name: Opportunities for Africans
+    type: rss
+    url: https://www.opportunitiesforafricans.com/feed/
+    site: https://www.opportunitiesforafricans.com/
+    country: NG
+    scope: africa
+    enabled: true      # robots.txt allows; no terms of use published (privacy policy only)
+    options: {max_items: 15, fetch_articles: true}
+
+  - name: Opportunity Desk
+    type: rss
+    url: https://opportunitydesk.org/feed/
+    site: https://opportunitydesk.org/
+    country: NG
+    scope: global
+    enabled: true      # robots.txt allows; its disclaimer has no clause against automated access
+    options: {max_items: 15, fetch_articles: true}
+
+  - name: Opportunities For Youth
+    type: rss
+    url: https://www.opportunitiesforyouth.org/feed/
+    site: https://opportunitiesforyouth.org/
+    country: NG
+    scope: global
+    enabled: false     # terms page redirects to the homepage and the site runs a "Content is protected" copy-protection plugin
+    options: {max_items: 15, fetch_articles: true}
+
+  - name: FundsforNGOs
+    type: rss
+    url: https://www.fundsforngos.org/feed/
+    site: https://www.fundsforngos.org/
+    country: NG
+    scope: global
+    enabled: false     # premium (paid) content model; its terms pages return 403 to bots
+    options: {max_items: 15, fetch_articles: false}
+
+  # ------------------------------------------------------------------ tier 4: organiser submissions
+  - name: Organiser submissions
+    type: submissions
+    url: data/submissions.json
+    country: NG
+    scope: nigeria
+    enabled: true

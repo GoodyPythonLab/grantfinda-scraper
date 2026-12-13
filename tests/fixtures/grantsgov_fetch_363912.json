@@ -1,0 +1,88 @@
+{
+ "errorcode": 0,
+ "msg": "Webservice Succeeds",
+ "token": "REDACTED",
+ "data": {
+  "id": 363912,
+  "opportunityNumber": "DFOP0017890",
+  "opportunityTitle": "Advancing Global Health",
+  "owningAgencyCode": "DOS-GHSD",
+  "docType": "synopsis",
+  "synopsis": {
+   "opportunityId": 363912,
+   "version": 1,
+   "agencyCode": "DOS-GHSD",
+   "agencyName": "Bureau of Global Health Security and Diplomacy",
+   "agencyPhone": "771-204-0446",
+   "agencyDetails": {
+    "code": "GHSD",
+    "seed": "DOS-GHSD",
+    "agencyName": "Bureau of Global Health Security and Diplomacy",
+    "agencyCode": "DOS-GHSD",
+    "topAgencyCode": "DOS"
+   },
+   "topAgencyDetails": {
+    "code": "DOS",
+    "seed": "DOS",
+    "agencyName": "Department of State",
+    "agencyCode": "DOS",
+    "topAgencyCode": "DOS"
+   },
+   "agencyContactPhone": "771-204-0446",
+   "agencyContactName": "Bureau of Global Health Security and Diplomacy",
+   "agencyContactDesc": "GHSD-APS@state.gov",
+   "synopsisDesc": "The Department of State invites eligible applicants to advance the America First Global Health Strategy, which aims to save lives, strengthen health systems, enhance efficiency, foster self-reliance, and ensure U.S. investments benefit American safety, strength, and prosperity.  This Annual Program Statement (APS) establishes a supplemental framework through which the Department of State may identify and support projects that complement, extend, and/or fill identified gaps in the implementation of these bilateral MOUs.  Through specific Addenda, the Department will signal priorities and needs. This APS provides the standard application instructions for the submission of all Statements of Interest (SOIs) to these specific Addenda.  GHSD will collaborate with Embassies and other Department of State Bureaus and Offices to post specific funding opportunities through Addenda to this APS that address health challenges and priorities of importance.",
+   "responseDate": "Feb 14, 2027 12:00:00 AM EST",
+   "responseDateDesc": "",
+   "fundingDescLinkUrl": "https://mygrants.servicenowservices.com/mygrants?id=mygrants_form&table=x_g_usd4_d_grant_funding_opportunity&sys_id=ee02bff31b9f76d0e02962cae54bcb66&view=Default",
+   "fundingDescLinkDesc": "Link to Opportunity in MyGrants",
+   "postingDate": "Sep 21, 2026 12:00:00 AM EDT",
+   "costSharing": false,
+   "numberOfAwards": "100",
+   "estimatedFunding": "2147483647",
+   "estimatedFundingFormatted": "2,147,483,647",
+   "awardCeiling": "250000000",
+   "awardCeilingFormatted": "250,000,000",
+   "awardFloor": "500000",
+   "awardFloorFormatted": "500,000",
+   "applicantEligibilityDesc": "Please see APS instructions for eligibility criteria.",
+   "createTimeStamp": "Nov 17, 2026 12:21:17 PM EST",
+   "createdDate": "Sep 21, 2026 04:56:05 PM EDT",
+   "lastUpdatedDate": "Sep 21, 2026 04:56:05 PM EDT",
+   "applicantTypes": [
+    {
+     "id": "99",
+     "description": "Unrestricted (i.e., open to any type of entity above), subject to any clarification in text field entitled \"Additional Information on Eligibility\""
+    }
+   ],
+   "fundingInstruments": [
+    {
+     "id": "G",
+     "description": "Grant"
+    }
+   ],
+   "fundingActivityCategories": [
+    {
+     "id": "HL",
+     "description": "Health"
+    }
+   ],
+   "responseDateStr": "2027-02-14-00-00-00",
+   "postingDateStr": "2026-09-21-00-00-00",
+   "createTimeStampStr": "2026-11-17-12-21-17"
+  },
+  "forecast": null,
+  "cfdas": [
+   {
+    "id": 435462,
+    "opportunityId": 363912,
+    "cfdaNumber": "19.029",
+    "programTitle": "The U.S. President's Emergency Plan for AIDS Relief Programs"
+   },
+   {
+    "id": 435463,
+    "opportunityId": 363912
+   }
+  ]
+ }
+}

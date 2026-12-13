@@ -1,0 +1,145 @@
+{
+ "errorcode": 0,
+ "msg": "Webservice Succeeds",
+ "token": "REDACTED",
+ "data": {
+  "id": 363591,
+  "opportunityNumber": "CDC-RFA-JG-27-0069",
+  "opportunityTitle": "Capacity Building for Global, Regional, and National Immunization Programs",
+  "owningAgencyCode": "HHS-CDC-GHC",
+  "docType": "forecast",
+  "synopsis": null,
+  "forecast": {
+   "opportunityId": 363591,
+   "version": 5,
+   "postingDate": "Aug 14, 2026 12:00:00 AM EDT",
+   "archiveDate": "Mar 14, 2027 12:00:00 AM EST",
+   "forecastDesc": "<p style=\"margin-left:7.05pt;\">This notice of funding opportunity (NOFO) will support global polio eradication, measles and rubella elimination, and the strengthening of sustainable, resilient immunization systems to respond to, recover from, and prepare for public health emergencies by:</p><ul><li data-list-item-id=\"e5022e5aea0e194925184c7c4972a25e3\">Improving vaccination performance in routine immunization and supplementary immunization activities (SIAs) (PREVENT)</li><li data-list-item-id=\"e2d6d82e6c1e6d4cb4d007fe5f9b5239f\">Improving vaccine-preventable disease (VPD) surveillance performance (DETECT)</li><li data-list-item-id=\"e35863314004850c1d5b1b078b73c4e2e\">Improving VPD outbreak response performance (RESPOND)</li><li data-list-item-id=\"e0e0ef353d17f4455d135cc70257a1c5a\">Strengthening capacity of immunization programs to support emergency vaccine deployment before, during, and after public health emergencies through response, recovery, and preparedness activities&nbsp;</li><li data-list-item-id=\"e36b87f31527a92d43df509b48ba82fc1\">Maintaining or restoring essential services after emergencies and preparing for subsequent emergencies</li><li data-list-item-id=\"eae01c6acdf840dcd50d053815893bd40\">Leveraging innovation to accelerate progress, improve efficiency, and strengthen resilience</li></ul><p style=\"margin-left:9.0pt;\">These strategies are critical to the health, economic prosperity, and security of Americans by reducing the risk of disease importation to the United States (US); reducing illness, disability, and death in the US and overseas; reducing risk of disease-related trade disruptions; increasing US business prosperity; and increasing safety and stability for Americans at home and overseas.</p><p>CDC's Global Immunization Division (GID) prioritizes its work outside the US based on the epidemiology of polio, measles, rubella, and other VPD threats to stop outbreaks where they start, before they reach the US. In selecting where to work, GID considers:</p><ul style=\"list-style-type:disc;\"><li data-list-item-id=\"eda094fd2f4d1ec0808032dfa7ee4e4f9\">Disease risk based on population immunity gaps and pathogen circulation</li><li data-list-item-id=\"e47625cc702d49e61f0c22ed52830b7f9\">Connectedness to the US via travel, trade, and Americans living abroad</li><li data-list-item-id=\"e09838d9faf3e3ba32116537431416802\">CDC's unique impact relative to other partners working in country</li><li data-list-item-id=\"eb5c4dbe4e2cafb1533d3602bb0f9553d\">Alignment with US foreign policy</li></ul><p>Based on these criteria, GID currently focuses its activities in seven prioritized countries (Afghanistan, Democratic Republic of the Congo, Ethiopia, Indonesia, Nigeria, Pakistan, and the Philippines), with emphasis on high-risk sub-national regions (e.g., Lake Chad Basin, Horn of Africa). Additional countries and regions may be prioritized based on changing VPD epidemiology, disease outbreak risks, and strategic importance.</p><p>This NOFO will have three components:</p><ul style=\"list-style-type:disc;\"><li data-list-item-id=\"e309fbc815afac3c1d70636c230f1e24d\">Component A \u2013 Strengthening capacity for multiple global, regional, and national immunization programs including those in priority areas</li><li data-list-item-id=\"ee2076b10e927083de9e83c2261c7a1d6\">Component B \u2013 Implementing and supporting the National Stop Transmission Of Polio Program (NSTOP) and other VPD programs in priority focus areas in Pakistan in support of the Federal Directorate of Immunizations and Provincial government counterparts&nbsp;</li><li data-list-item-id=\"e2c5a473f1d390eebb0118f508533eb8a\">Component C \u2013 Strengthening capacity for multiple national immunization programs in the Eastern Mediterranean Region (EMR) including those in priority areas</li></ul><p>Applicants are required to apply for at least one of the components and may apply for multiple components. If applicants apply for multiple components, each component application will be evaluated separately.</p>",
+   "costSharing": false,
+   "numberOfAwards": "2",
+   "estimatedFunding": "120000000",
+   "awardCeiling": "120000000",
+   "awardFloor": "0",
+   "agencyContactName": "Karen Clackum",
+   "agencyContactPhone": "770-488-2680",
+   "agencyContactEmail": "KClackum@cdc.gov",
+   "agencyContactEmailDesc": "KClackum@cdc.gov",
+   "agencyCode": "HHS-CDC-GHC",
+   "sendEmail": "Y",
+   "applicantEligibilityDesc": "Full and open competition",
+   "estSynopsisPostingDate": "Dec 14, 2026 12:00:00 AM EST",
+   "estApplicationResponseDate": "Feb 12, 2027 12:00:00 AM EST",
+   "estApplicationResponseDateDesc": "Electronically submitted applications must be submitted no later than 11:59 pm ET on the listed application due date.",
+   "estAwardDate": "Jul 01, 2027 12:00:00 AM EDT",
+   "estProjectStartDate": "Aug 01, 2027 12:00:00 AM EDT",
+   "fiscalYear": 2027,
+   "modComments": "Updated the Description section",
+   "createTimeStamp": "Dec 07, 2026 11:09:14 AM EST",
+   "createdDate": "Aug 14, 2026 08:33:28 AM EDT",
+   "lastUpdatedDate": "Dec 07, 2026 11:09:14 AM EST",
+   "agencyDetails": {
+    "code": "GHC",
+    "seed": "HHS-CDC-GHC",
+    "agencyName": "Centers for Disease Control-GHC",
+    "agencyCode": "HHS-CDC-GHC",
+    "topAgencyCode": "HHS"
+   },
+   "estimatedFundingFormatted": "120,000,000",
+   "awardCeilingFormatted": "120,000,000",
+   "awardFloorFormatted": "0",
+   "applicantTypes": [
+    {
+     "id": "05",
+     "description": "Independent school districts"
+    },
+    {
+     "id": "23",
+     "description": "Small businesses"
+    },
+    {
+     "id": "01",
+     "description": "County governments"
+    },
+    {
+     "id": "06",
+     "description": "Public and State controlled institutions of higher education"
+    },
+    {
+     "id": "22",
+     "description": "For profit organizations other than small businesses"
+    },
+    {
+     "id": "08",
+     "description": "Public housing authorities/Indian housing authorities"
+    },
+    {
+     "id": "13",
+     "description": "Nonprofits that do not have a 501(c)(3) status with the IRS, other than institutions of higher education"
+    },
+    {
+     "id": "04",
+     "description": "Special district governments"
+    },
+    {
+     "id": "99",
+     "description": "Unrestricted (i.e., open to any type of entity above), subject to any clarification in text field entitled \"Additional Information on Eligibility\""
+    },
+    {
+     "id": "20",
+     "description": "Private institutions of higher education"
+    },
+    {
+     "id": "00",
+     "description": "State governments"
+    },
+    {
+     "id": "12",
+     "description": "Nonprofits having a 501(c)(3) status with the IRS, other than institutions of higher education"
+    },
+    {
+     "id": "02",
+     "description": "City or township governments"
+    },
+    {
+     "id": "11",
+     "description": "Native American tribal organizations (other than Federally recognized tribal governments)"
+    },
+    {
+     "id": "25",
+     "description": "Others (see text field entitled \"Additional Information on Eligibility\" for clarification)"
+    },
+    {
+     "id": "07",
+     "description": "Native American tribal governments (Federally recognized)"
+    }
+   ],
+   "fundingInstruments": [
+    {
+     "id": "CA",
+     "description": "Cooperative Agreement"
+    }
+   ],
+   "fundingActivityCategories": [
+    {
+     "id": "HL",
+     "description": "Health"
+    }
+   ],
+   "postingDateStr": "2026-08-14-00-00-00",
+   "archiveDateStr": "2027-03-14-00-00-00",
+   "estSynopsisPostingDateStr": "2026-12-14-00-00-00",
+   "estApplicationResponseDateStr": "2027-02-12-00-00-00",
+   "estAwardDateStr": "2027-07-01-00-00-00",
+   "estProjectStartDateStr": "2027-08-01-00-00-00",
+   "createTimeStampStr": "2026-12-07-11-09-14"
+  },
+  "cfdas": [
+   {
+    "id": 435044,
+    "opportunityId": 363591,
+    "cfdaNumber": "93.318",
+    "programTitle": "Protecting and Improving Health Globally: Building and Strengthening Public Health Impact, Systems, Capacity and Security"
+   }
+  ]
+ }
+}

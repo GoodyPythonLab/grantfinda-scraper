@@ -1,0 +1,20 @@
+{
+  "_help": "Add organiser submissions to the items list. Required: title, official_url. Optional: funder, opportunity_type, sectors, applicant_types, scope, eligible_countries, nigerians_eligible, amount_min, amount_max, currency, amount_text, funding_model, deadline (YYYY-MM-DD), rolling, application_fee, summary, eligibility_points, how_to_apply, posted_at. Verification and red flags are always computed by the collector. The _example entry below is ignored.",
+  "_example": {
+    "title": "Example Startup Grant 2027",
+    "funder": "Example Foundation",
+    "opportunity_type": "grant",
+    "applicant_types": ["startup"],
+    "sectors": ["agriculture"],
+    "eligible_countries": ["NG"],
+    "amount_max": 5000000,
+    "currency": "NGN",
+    "amount_text": "Up to ₦5,000,000",
+    "deadline": "2027-03-31",
+    "application_fee": false,
+    "summary": "Grants for early-stage agritech startups in Nigeria.",
+    "how_to_apply": "Apply on the foundation's website.",
+    "official_url": "https://example.org/grant"
+  },
+  "items": []
+}

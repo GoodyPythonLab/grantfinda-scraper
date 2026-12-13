@@ -1,0 +1,111 @@
+{
+ "errorcode": 0,
+ "msg": "Webservice Succeeds",
+ "token": "REDACTED",
+ "data": {
+  "searchParams": {
+   "resultType": "json",
+   "searchOnly": false,
+   "oppNum": "",
+   "cfda": "",
+   "sortBy": "",
+   "oppStatuses": "forecasted|posted",
+   "startRecordNum": 0,
+   "eligibilities": "",
+   "fundingInstruments": "",
+   "fundingCategories": "",
+   "agencies": "",
+   "rows": 6,
+   "keyword": "Africa",
+   "keywordEncoded": true
+  },
+  "hitCount": 14,
+  "startRecord": 0,
+  "oppHits": [
+   {
+    "id": "334092",
+    "number": "AFHAR-FY21-01",
+    "title": "Culture of Research and University Exchanges Prep program (CRUX) in One Health and Agricultural STEM",
+    "agencyCode": "DOS-ZWE",
+    "agency": "U.S. Mission to Zimbabwe",
+    "openDate": "06/10/2021",
+    "closeDate": "",
+    "oppStatus": "forecasted",
+    "docType": "forecast",
+    "cfdaList": [
+     "19.040"
+    ]
+   },
+   {
+    "id": "334259",
+    "number": "MAPUTO-PCO-FY22-01",
+    "title": "PEPFAR Community Led Monitoring &ndash; Mozambique Relief Programs",
+    "agencyCode": "DOS-MOZ",
+    "agency": "U.S. Mission to Mozambique",
+    "openDate": "06/22/2021",
+    "closeDate": "",
+    "oppStatus": "forecasted",
+    "docType": "forecast",
+    "cfdaList": [
+     "19.029"
+    ]
+   },
+   {
+    "id": "327185",
+    "number": "DOS-USEU-PD-2020-002",
+    "title": "Public Diplomacy Small Grants Program",
+    "agencyCode": "DOS-USEU",
+    "agency": "U.S. Mission to the European Union",
+    "openDate": "05/20/2020",
+    "closeDate": "",
+    "oppStatus": "forecasted",
+    "docType": "forecast",
+    "cfdaList": [
+     "19.040"
+    ]
+   },
+   {
+    "id": "334791",
+    "number": "S-NL800-20-GR-3011",
+    "title": "Funding for New Counter-Disinformation Game",
+    "agencyCode": "DOS-NLD",
+    "agency": "U.S. Mission to the Netherlands",
+    "openDate": "07/19/2021",
+    "closeDate": "",
+    "oppStatus": "forecasted",
+    "docType": "forecast",
+    "cfdaList": [
+     "19.040"
+    ]
+   },
+   {
+    "id": "334013",
+    "number": "AFKIN-21-01",
+    "title": "Ambassador&rsquo;s Special Self-Help Fund",
+    "agencyCode": "DOS-COD",
+    "agency": "U.S. Mission to the Democratic Republic of Congo",
+    "openDate": "06/07/2021",
+    "closeDate": "",
+    "oppStatus": "forecasted",
+    "docType": "forecast",
+    "cfdaList": [
+     "19.220"
+    ]
+   },
+   {
+    "id": "363591",
+    "number": "CDC-RFA-JG-27-0069",
+    "title": "Capacity Building for Global, Regional, and National Immunization Programs",
+    "agencyCode": "HHS-CDC-GHC",
+    "agency": "Centers for Disease Control-GHC",
+    "openDate": "08/14/2026",
+    "closeDate": "",
+    "oppStatus": "forecasted",
+    "docType": "forecast",
+    "cfdaList": [
+     "93.318"
+    ]
+   }
+  ]
+ }
+}

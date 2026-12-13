@@ -1,0 +1,9 @@
+requests==2.34.2
+PyYAML==6.0.4
+beautifulsoup4==4.15.0
+lxml==6.2.1
+feedparser==6.0.14
+pycountry==26.2.16
+# tests
+pytest==9.2.0
+responses==0.26.3

@@ -5,7 +5,7 @@
    "enriched": "source",
    "first_seen": "2026-12-13",
    "hash": "ea2623e5cd4df721442258d1e436922de9505b8b82df9b1c008566b75c1b21d8",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "source": "EU Funding & Tenders"
   },
   "eu-CERV-2025-DAPHNE": {
@@ -13,7 +13,7 @@
    "enriched": "source",
    "first_seen": "2026-12-13",
    "hash": "7cda5facc1fa5751860a1d313e386043051cbd5dc2096e9f11505d1d90b3fc95",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "source": "EU Funding & Tenders"
   },
   "eu-CERV-2026-CITIZENS-VALUES": {
@@ -21,7 +21,7 @@
    "enriched": "source",
    "first_seen": "2026-12-13",
    "hash": "90196344b04a637016b8bb37d530fb5a4236d7281bb60728e6e4b91674a288c8",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "source": "EU Funding & Tenders"
   },
   "eu-CREA-CULT-2025-COOP-UA-1": {
@@ -29,7 +29,7 @@
    "enriched": "source",
    "first_seen": "2026-12-13",
    "hash": "f1ae4170ef3c10f8c748a50ab4f61352b0fdf66ec65f7ba39bee50fcae78dd90",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "source": "EU Funding & Tenders"
   },
   "eu-CREA-CULT-2025-COOP-UA-2": {
@@ -37,7 +37,7 @@
    "enriched": "source",
    "first_seen": "2026-12-13",
    "hash": "04934df025a02dce57d432e33623e517062f6644254052fc7f1a25e184d3bfa3",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "source": "EU Funding & Tenders"
   },
   "eu-CREA-MEDIA-2027-AUDFILMEDU": {
@@ -45,7 +45,15 @@
    "enriched": "source",
    "first_seen": "2026-12-13",
    "hash": "4e9c9ebead4545fd98ae367ff68109acacc5e3da5d7c9b78153ff25c05f154ef",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
+   "source": "EU Funding & Tenders"
+  },
+  "eu-CREA-MEDIA-2027-DEVVGIM": {
+   "dropped": "no participation route for Nigerian/African organisations",
+   "enriched": "source",
+   "first_seen": "2026-12-15",
+   "hash": "42378fb1b137e4322a30c5b60af4cc003943c31736a3f9a5c5171a1b52d575db",
+   "last_seen": "2026-12-15",
    "source": "EU Funding & Tenders"
   },
   "eu-CREA-MEDIA-2027-TVONLINE-1": {
@@ -53,7 +61,7 @@
    "enriched": "source",
    "first_seen": "2026-12-13",
    "hash": "3f4e6073338ea6b0f0e27021a2c18be976da5b690dd5beed1be089938bbd4ce0",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "source": "EU Funding & Tenders"
   },
   "eu-CREA-MEDIA-2027-TVONLINE-2": {
@@ -61,7 +69,7 @@
    "enriched": "source",
    "first_seen": "2026-12-13",
    "hash": "bbd23d82369b4c0fc546091b535cf6ec644d92c66294be3d7f4eaebfb6594b31",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "source": "EU Funding & Tenders"
   },
   "eu-CREA-MEDIA-2027-TVONLINE-3": {
@@ -69,7 +77,7 @@
    "enriched": "source",
    "first_seen": "2026-12-13",
    "hash": "cfecf151dc313714a69bd394b4420c8d65c56c2d2ab2d5e3368c30cd8b169f83",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "source": "EU Funding & Tenders"
   },
   "eu-DIGITAL-2021-SKILLS-01-SPECIALISED": {
@@ -77,7 +85,7 @@
    "enriched": "source",
    "first_seen": "2026-12-13",
    "hash": "ef4845db34b7443b57f18beb85dbe61dba7e899d111e55326133c2e69207ca0d",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "source": "EU Funding & Tenders"
   },
   "eu-DIGITAL-2022-SKILLS-03-SPECIALISED-EDU": {
@@ -85,7 +93,7 @@
    "enriched": "source",
    "first_seen": "2026-12-13",
    "hash": "87fc0e6ab78ea758cc094fcfaba001d08f03554c0b1039d62453361bce450885",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "source": "EU Funding & Tenders"
   },
   "eu-DIGITAL-2023-SKILLS-04-SEMICONDUCTORS": {
@@ -93,7 +101,7 @@
    "enriched": "source",
    "first_seen": "2026-12-13",
    "hash": "da8209736c9464f8adee44e6f7cf01c8a66ffab81f72b620a03147a219a3d69e",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "source": "EU Funding & Tenders"
   },
   "eu-DIGITAL-2023-SKILLS-05-SPECIALEDU": {
@@ -101,7 +109,7 @@
    "enriched": "source",
    "first_seen": "2026-12-13",
    "hash": "1eae552ee7c3f8f616955188dbd916f72a8c0eceaf45d29f6736c87d6875d14a",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "source": "EU Funding & Tenders"
   },
   "eu-DIGITAL-2024-ADVANCED-DIGITAL-07-KEYCAPACITY": {
@@ -109,7 +117,7 @@
    "enriched": "source",
    "first_seen": "2026-12-13",
    "hash": "a546966aec2fe59c2287cb2fc24b96b4d43ed95eb30745cc19693a0947049457",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "source": "EU Funding & Tenders"
   },
   "eu-DIGITAL-2024-CLOUD-DATA-AI-07-DIGITALTWIN": {
@@ -117,7 +125,7 @@
    "enriched": "source",
    "first_seen": "2026-12-13",
    "hash": "e937ed2077f1f4214a7472898dc4574725e0f1adf6cd7045a993c776eb53d088",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "source": "EU Funding & Tenders"
   },
   "eu-DIGITAL-2025-BESTUSE-08-FACTCHECKERS": {
@@ -125,7 +133,7 @@
    "enriched": "source",
    "first_seen": "2026-12-13",
    "hash": "c13f580f73eeec27b45b6f9e2d57163c678f1d23deb991356264330822f04da1",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "source": "EU Funding & Tenders"
   },
   "eu-DIGITAL-ECCC-2024-DEPLOY-CYBER-06-STRENGTHENCRA": {
@@ -133,7 +141,7 @@
    "enriched": "source",
    "first_seen": "2026-12-13",
    "hash": "23d4eae0385b45cfb922d4eb692015aa27f07a13da0f39dcbe8f8429d3b4d08b",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "source": "EU Funding & Tenders"
   },
   "eu-DIGITAL-ECCC-2024-DEPLOY-CYBER-07-LARGEOPER": {
@@ -141,7 +149,7 @@
    "enriched": "source",
    "first_seen": "2026-12-13",
    "hash": "17f05620143bec6e14358817c1e425098778e366b2ca491b789d9e25ff6b97a4",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "source": "EU Funding & Tenders"
   },
   "eu-DIGITAL-ECCC-2024-DEPLOY-NCC-06-MS-COORDINATION": {
@@ -149,7 +157,15 @@
    "enriched": "source",
    "first_seen": "2026-12-13",
    "hash": "7127b64a13ac0fee9b076626be5b4bbf0a06187cea099853b491da7a0574f07c",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
+   "source": "EU Funding & Tenders"
+  },
+  "eu-DIGITAL-ECCC-2027-DEPLOY-CYBER-12-CBCH": {
+   "dropped": "no participation route for Nigerian/African organisations",
+   "enriched": "source",
+   "first_seen": "2026-12-15",
+   "hash": "3757866ca7f11ae5601c9b6c4229c21f8f80c99080206e5af745dc0b61f1dfaf",
+   "last_seen": "2026-12-15",
    "source": "EU Funding & Tenders"
   },
   "eu-DIGITAL-ECCC-2027-DEPLOY-CYBER-12-NATCH": {
@@ -157,7 +173,7 @@
    "enriched": "source",
    "first_seen": "2026-12-13",
    "hash": "f17aceb8e462290dc5c1c6a91baf2854af4fe7642b271c03343a3e3ba817879a",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "source": "EU Funding & Tenders"
   },
   "eu-EDF-2025-DA-SI-GROUND-DAMM": {
@@ -165,21 +181,21 @@
    "enriched": "source",
    "first_seen": "2026-12-13",
    "hash": "8728475eecd5a76c42c7e6f8869e0314f9debd4adfad087926cc9ff4fd5c82a9",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "source": "EU Funding & Tenders"
   },
   "eu-ERASMUS-EDU-2027-CB-VET-SSA": {
    "enriched": "ai",
    "first_seen": "2026-12-13",
    "hash": "02345aefb780469ffa137a16eb4b2ff800e0c69cee5d97317e4ee7e51cb93f58",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "source": "EU Funding & Tenders"
   },
   "eu-ERASMUS-EDU-2027-CBHE-CROSS-REGIONAL": {
    "enriched": "ai",
    "first_seen": "2026-12-13",
    "hash": "b43f1227490a035fa2d5a5cb0d816995e873e39baabe8cf1a6835c80ba883346",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "source": "EU Funding & Tenders"
   },
   "eu-ERASMUS-EDU-2027-CBHE-REGION-1": {
@@ -187,7 +203,7 @@
    "enriched": "source",
    "first_seen": "2026-12-13",
    "hash": "35efeefe0314eac147a401640ac86b0ab4773d5b2f085395384eff59d8458f03",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "source": "EU Funding & Tenders"
   },
   "eu-ERASMUS-EDU-2027-CBHE-REGION-10": {
@@ -195,7 +211,7 @@
    "enriched": "source",
    "first_seen": "2026-12-13",
    "hash": "d5f87b3d12082ecf468daf64df018ce291fe6f7dbe6e0fa47a49b7416c7af007",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "source": "EU Funding & Tenders"
   },
   "eu-ERASMUS-EDU-2027-CBHE-REGION-11": {
@@ -203,7 +219,7 @@
    "enriched": "source",
    "first_seen": "2026-12-13",
    "hash": "fd7741d19c5cbbb5a4d4ad8b85e8db2b20b480084a1ef41db01b662ec0fe9c78",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "source": "EU Funding & Tenders"
   },
   "eu-ERASMUS-EDU-2027-CBHE-REGION-2": {
@@ -211,7 +227,7 @@
    "enriched": "source",
    "first_seen": "2026-12-13",
    "hash": "5dfb9bc190d41a6349f9d8ec1a3195c2b33bfdb996f26c9627551db2038898ae",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "source": "EU Funding & Tenders"
   },
   "eu-ERASMUS-EDU-2027-CBHE-REGION-3": {
@@ -219,7 +235,7 @@
    "enriched": "source",
    "first_seen": "2026-12-13",
    "hash": "c2d01a3591f19d05e520b9cf79009bb138889fb21a229544f4546ed1c233e505",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "source": "EU Funding & Tenders"
   },
   "eu-ERASMUS-EDU-2027-CBHE-REGION-5a": {
@@ -227,7 +243,7 @@
    "enriched": "source",
    "first_seen": "2026-12-13",
    "hash": "db1fba3dedad452c877d9054a0973542889cfd49436f6a85611f5292d5c69685",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "source": "EU Funding & Tenders"
   },
   "eu-ERASMUS-EDU-2027-CBHE-REGION-6": {
@@ -235,7 +251,7 @@
    "enriched": "source",
    "first_seen": "2026-12-13",
    "hash": "8d06aea19d4fad3fa78a611e1cc48a0c9f17eaa0123909424ceb920c7079dc03",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "source": "EU Funding & Tenders"
   },
   "eu-ERASMUS-EDU-2027-CBHE-REGION-7a": {
@@ -243,7 +259,7 @@
    "enriched": "source",
    "first_seen": "2026-12-13",
    "hash": "ea054dc55c9c4f4f112596070a070d840dc7088f4e48443160d09a7c777f0f50",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "source": "EU Funding & Tenders"
   },
   "eu-ERASMUS-EDU-2027-CBHE-REGION-8a": {
@@ -251,21 +267,21 @@
    "enriched": "source",
    "first_seen": "2026-12-13",
    "hash": "3125d780353c1e23038f61d14a143c36b1e315d7f3ed7167547f3f98a09faba4",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "source": "EU Funding & Tenders"
   },
   "eu-ERASMUS-EDU-2027-CBHE-REGION-9": {
    "enriched": "ai",
    "first_seen": "2026-12-13",
    "hash": "343d69125e2ab5ce374ca736b0abac9bc1a622a2a5fd3d4f16fd9def61027a07",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "source": "EU Funding & Tenders"
   },
   "eu-ERASMUS-EDU-2027-VIRT-EXCH-SSA": {
    "enriched": "ai",
    "first_seen": "2026-12-13",
    "hash": "7f23e905cd9b971281e123ab24ab0083885d6f04e837c036ae33c85e3822d5da",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "source": "EU Funding & Tenders"
   },
   "eu-ERASMUS-JMO-2027-HEI-TCH-RSCH-CHAIR": {
@@ -273,7 +289,7 @@
    "enriched": "source",
    "first_seen": "2026-12-13",
    "hash": "8a408da27fd3f0cff6342dadbcf3e84a13ebf7fec0f8a935efcfa6a88172bc32",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "source": "EU Funding & Tenders"
   },
   "eu-ERASMUS-JMO-2027-HEI-TCH-RSCH-CoE": {
@@ -281,7 +297,7 @@
    "enriched": "source",
    "first_seen": "2026-12-13",
    "hash": "4dbf7dfb0a0b8618aae1bf27fa3e955619368404af6c19afbc8913810a265240",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "source": "EU Funding & Tenders"
   },
   "eu-ERASMUS-JMO-2027-HEI-TCH-RSCH-MODULE": {
@@ -289,7 +305,7 @@
    "enriched": "source",
    "first_seen": "2026-12-13",
    "hash": "0ee9c040ca9032563c000581032b69f8efc1a3384310a8aeec58e0968e4de80c",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "source": "EU Funding & Tenders"
   },
   "eu-ERASMUS-JMO-2027-NETWORKS-HEI-EU-DIG-ECO": {
@@ -297,7 +313,7 @@
    "enriched": "source",
    "first_seen": "2026-12-13",
    "hash": "5609176f47c0bbe76b47153ab5e96479a739cea3afac9a5a1cf1e16332232957",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "source": "EU Funding & Tenders"
   },
   "eu-ERASMUS-JMO-2027-NETWORKS-HEI-EU-EDU-CUL": {
@@ -305,7 +321,7 @@
    "enriched": "source",
    "first_seen": "2026-12-13",
    "hash": "0c619471a76d836ebef071e237d74ea16e100fb40f8a20f6535c78e9047740f2",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "source": "EU Funding & Tenders"
   },
   "eu-ERASMUS-JMO-2027-NETWORKS-HEI-NON-EU-CANADA": {
@@ -313,7 +329,7 @@
    "enriched": "source",
    "first_seen": "2026-12-13",
    "hash": "1204bae58e8d30cb6bcef51bf46ee21c47f3cdf41a6f842ba7541632ffa141cc",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "source": "EU Funding & Tenders"
   },
   "eu-ERASMUS-JMO-2027-NETWORKS-HEI-NON-EU-UA-MLD": {
@@ -321,7 +337,7 @@
    "enriched": "source",
    "first_seen": "2026-12-13",
    "hash": "2320d68991617342dd3536252e9d9071725aea9284828ef2584fa4bd98847be1",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "source": "EU Funding & Tenders"
   },
   "eu-ERASMUS-YOUTH-2027-CB-NE": {
@@ -329,7 +345,7 @@
    "enriched": "source",
    "first_seen": "2026-12-13",
    "hash": "5c0dd2627b8ffbca105bc5afa7a7e6e449b7cb49a1523e63fd02ac92a18eacd5",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "source": "EU Funding & Tenders"
   },
   "eu-ERASMUS-YOUTH-2027-CB-SMC": {
@@ -337,14 +353,14 @@
    "enriched": "source",
    "first_seen": "2026-12-13",
    "hash": "054d7a55e0e4452170398f708ed8be4e0a285298c4aad3f20a90c880712e4ed3",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "source": "EU Funding & Tenders"
   },
   "eu-ERASMUS-YOUTH-2027-CB-SSA": {
    "enriched": "ai",
    "first_seen": "2026-12-13",
    "hash": "d3be0ba6391b3c34f479ab61f1e677a4873163cf91389166595f12d4311d3da6",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "source": "EU Funding & Tenders"
   },
   "eu-ERASMUS-YOUTH-2027-CB-WB": {
@@ -352,7 +368,7 @@
    "enriched": "source",
    "first_seen": "2026-12-13",
    "hash": "d49389994ccec487c085efbc9084481c4f10f34ee12715fe9ff4bb176d0e666d",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "source": "EU Funding & Tenders"
   },
   "eu-EURATOM-2021-ADHOC-IBA": {
@@ -360,7 +376,7 @@
    "enriched": "source",
    "first_seen": "2026-12-13",
    "hash": "34863cd2c653910f6fac037b9e81aab339e2753eec344ddf95d2cbdfa015f541",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "source": "EU Funding & Tenders"
   },
   "eu-EuropeAid-187805-ID-ACT-MA": {
@@ -368,7 +384,7 @@
    "enriched": "source",
    "first_seen": "2026-12-13",
    "hash": "37b462b1e9d0fed71135a38aa79aa1963b2f748a9488981f74aaab5e1657d8d3",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "source": "EU Funding & Tenders"
   },
   "eu-EuropeAid-187959-DD-ACT-UA": {
@@ -376,7 +392,7 @@
    "enriched": "source",
    "first_seen": "2026-12-13",
    "hash": "a73025a744200f184fb85fcca12bf96310c122f9a8c642ef052d648bd81d92b1",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "source": "EU Funding & Tenders"
   },
   "eu-HORIZON-BRIDGING-2027-02-05": {
@@ -384,7 +400,7 @@
    "enriched": "source",
    "first_seen": "2026-12-13",
    "hash": "e93e587200c8ff3511247221cbda3224391f61627b1bc6d6e960b7e6995bdf9c",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "source": "EU Funding & Tenders"
   },
   "eu-HORIZON-BRIDGING-2027-04-08": {
@@ -392,7 +408,7 @@
    "enriched": "source",
    "first_seen": "2026-12-13",
    "hash": "02bf717cb897f77d2a14adf8e33028598914d1354495a0ecd3f0c8738cacfe47",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "source": "EU Funding & Tenders"
   },
   "eu-HORIZON-BRIDGING-2027-05-01": {
@@ -400,7 +416,7 @@
    "enriched": "source",
    "first_seen": "2026-12-13",
    "hash": "992622057343da993bb039dc2623f67a1c8adfb460a7de4bf695cafd5cc4f2a1",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "source": "EU Funding & Tenders"
   },
   "eu-HORIZON-CL2-2024-HERITAGE-ECCCH-01-05": {
@@ -408,7 +424,7 @@
    "enriched": "source",
    "first_seen": "2026-12-13",
    "hash": "5df069c1e2104adaad64439cc01828673e4d87da2cf0bd7d5283d8663eaea71a",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "source": "EU Funding & Tenders"
   },
   "eu-HORIZON-CL2-2025-03-HERITAGE-01": {
@@ -416,7 +432,7 @@
    "enriched": "source",
    "first_seen": "2026-12-13",
    "hash": "d481d9a7abdfff57bf575a9e15b0647bd9e684913ee9484172ff655f76e19bdb",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "source": "EU Funding & Tenders"
   },
   "eu-HORIZON-CL3-2023-BM-01-02": {
@@ -424,7 +440,7 @@
    "enriched": "source",
    "first_seen": "2026-12-13",
    "hash": "9c25c9ac8c577c93fd11a985c4aaa257ed5477c065ff2076e74b22baffb3f625",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "source": "EU Funding & Tenders"
   },
   "eu-HORIZON-CL3-2023-BM-01-03": {
@@ -432,7 +448,7 @@
    "enriched": "source",
    "first_seen": "2026-12-13",
    "hash": "59f8b2ea38bd514f27d52a9b202cdab717c9704147be9e96cc8bc332cdb522eb",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "source": "EU Funding & Tenders"
   },
   "eu-HORIZON-CL3-2023-BM-01-04": {
@@ -440,7 +456,7 @@
    "enriched": "source",
    "first_seen": "2026-12-13",
    "hash": "ed9e8c80f4d5a457ce86d9357cde955d565e216e8dfb028c5c16c7e0f596fe4e",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "source": "EU Funding & Tenders"
   },
   "eu-HORIZON-CL3-2023-INFRA-01-02": {
@@ -448,7 +464,7 @@
    "enriched": "source",
    "first_seen": "2026-12-13",
    "hash": "21a483de836088aa9a5bd1789c114d9facd9675668b2050a176dc3cac9eb65a6",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "source": "EU Funding & Tenders"
   },
   "eu-HORIZON-CL3-2024-BM-01-02": {
@@ -456,7 +472,7 @@
    "enriched": "source",
    "first_seen": "2026-12-13",
    "hash": "56094c5b0687f8eeb2614f2d57ebaf707f9e6b17ad554c3e3268767bcb15995a",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "source": "EU Funding & Tenders"
   },
   "eu-HORIZON-CL3-2024-BM-01-03": {
@@ -464,7 +480,7 @@
    "enriched": "source",
    "first_seen": "2026-12-13",
    "hash": "5d74d12ed728c74ddb96de3061b9692ffd14137c22c0867ba5a9f9ee0e0687c1",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "source": "EU Funding & Tenders"
   },
   "eu-HORIZON-CL3-2024-DRS-01-01": {
@@ -472,7 +488,7 @@
    "enriched": "source",
    "first_seen": "2026-12-13",
    "hash": "a44746f288baac6d00bfaae9973539c744ed498a190b176ba3d232e8619ca403",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "source": "EU Funding & Tenders"
   },
   "eu-HORIZON-CL3-2024-DRS-01-05": {
@@ -480,7 +496,7 @@
    "enriched": "source",
    "first_seen": "2026-12-13",
    "hash": "380248c7d18b46e49b537d5f217a9d58fa1983745fa21b5782e3333507cf671a",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "source": "EU Funding & Tenders"
   },
   "eu-HORIZON-CL3-2024-FCT-01-01": {
@@ -488,7 +504,7 @@
    "enriched": "source",
    "first_seen": "2026-12-13",
    "hash": "cad4bcf9d0d8252b9b2951c1d75aae3ea6b1b5784b5571cc7f4b5770e5799fb5",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "source": "EU Funding & Tenders"
   },
   "eu-HORIZON-CL4-2021-HUMAN-01-04": {
@@ -496,7 +512,7 @@
    "enriched": "source",
    "first_seen": "2026-12-13",
    "hash": "24dd3526be20cc442f389342500131f59e32e13c0840726caf6bb0a856c35e05",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "source": "EU Funding & Tenders"
   },
   "eu-HORIZON-CL4-2021-HUMAN-01-05": {
@@ -504,7 +520,7 @@
    "enriched": "source",
    "first_seen": "2026-12-13",
    "hash": "27e47df6530fe9db04fbf6965b50d18ad9c38d19499833a5a7c6576b5bf9d532",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "source": "EU Funding & Tenders"
   },
   "eu-HORIZON-CL4-2022-HUMAN-01-03": {
@@ -512,7 +528,7 @@
    "enriched": "source",
    "first_seen": "2026-12-13",
    "hash": "9159be45d9c3ccd37076f22df74dbc35c7c71e1ccf60379fd7f59d80d00bd571",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "source": "EU Funding & Tenders"
   },
   "eu-HORIZON-CL4-2022-RESILIENCE-01-21": {
@@ -520,7 +536,7 @@
    "enriched": "source",
    "first_seen": "2026-12-13",
    "hash": "319a3f2145d836e3f345f0962ff538cbb86df0a5685337941216acb8c231267c",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "source": "EU Funding & Tenders"
   },
   "eu-HORIZON-CL4-2024-DATA-01-03": {
@@ -528,7 +544,7 @@
    "enriched": "source",
    "first_seen": "2026-12-13",
    "hash": "7164847fed12710567997e351c23ade734bd38a022e11faa886664ce4c0feec0",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "source": "EU Funding & Tenders"
   },
   "eu-HORIZON-CL4-2024-DIGITAL-EMERGING-01-04": {
@@ -536,7 +552,7 @@
    "enriched": "source",
    "first_seen": "2026-12-13",
    "hash": "7eb00d9d0cc2140233c9040e8b374c7694f3f187d780ab602a7e06d4e9c04a39",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "source": "EU Funding & Tenders"
   },
   "eu-HORIZON-CL4-2024-HUMAN-03-04": {
@@ -544,7 +560,7 @@
    "enriched": "source",
    "first_seen": "2026-12-13",
    "hash": "1b17a287e09f3ff48571d864fadce90865f846cff845a716f43745c446c56d00",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "source": "EU Funding & Tenders"
   },
   "eu-HORIZON-CL4-2024-RESILIENCE-01-41": {
@@ -552,7 +568,7 @@
    "enriched": "source",
    "first_seen": "2026-12-13",
    "hash": "e33a89830d8c6875ae3611911eace74c0a9ccae78276aa21af6ba75c113669f3",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "source": "EU Funding & Tenders"
   },
   "eu-HORIZON-CL4-2025-03-DATA-11": {
@@ -560,7 +576,7 @@
    "enriched": "source",
    "first_seen": "2026-12-13",
    "hash": "661cc5bbf824c83488b192af38251022645ff789db376c374a77a54f1724b4bc",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "source": "EU Funding & Tenders"
   },
   "eu-HORIZON-CL4-2025-03-DIGITAL-EMERGING-07": {
@@ -568,7 +584,7 @@
    "enriched": "source",
    "first_seen": "2026-12-13",
    "hash": "fd97537bcec47aa77ee619ebb0baaea9c4b400652c0ca09cb0d9d02148c5a735",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "source": "EU Funding & Tenders"
   },
   "eu-HORIZON-CL4-2025-03-HUMAN-16": {
@@ -576,7 +592,7 @@
    "enriched": "source",
    "first_seen": "2026-12-13",
    "hash": "95ab0ef17d9c8f41082dbf15ac05bbe914ad76c008768fb832f3aa61b8c55c18",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "source": "EU Funding & Tenders"
   },
   "eu-HORIZON-CL4-2027-01-MAT-PROD-02": {
@@ -584,7 +600,7 @@
    "enriched": "source",
    "first_seen": "2026-12-13",
    "hash": "f4d4a49c77497c8ab039b81626b9095122a1494354500a9d4d92cd78a9732ea8",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "source": "EU Funding & Tenders"
   },
   "eu-HORIZON-CL4-2027-01-MAT-PROD-03": {
@@ -592,7 +608,7 @@
    "enriched": "source",
    "first_seen": "2026-12-13",
    "hash": "842c8ff2d52ff568962f0c26d42624a0d13eb5235560ca59c500d79bc76b5a81",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "source": "EU Funding & Tenders"
   },
   "eu-HORIZON-CL4-2027-01-MAT-PROD-06": {
@@ -600,7 +616,7 @@
    "enriched": "source",
    "first_seen": "2026-12-13",
    "hash": "0171cb738fcb17ca01d50306559d370ae54ba31465e68800fd08b6011691d037",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "source": "EU Funding & Tenders"
   },
   "eu-HORIZON-CL4-2027-01-MAT-PROD-08": {
@@ -608,28 +624,28 @@
    "enriched": "source",
    "first_seen": "2026-12-13",
    "hash": "efbe66b6b43a62472c1e2830af2ef20934d94cd0c46f59a1eba311a2242878c1",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "source": "EU Funding & Tenders"
   },
   "eu-HORIZON-CL4-2027-01-MAT-PROD-16": {
-   "enriched": "rules",
+   "enriched": "ai",
    "first_seen": "2026-12-13",
    "hash": "f3ec96747f58e380d0b6564ca9b9ee38ce144af4681f4ee2df87dfd4c9c6d220",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "source": "EU Funding & Tenders"
   },
   "eu-HORIZON-CL4-2027-01-MAT-PROD-17": {
-   "enriched": "rules",
+   "enriched": "ai",
    "first_seen": "2026-12-13",
    "hash": "833463c8fc2c9a3013a2fc57e2979e4946c823db50575066fc5ce2553ef6e881",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "source": "EU Funding & Tenders"
   },
   "eu-HORIZON-CL4-2027-01-MAT-PROD-22": {
-   "enriched": "rules",
+   "enriched": "ai",
    "first_seen": "2026-12-13",
    "hash": "4e77a65ac2cb869c7db439c889b2aabe52514016da9222a35daa739b4335e594",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "source": "EU Funding & Tenders"
   },
   "eu-HORIZON-CL4-2027-01-MAT-PROD-42": {
@@ -637,7 +653,7 @@
    "enriched": "source",
    "first_seen": "2026-12-13",
    "hash": "ee0edb3df782769d8173737f5f789e9f9ce9f50061eacf670419ad3412383ba2",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "source": "EU Funding & Tenders"
   },
   "eu-HORIZON-CL4-2027-01-MAT-PROD-47": {
@@ -645,7 +661,7 @@
    "enriched": "source",
    "first_seen": "2026-12-13",
    "hash": "fb891358763e42b56264e6f9a0d66239ce1f1b97b468c61caa9c0173588d9f6c",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "source": "EU Funding & Tenders"
   },
   "eu-HORIZON-CL4-2027-01-MAT-PROD-49": {
@@ -653,7 +669,7 @@
    "enriched": "source",
    "first_seen": "2026-12-13",
    "hash": "5c313443a23a4e15ce7013bc4b9039b27a93357a7e797b0dd0f78f9102a4aaa7",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "source": "EU Funding & Tenders"
   },
   "eu-HORIZON-CL4-2027-01-MAT-PROD-50": {
@@ -661,7 +677,7 @@
    "enriched": "source",
    "first_seen": "2026-12-13",
    "hash": "4318f4549005e43f6a6715f50337aea421b515fdc957d1b0234a205c1661bf00",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "source": "EU Funding & Tenders"
   },
   "eu-HORIZON-CL4-2027-01-MAT-PROD-61": {
@@ -669,7 +685,7 @@
    "enriched": "source",
    "first_seen": "2026-12-13",
    "hash": "9a1438788e01b1de1195945a35cdcddb82e5968004dbbb2931053583a86e1cfd",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "source": "EU Funding & Tenders"
   },
   "eu-HORIZON-CL4-2027-01-MAT-PROD-62": {
@@ -677,7 +693,7 @@
    "enriched": "source",
    "first_seen": "2026-12-13",
    "hash": "c6ba92dc397ba0d9e39315f096eb09fe9b048251c81d14e412c629a592482b82",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "source": "EU Funding & Tenders"
   },
   "eu-HORIZON-CL4-2027-02-DIGITAL-EMERGING-52-two-stage": {
@@ -685,7 +701,7 @@
    "enriched": "source",
    "first_seen": "2026-12-13",
    "hash": "67e299d3c21ca3159f99ceaf2723be2135b5f2a7f74d8fdac591f1608c921835",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "source": "EU Funding & Tenders"
   },
   "eu-HORIZON-CL4-2027-02-MAT-PROD-32-two-stage": {
@@ -693,7 +709,7 @@
    "enriched": "source",
    "first_seen": "2026-12-13",
    "hash": "1ae0d9c20ccf6bc3d4ee8c59ee79308a7be9a29526a3715138f0de66da39dc46",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "source": "EU Funding & Tenders"
   },
   "eu-HORIZON-CL4-2027-04-DATA-03": {
@@ -701,7 +717,7 @@
    "enriched": "source",
    "first_seen": "2026-12-13",
    "hash": "ba993333be1f371f5116cfb5025c69c4b8076ab9ca69cc88e2a4604a32d0106d",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "source": "EU Funding & Tenders"
   },
   "eu-HORIZON-CL4-2027-04-DATA-08": {
@@ -709,7 +725,7 @@
    "enriched": "source",
    "first_seen": "2026-12-13",
    "hash": "e0d59ddeaf0cecbe860313259ee10f59282ae936b8a2f9603d09080a20f816e1",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "source": "EU Funding & Tenders"
   },
   "eu-HORIZON-CL4-2027-04-DATA-09": {
@@ -717,7 +733,7 @@
    "enriched": "source",
    "first_seen": "2026-12-13",
    "hash": "4492156199e3a6c4d3e784257e7f080cf9500b460d4e1df8de81d2639e94d773",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "source": "EU Funding & Tenders"
   },
   "eu-HORIZON-CL4-2027-04-DIGITAL-EMERGING-04": {
@@ -725,7 +741,7 @@
    "enriched": "source",
    "first_seen": "2026-12-13",
    "hash": "53ffcbbb74c4b3bae2e781bbd087f7bfe5359c40f97b75fd98a457514195556b",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "source": "EU Funding & Tenders"
   },
   "eu-HORIZON-CL4-2027-04-DIGITAL-EMERGING-05": {
@@ -733,14 +749,14 @@
    "enriched": "source",
    "first_seen": "2026-12-13",
    "hash": "f13768f08967a45f5dda7b34b67116a28a87448aef91a8697da7f4abb19226c9",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "source": "EU Funding & Tenders"
   },
   "eu-HORIZON-CL4-2027-04-DIGITAL-EMERGING-06": {
-   "enriched": "rules",
+   "enriched": "ai",
    "first_seen": "2026-12-13",
    "hash": "2b86c9faa5373a073a63e00d380ce32828fe18268c191ec401f5dc726c58fe4a",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "source": "EU Funding & Tenders"
   },
   "eu-HORIZON-CL4-2027-04-DIGITAL-EMERGING-10": {
@@ -748,7 +764,7 @@
    "enriched": "source",
    "first_seen": "2026-12-13",
    "hash": "2f45c7f0ab839ab61ff05b5f16f0af7fa939f5827e9e5e88570d3a712a1b5fb3",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "source": "EU Funding & Tenders"
   },
   "eu-HORIZON-CL4-2027-04-DIGITAL-EMERGING-11": {
@@ -756,7 +772,7 @@
    "enriched": "source",
    "first_seen": "2026-12-13",
    "hash": "4153745dfb1a0b8327b2b953b1bc31e27eb7139f35444da080861153d41edfe4",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "source": "EU Funding & Tenders"
   },
   "eu-HORIZON-CL4-2027-04-HUMAN-02": {
@@ -764,7 +780,7 @@
    "enriched": "source",
    "first_seen": "2026-12-13",
    "hash": "63c5e514f809bdecb267049ef28314ac0effc415cf1cdf5830bedb1f18152c5d",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "source": "EU Funding & Tenders"
   },
   "eu-HORIZON-CL4-2027-04-HUMAN-07": {
@@ -772,7 +788,7 @@
    "enriched": "source",
    "first_seen": "2026-12-13",
    "hash": "12007efdae8d3e61e9090e05a095844d318bed6d43257299970783973318e64c",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "source": "EU Funding & Tenders"
   },
   "eu-HORIZON-CL4-2027-05-DIGITAL-EMERGING-03": {
@@ -780,7 +796,7 @@
    "enriched": "source",
    "first_seen": "2026-12-13",
    "hash": "300c372b5b1426aca0f27b004b007d5d98e04d056a7f1d78ca62f59dcd81a0c6",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "source": "EU Funding & Tenders"
   },
   "eu-HORIZON-CL4-2027-SPACE-03-12": {
@@ -788,7 +804,7 @@
    "enriched": "source",
    "first_seen": "2026-12-13",
    "hash": "bb882fa469ebda1390e53535ba33cc1fa20b86ced2370986d219597517c4fe41",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "source": "EU Funding & Tenders"
   },
   "eu-HORIZON-CL4-2027-SPACE-03-21": {
@@ -796,7 +812,7 @@
    "enriched": "source",
    "first_seen": "2026-12-13",
    "hash": "7a19788e6803f24e464d39706011c972931cd1432a85b526dddd5e27e1a2e116",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "source": "EU Funding & Tenders"
   },
   "eu-HORIZON-CL4-2027-SPACE-03-33": {
@@ -804,7 +820,7 @@
    "enriched": "source",
    "first_seen": "2026-12-13",
    "hash": "752643af5edd9f870c20418696b94808b3c2ede3b7035c1e1c7bdbba3da13e8b",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "source": "EU Funding & Tenders"
   },
   "eu-HORIZON-CL4-2027-SPACE-03-34": {
@@ -812,7 +828,7 @@
    "enriched": "source",
    "first_seen": "2026-12-13",
    "hash": "80efef3b79a5fc23b1db90a835bbcaabde68bdd1deb0babd6c188ddd4ceb9ebf",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "source": "EU Funding & Tenders"
   },
   "eu-HORIZON-CL4-2027-SPACE-03-71": {
@@ -820,7 +836,7 @@
    "enriched": "source",
    "first_seen": "2026-12-13",
    "hash": "a65277f6463ab229daa6e494cf21d2d9391ab4a710650a888218a7f86289af19",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "source": "EU Funding & Tenders"
   },
   "eu-HORIZON-CL4-2027-SPACE-07-83": {
@@ -828,7 +844,7 @@
    "enriched": "source",
    "first_seen": "2026-12-13",
    "hash": "7041fda5746a6f2585f09b255dcd6529a01b5be067be7357fe4228f12bde0984",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "source": "EU Funding & Tenders"
   },
   "eu-HORIZON-CL4-2027-SPACE-07-84": {
@@ -836,7 +852,7 @@
    "enriched": "source",
    "first_seen": "2026-12-13",
    "hash": "aeb20367e4c4dc6414d6400f6cf94f601f77b07162f1db385e41eaa02ad4e634",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "source": "EU Funding & Tenders"
   },
   "eu-HORIZON-CL4-INDUSTRY-2025-01-MATERIALS-64": {
@@ -844,7 +860,7 @@
    "enriched": "source",
    "first_seen": "2026-12-13",
    "hash": "706fe6dc37a72d859251971c84701b562603eeb086d40df699f0358c5c3c1ce3",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "source": "EU Funding & Tenders"
   },
   "eu-HORIZON-CL5-2021-D2-01-16": {
@@ -852,23 +868,23 @@
    "enriched": "source",
    "first_seen": "2026-12-13",
    "hash": "f07d1e7be4a5505d26f1844a90f84ed8c544e9dc9c9089f096e0f9c88c4381e9",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "source": "EU Funding & Tenders"
   },
   "eu-HORIZON-CL5-2023-D3-02-08": {
    "dropped": "deadline passed",
-   "enriched": "rules",
+   "enriched": "ai",
    "first_seen": "2026-12-13",
    "hash": "2519a0661f8f82f491011fe04ff555bab81d61a736c75438074dd42b0adc5f61",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "source": "EU Funding & Tenders"
   },
   "eu-HORIZON-CL5-2023-D3-02-16": {
    "dropped": "deadline passed",
-   "enriched": "rules",
+   "enriched": "ai",
    "first_seen": "2026-12-13",
    "hash": "bbfc35aa627f67f0cbeb36ba9e1f72d2f8271d95690665169f538a21496349c6",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "source": "EU Funding & Tenders"
   },
   "eu-HORIZON-CL5-2023-D4-02-02": {
@@ -876,15 +892,15 @@
    "enriched": "source",
    "first_seen": "2026-12-13",
    "hash": "f300c8b9cd1fce722a9718dd87fba80a330eb98c4b8337d14ff1fad39cf96a51",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "source": "EU Funding & Tenders"
   },
   "eu-HORIZON-CL5-2024-D1-01-05": {
    "dropped": "deadline passed",
-   "enriched": "rules",
+   "enriched": "ai",
    "first_seen": "2026-12-13",
    "hash": "e39d827a9b1d528c5990f7c08f01be018be0628814470531dc03f1a17235e27d",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "source": "EU Funding & Tenders"
   },
   "eu-HORIZON-CL5-2024-D2-01-02": {
@@ -892,7 +908,7 @@
    "enriched": "rules",
    "first_seen": "2026-12-13",
    "hash": "0f5f38662bf70b42b9f42b6af51701478987118d5f5e146eea835c49597b4193",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "source": "EU Funding & Tenders"
   },
   "eu-HORIZON-CL5-2024-D3-01-04": {
@@ -900,7 +916,7 @@
    "enriched": "rules",
    "first_seen": "2026-12-13",
    "hash": "d708d91c31d2405ac052d13cdbc001dc8aede2d0e253021fc54855ef3235e6f8",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "source": "EU Funding & Tenders"
   },
   "eu-HORIZON-CL5-2024-D3-01-09": {
@@ -908,14 +924,14 @@
    "enriched": "rules",
    "first_seen": "2026-12-13",
    "hash": "f4ea88511731ecbce532c11bc431b64a93d660923265433d26a619c8ecd68c90",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "source": "EU Funding & Tenders"
   },
   "eu-HORIZON-CL5-2027-01-D1-07": {
    "enriched": "rules",
    "first_seen": "2026-12-13",
    "hash": "1720fd78ba6db5447ff50b0147575fb8d2bd30f1fc555d610764e98fca5d719b",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "source": "EU Funding & Tenders"
   },
   "eu-HORIZON-CL5-2027-01-D1-08": {
@@ -923,7 +939,7 @@
    "enriched": "source",
    "first_seen": "2026-12-13",
    "hash": "f945d7903783fe9b1beeb594c7ade77c6852fe055e6fa5765655ea5ea597039e",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "source": "EU Funding & Tenders"
   },
   "eu-HORIZON-CL5-2027-01-D1-09": {
@@ -931,7 +947,7 @@
    "enriched": "source",
    "first_seen": "2026-12-13",
    "hash": "8e9909aa2bf63909413f639d4e4c97abd5683db4f15912d060e6bbea47e5a980",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "source": "EU Funding & Tenders"
   },
   "eu-HORIZON-CL5-2027-01-D1-10": {
@@ -939,14 +955,14 @@
    "enriched": "source",
    "first_seen": "2026-12-13",
    "hash": "d7f6a3e16526c7646578ebf46f4d39c59311223c27bc7d03066ae5ed2681ede8",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "source": "EU Funding & Tenders"
   },
   "eu-HORIZON-CL5-2027-01-D1-11": {
    "enriched": "rules",
    "first_seen": "2026-12-13",
    "hash": "0e96b4209dd201fb6ac880d1352622dc6b78cac9f4e7f4c26ca47900ef1590ce",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "source": "EU Funding & Tenders"
   },
   "eu-HORIZON-CL5-2027-01-D1-12": {
@@ -954,7 +970,7 @@
    "enriched": "source",
    "first_seen": "2026-12-13",
    "hash": "106b8ca40bfe4a6d5bcabad2520b9f855934f5f3a803df412a83c59d860415d1",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "source": "EU Funding & Tenders"
   },
   "eu-HORIZON-CL5-2027-02-D3-07": {
@@ -962,7 +978,7 @@
    "enriched": "source",
    "first_seen": "2026-12-13",
    "hash": "6cf7310546f0cac77b0571ece84974f794c86bbaba545413d678d050022a44de",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "source": "EU Funding & Tenders"
   },
   "eu-HORIZON-CL5-2027-02-D3-08": {
@@ -970,7 +986,7 @@
    "enriched": "source",
    "first_seen": "2026-12-13",
    "hash": "9559ec49d634794334038bdd5e7436862ceb44c47664063b067c439edb4a8cdb",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "source": "EU Funding & Tenders"
   },
   "eu-HORIZON-CL5-2027-02-D3-09": {
@@ -978,14 +994,14 @@
    "enriched": "source",
    "first_seen": "2026-12-13",
    "hash": "cbe2dd8977b2c2178d8ee05cb2972bc6eb102c4c528398d1e51efa0d256e073e",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "source": "EU Funding & Tenders"
   },
   "eu-HORIZON-CL5-2027-02-D3-10": {
    "enriched": "rules",
    "first_seen": "2026-12-13",
    "hash": "f0a004f94cb5e40fe3e79a52e6b02f7a446f3007676b832612bc01ebae1a6d36",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "source": "EU Funding & Tenders"
   },
   "eu-HORIZON-CL5-2027-02-D3-15": {
@@ -993,7 +1009,7 @@
    "enriched": "source",
    "first_seen": "2026-12-13",
    "hash": "c27396e8b6a0007f78f10e3035b0519454967e89adf60c2d45b1a22f1589a0f0",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "source": "EU Funding & Tenders"
   },
   "eu-HORIZON-CL5-2027-02-D3-24": {
@@ -1001,7 +1017,7 @@
    "enriched": "source",
    "first_seen": "2026-12-13",
    "hash": "3cb9cb13d44066714d3ac14e528471cb93a48b12732b4a935ad3d01c7b78ac50",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "source": "EU Funding & Tenders"
   },
   "eu-HORIZON-CL5-2027-02-D3-30": {
@@ -1009,7 +1025,79 @@
    "enriched": "source",
    "first_seen": "2026-12-13",
    "hash": "79b2186868ccb9c6346b994c211fc97eb2d5c9ca68e5d9a54be1f6f3d8d0c1f3",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
+   "source": "EU Funding & Tenders"
+  },
+  "eu-HORIZON-CL5-2027-03-D5-04": {
+   "dropped": "no participation route for Nigerian/African organisations",
+   "enriched": "source",
+   "first_seen": "2026-12-15",
+   "hash": "a17dfe66026ff835a28b02e5ce381b437918d47e638e17f7d16a2ceb5edd80c4",
+   "last_seen": "2026-12-15",
+   "source": "EU Funding & Tenders"
+  },
+  "eu-HORIZON-CL5-2027-03-D5-05": {
+   "dropped": "no participation route for Nigerian/African organisations",
+   "enriched": "source",
+   "first_seen": "2026-12-15",
+   "hash": "8d9d231b1c0e184c72de2386f364e375f035a89b46850502484d3fc76abccac3",
+   "last_seen": "2026-12-15",
+   "source": "EU Funding & Tenders"
+  },
+  "eu-HORIZON-CL5-2027-03-D5-06": {
+   "dropped": "no participation route for Nigerian/African organisations",
+   "enriched": "source",
+   "first_seen": "2026-12-15",
+   "hash": "fd8113ef61d758a4d607abf5d27555744386e491390700d495aec38acab488bc",
+   "last_seen": "2026-12-15",
+   "source": "EU Funding & Tenders"
+  },
+  "eu-HORIZON-CL5-2027-03-D5-08": {
+   "dropped": "no participation route for Nigerian/African organisations",
+   "enriched": "source",
+   "first_seen": "2026-12-15",
+   "hash": "c4b2273a476e14e276e284683f0683cdb717525624040cf59a40556c5df871ff",
+   "last_seen": "2026-12-15",
+   "source": "EU Funding & Tenders"
+  },
+  "eu-HORIZON-CL5-2027-03-D5-14": {
+   "dropped": "no participation route for Nigerian/African organisations",
+   "enriched": "source",
+   "first_seen": "2026-12-15",
+   "hash": "910791608ed5e7a28f093e57cd77d09dd2f3c8bfd4c530c140361053b523dfce",
+   "last_seen": "2026-12-15",
+   "source": "EU Funding & Tenders"
+  },
+  "eu-HORIZON-CL5-2027-03-D5-15": {
+   "dropped": "no participation route for Nigerian/African organisations",
+   "enriched": "source",
+   "first_seen": "2026-12-15",
+   "hash": "b63c175e9524109e0e210ec59ef3603ec1b13308c00a07f86914f123245041e6",
+   "last_seen": "2026-12-15",
+   "source": "EU Funding & Tenders"
+  },
+  "eu-HORIZON-CL5-2027-03-D5-17": {
+   "dropped": "no participation route for Nigerian/African organisations",
+   "enriched": "source",
+   "first_seen": "2026-12-15",
+   "hash": "ff3167d9c23a3be5eb225f0e62854b4e2d0f0065b4cbf06d061b659ff0fd06d3",
+   "last_seen": "2026-12-15",
+   "source": "EU Funding & Tenders"
+  },
+  "eu-HORIZON-CL5-2027-03-D5-18": {
+   "dropped": "no participation route for Nigerian/African organisations",
+   "enriched": "source",
+   "first_seen": "2026-12-15",
+   "hash": "91cbbcaac0525d649d99fafb7dab64b4ed73a60c0abc4b2ba3fa8c59298054ae",
+   "last_seen": "2026-12-15",
+   "source": "EU Funding & Tenders"
+  },
+  "eu-HORIZON-CL5-2027-04-Two-Stage-D5-09": {
+   "dropped": "no participation route for Nigerian/African organisations",
+   "enriched": "source",
+   "first_seen": "2026-12-15",
+   "hash": "baad11fd9d24aa2231ebcef4ae629ff3d6bef4503f0a56b39b3fecb217978f66",
+   "last_seen": "2026-12-15",
    "source": "EU Funding & Tenders"
   },
   "eu-HORIZON-CL5-2027-05-D4-06": {
@@ -1041,7 +1129,7 @@
    "enriched": "source",
    "first_seen": "2026-12-13",
    "hash": "3eee21e992c4ea6708dce285beb2d33b915b5c7e6e6149d59622f855913d2e3e",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "source": "EU Funding & Tenders"
   },
   "eu-HORIZON-CL6-2021-CLIMATE-01-02": {
@@ -1049,7 +1137,7 @@
    "enriched": "source",
    "first_seen": "2026-12-13",
    "hash": "05e2d6f265779f67921bf88468af0cd3bcd3d1438ec48bde2c3f8598ea87ca59",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "source": "EU Funding & Tenders"
   },
   "eu-HORIZON-CL6-2021-GOVERNANCE-01-21": {
@@ -1057,7 +1145,7 @@
    "enriched": "source",
    "first_seen": "2026-12-13",
    "hash": "a5213643d59cfc382870772913a9e0a49cae5db11c17f5298d27a3d575ef6798",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "source": "EU Funding & Tenders"
   },
   "eu-HORIZON-CL6-2022-GOVERNANCE-01-02": {
@@ -1065,7 +1153,7 @@
    "enriched": "source",
    "first_seen": "2026-12-13",
    "hash": "8c009ffe762e7b7f79991329a509c0458571519a2ce5002bd87a093cd9bab39b",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "source": "EU Funding & Tenders"
   },
   "eu-HORIZON-CL6-2023-FARM2FORK-01-9": {
@@ -1073,7 +1161,7 @@
    "enriched": "source",
    "first_seen": "2026-12-13",
    "hash": "29be88032cd4a72400f0d95c9f053bf880e25988895ef0f9b6526dd29c480306",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "source": "EU Funding & Tenders"
   },
   "eu-HORIZON-CL6-2023-GOVERNANCE-02-1": {
@@ -1081,7 +1169,7 @@
    "enriched": "rules",
    "first_seen": "2026-12-13",
    "hash": "3f0ff558b72bcb93598c0627a6a11992712cb2c433aba21764228befd758f8cf",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "source": "EU Funding & Tenders"
   },
   "eu-HORIZON-CL6-2024-CLIMATE-01-5": {
@@ -1089,7 +1177,7 @@
    "enriched": "source",
    "first_seen": "2026-12-13",
    "hash": "6be2bd805192b2691f75e503d310c38ba851f457c1e121a6ac9b93a0d4c67bfb",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "source": "EU Funding & Tenders"
   },
   "eu-HORIZON-CL6-2024-FARM2FORK-01-10": {
@@ -1097,7 +1185,7 @@
    "enriched": "rules",
    "first_seen": "2026-12-13",
    "hash": "74139073b5f0dd756d51473440bc0d26d509f73abd28f9f81f18a0e6cbaa821b",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "source": "EU Funding & Tenders"
   },
   "eu-HORIZON-CL6-2024-FARM2FORK-01-11": {
@@ -1105,7 +1193,7 @@
    "enriched": "rules",
    "first_seen": "2026-12-13",
    "hash": "61356574c6d70b35d5da6fa087d6cc777644b6ef4e8a7afcf860bccf05fbbf2c",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "source": "EU Funding & Tenders"
   },
   "eu-HORIZON-CL6-2024-GOVERNANCE-01-7": {
@@ -1113,7 +1201,7 @@
    "enriched": "source",
    "first_seen": "2026-12-13",
    "hash": "2ba0328b4846ae71aa305ae8837627a930e72dc70728ee99abf7de6340201268",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "source": "EU Funding & Tenders"
   },
   "eu-HORIZON-CL6-2025-01-CIRCBIO-15": {
@@ -1121,14 +1209,14 @@
    "enriched": "source",
    "first_seen": "2026-12-13",
    "hash": "c83de13362fcf1aa1e6da3db74e261e80df25adedb3ebdb04907bf60da729025",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "source": "EU Funding & Tenders"
   },
   "eu-HORIZON-CL6-2027-02-FARM2FORK-02-two-stage": {
    "enriched": "rules",
    "first_seen": "2026-12-13",
    "hash": "765c508bbb99ed5276b1996ac2139eb3c5293bc4e9b579e043c99b486f0d85ef",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "source": "EU Funding & Tenders"
   },
   "eu-HORIZON-EIC-2021-EEN-01-01": {
@@ -1136,7 +1224,7 @@
    "enriched": "source",
    "first_seen": "2026-12-13",
    "hash": "f45292c1127e7514e1efb05a837d6c9353b32a46f88a1f9deeaf03e8f63b33fc",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "source": "EU Funding & Tenders"
   },
   "eu-HORIZON-EIC-2023-TALENTS-01-01": {
@@ -1144,7 +1232,7 @@
    "enriched": "source",
    "first_seen": "2026-12-13",
    "hash": "7e437ff589a4b6bab19b3d01888d0d3bb0f2119fd19983e26e92af3380c3e52d",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "source": "EU Funding & Tenders"
   },
   "eu-HORIZON-EIC-2025-WOMENTECH": {
@@ -1152,7 +1240,7 @@
    "enriched": "source",
    "first_seen": "2026-12-13",
    "hash": "a92531a3ccbc452632f3a0d0a75bddf53328a2d61e966c4af813e7c0949c840b",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "source": "EU Funding & Tenders"
   },
   "eu-HORIZON-EIE-2021-INNOVSMES-01-01": {
@@ -1160,7 +1248,7 @@
    "enriched": "source",
    "first_seen": "2026-12-13",
    "hash": "e40a61f711487b64e7c0d2484342936ea56b7d1186d224c911da1f6ba017c95a",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "source": "EU Funding & Tenders"
   },
   "eu-HORIZON-EIE-2024-CONNECT-01-01": {
@@ -1168,7 +1256,7 @@
    "enriched": "rules",
    "first_seen": "2026-12-13",
    "hash": "de278870f112058ccbd53197a71ecd340a5254ab57aa5b5ace240aca7743350f",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "source": "EU Funding & Tenders"
   },
   "eu-HORIZON-EIT-2025-KIC-IBA-CC": {
@@ -1176,7 +1264,7 @@
    "enriched": "source",
    "first_seen": "2026-12-13",
    "hash": "ffdbdc4d2f3870f41c6b363502dc5ae8cb51fba09f2fd48967b94ce55c5aeb4c",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "source": "EU Funding & Tenders"
   },
   "eu-HORIZON-EIT-2025-KIC-IBA-EntrEduSkills": {
@@ -1192,7 +1280,7 @@
    "enriched": "source",
    "first_seen": "2026-12-13",
    "hash": "bd7087e7ed77aa07ae5dcf7a9ce64f60e77c39637afddaa4460b29d5c58e77ce",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "source": "EU Funding & Tenders"
   },
   "eu-HORIZON-EIT-2025-KIC-IBA-HEI": {
@@ -1200,7 +1288,7 @@
    "enriched": "source",
    "first_seen": "2026-12-13",
    "hash": "65903adc34c0670ccaecc000bd979e8cb54047ea26e7aebd139401905007a9e8",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "source": "EU Funding & Tenders"
   },
   "eu-HORIZON-EIT-2025-KIC-IBA-UM": {
@@ -1208,7 +1296,7 @@
    "enriched": "source",
    "first_seen": "2026-12-13",
    "hash": "bce224328b732fd8a982b6913808cdaa4890bcca647473ba07798acb110a0fd1",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "source": "EU Funding & Tenders"
   },
   "eu-HORIZON-EIT-2025-MOC-IBA": {
@@ -1216,7 +1304,7 @@
    "enriched": "source",
    "first_seen": "2026-12-13",
    "hash": "529a8f2f13d9cb7c6c68a287753289f15a0385306055ef07e331bb50916099cb",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "source": "EU Funding & Tenders"
   },
   "eu-HORIZON-HLTH-2021-CARE-05-04": {
@@ -1224,7 +1312,7 @@
    "enriched": "source",
    "first_seen": "2026-12-13",
    "hash": "63aedb182c7075dc7ea58f77ce5af9577ef1adb67b8c109e9e6e642973004c7e",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "source": "EU Funding & Tenders"
   },
   "eu-HORIZON-HLTH-2022-DISEASE-03-01": {
@@ -1232,7 +1320,7 @@
    "enriched": "source",
    "first_seen": "2026-12-13",
    "hash": "959413d20198640bbe205b0f34fc10a948e250e856316ff1a14fb5d0a1b771dd",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "source": "EU Funding & Tenders"
   },
   "eu-HORIZON-HLTH-2023-CARE-08-01": {
@@ -1240,7 +1328,7 @@
    "enriched": "source",
    "first_seen": "2026-12-13",
    "hash": "716312ec342add291b616cf3ddad9634fc5bae1de45a2bdba6ff98d16addde72",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "source": "EU Funding & Tenders"
   },
   "eu-HORIZON-HLTH-2024-CARE-04-04-two-stage": {
@@ -1248,7 +1336,7 @@
    "enriched": "source",
    "first_seen": "2026-12-13",
    "hash": "a6e2228a64805420628335220c8edf5921405980877d83eaade353708c602f0d",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "source": "EU Funding & Tenders"
   },
   "eu-HORIZON-HLTH-2024-DISEASE-09-01": {
@@ -1256,7 +1344,7 @@
    "enriched": "source",
    "first_seen": "2026-12-13",
    "hash": "f2bd68c2697106b523d8a56deb5010e29c75a12dd5b2d87ae57956a88c3e3146",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "source": "EU Funding & Tenders"
   },
   "eu-HORIZON-HLTH-2027-01-CARE-02": {
@@ -1264,7 +1352,7 @@
    "enriched": "source",
    "first_seen": "2026-12-13",
    "hash": "0f06e63c1e09cbfa38355eb88a8593958914d15e158662762632b980f512f6af",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "source": "EU Funding & Tenders"
   },
   "eu-HORIZON-HLTH-2027-01-DISEASE-05": {
@@ -1272,7 +1360,7 @@
    "enriched": "source",
    "first_seen": "2026-12-13",
    "hash": "1e4d9c41244e1667a7aa4d3d071c50123022c06fa9952c61af61547cf2ea01a3",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "source": "EU Funding & Tenders"
   },
   "eu-HORIZON-HLTH-2027-01-DISEASE-06": {
@@ -1280,7 +1368,7 @@
    "enriched": "source",
    "first_seen": "2026-12-13",
    "hash": "8d77badd5458a6c7f59309c98855bdc6788442361e89241302558d0febd0c254",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "source": "EU Funding & Tenders"
   },
   "eu-HORIZON-HLTH-2027-01-DISEASE-07": {
@@ -1288,7 +1376,7 @@
    "enriched": "source",
    "first_seen": "2026-12-13",
    "hash": "f7a474ddf3158bfc83e91c84701065dae24d0ef194ab1a5773700f3457774a54",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "source": "EU Funding & Tenders"
   },
   "eu-HORIZON-HLTH-2027-01-DISEASE-08": {
@@ -1296,14 +1384,14 @@
    "enriched": "source",
    "first_seen": "2026-12-13",
    "hash": "bc402fe37e69e5bc7b40e44afbda5f18285214196d238f6015f6b6316fb68d09",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "source": "EU Funding & Tenders"
   },
   "eu-HORIZON-HLTH-2027-01-DISEASE-10": {
    "enriched": "rules",
    "first_seen": "2026-12-13",
    "hash": "0f19ada331b43cac60dea3f89cffbeb40b618dfce8b78bf8713fe9ecea0feb6a",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "source": "EU Funding & Tenders"
   },
   "eu-HORIZON-HLTH-2027-01-ENVHLTH-MISSCLIMA-03": {
@@ -1311,7 +1399,7 @@
    "enriched": "source",
    "first_seen": "2026-12-13",
    "hash": "fea2c2db48306b28dc05367c2412c280bb15d560a6cf6a17a870cf204010dde8",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "source": "EU Funding & Tenders"
   },
   "eu-HORIZON-HLTH-2027-01-IND-01": {
@@ -1319,7 +1407,7 @@
    "enriched": "source",
    "first_seen": "2026-12-13",
    "hash": "4d18bb04954e672a3bd1c9fd941def8c79dbcc1539b08bf901ec5f1d48ae87a1",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "source": "EU Funding & Tenders"
   },
   "eu-HORIZON-HLTH-2027-01-STAYHLTH-01": {
@@ -1327,7 +1415,7 @@
    "enriched": "source",
    "first_seen": "2026-12-13",
    "hash": "f8afebf1694791bc46e328be552e79ca2f4e759488429f9cbfa10a820defd8fb",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "source": "EU Funding & Tenders"
   },
   "eu-HORIZON-HLTH-2027-02-DISEASE-01-two-stage": {
@@ -1335,14 +1423,14 @@
    "enriched": "source",
    "first_seen": "2026-12-13",
    "hash": "0d0d32381649985bf6c3169a90a0f052e9881b250fda82bd0b967e519282f695",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "source": "EU Funding & Tenders"
   },
   "eu-HORIZON-HLTH-2027-02-IND-02-two-stage": {
    "enriched": "rules",
    "first_seen": "2026-12-13",
    "hash": "be7cbe11d9c92a3df60c83ac295658c0f75cc87a296bd8b28c029f46b19c4e3e",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "source": "EU Funding & Tenders"
   },
   "eu-HORIZON-INFRA-2024-DEV-01-02": {
@@ -1350,7 +1438,7 @@
    "enriched": "rules",
    "first_seen": "2026-12-13",
    "hash": "2e8569400540efe397a4700f5a1237f9b453f3c4d2b181cc47402fe65fdb4617",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "source": "EU Funding & Tenders"
   },
   "eu-HORIZON-INFRA-2027-SERV-01-01": {
@@ -1358,7 +1446,7 @@
    "enriched": "source",
    "first_seen": "2026-12-13",
    "hash": "78576c00453b3415b72e16a580ecc1a22e9a6a820b5d36fcc03892498cd0a397",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "source": "EU Funding & Tenders"
   },
   "eu-HORIZON-JU-CBE-2024-CSA-01": {
@@ -1366,7 +1454,7 @@
    "enriched": "source",
    "first_seen": "2026-12-13",
    "hash": "9fb2f68b178ef267f16219a9a14b49c019773ab615cc72fdbbb773c80db59c08",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "source": "EU Funding & Tenders"
   },
   "eu-HORIZON-JU-GH-EDCTP3-2023-01-01": {
@@ -1374,7 +1462,7 @@
    "enriched": "rules",
    "first_seen": "2026-12-13",
    "hash": "a3fd56f64405a22a15d960f804bcf78c1d16d4bab98d472cb8caddf380caee40",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "source": "EU Funding & Tenders"
   },
   "eu-HORIZON-JU-GH-EDCTP3-2023-01-02": {
@@ -1382,7 +1470,7 @@
    "enriched": "rules",
    "first_seen": "2026-12-13",
    "hash": "a8afea5f76b913af92bca3b50c51fcf036fc80bf699d49b13066b7b47a1440ef",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "source": "EU Funding & Tenders"
   },
   "eu-HORIZON-JU-GH-EDCTP3-2023-01-03": {
@@ -1390,7 +1478,7 @@
    "enriched": "rules",
    "first_seen": "2026-12-13",
    "hash": "d924730727ac58d1b88b540b7ca65d69a2fa882c9db9d3c491cfd9054a64ae7b",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "source": "EU Funding & Tenders"
   },
   "eu-HORIZON-JU-GH-EDCTP3-2023-01-04": {
@@ -1398,7 +1486,7 @@
    "enriched": "rules",
    "first_seen": "2026-12-13",
    "hash": "d0dd322abba715d60a13b3d540f25ed233796746f0a77c8a085834c542473988",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "source": "EU Funding & Tenders"
   },
   "eu-HORIZON-JU-GH-EDCTP3-2023-01-05": {
@@ -1406,7 +1494,7 @@
    "enriched": "rules",
    "first_seen": "2026-12-13",
    "hash": "151d49a232e727314a4d9074ff41b06af57123ec93058aab390b882f34265a18",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "source": "EU Funding & Tenders"
   },
   "eu-HORIZON-JU-GH-EDCTP3-2023-02-01-two-stage": {
@@ -1414,7 +1502,7 @@
    "enriched": "rules",
    "first_seen": "2026-12-13",
    "hash": "91da066711602f95ae9276bdf2acc930b3a4718e298072ddd05b0eaacd2f46a4",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "source": "EU Funding & Tenders"
   },
   "eu-HORIZON-JU-GH-EDCTP3-2023-02-02-two-stage": {
@@ -1422,7 +1510,7 @@
    "enriched": "rules",
    "first_seen": "2026-12-13",
    "hash": "20d000439d6053bbd94b8529be73263babffb5ddf76357d9b533972a7df665af",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "source": "EU Funding & Tenders"
   },
   "eu-HORIZON-MISS-2023-OCEAN-01-01": {
@@ -1430,7 +1518,7 @@
    "enriched": "source",
    "first_seen": "2026-12-13",
    "hash": "32c1d7ea616e32af28b78628b0ca7b8021a6b5e15f78faac4a0bd7f87af19a3e",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "source": "EU Funding & Tenders"
   },
   "eu-HORIZON-MISS-2023-OCEAN-SOIL-01-01": {
@@ -1438,7 +1526,7 @@
    "enriched": "rules",
    "first_seen": "2026-12-13",
    "hash": "7bc143d065fed5f3566c0294b2ec968265d2f98eabcd06ca9aa4d7931ec92123",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "source": "EU Funding & Tenders"
   },
   "eu-HORIZON-MISS-2024-OCEAN-IBA": {
@@ -1446,7 +1534,7 @@
    "enriched": "source",
    "first_seen": "2026-12-13",
    "hash": "25e0e21e8e20176c5a71e08923c0603efd8d9f39bce4ad5e18533a4f8b0a35a2",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "source": "EU Funding & Tenders"
   },
   "eu-HORIZON-MSCA-2023-PF-01-01": {
@@ -1462,7 +1550,7 @@
    "enriched": "source",
    "first_seen": "2026-12-13",
    "hash": "adaa5bbb1ea9880305cd187cd42fce0b997dc5910a2e22937df55589170e2bca",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "source": "EU Funding & Tenders"
   },
   "eu-HORIZON-MSCA-2027-COFUND-02-01": {
@@ -1470,7 +1558,7 @@
    "enriched": "source",
    "first_seen": "2026-12-13",
    "hash": "594489ac138459d1a6ac803297dfb7d61cdec864e8b3d9b4c5c3f4e20f3d6b9d",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "source": "EU Funding & Tenders"
   },
   "eu-HORIZON-NATURE-2027-04-01": {
@@ -1478,7 +1566,7 @@
    "enriched": "source",
    "first_seen": "2026-12-13",
    "hash": "aa897fb0bfed3487bd81848348ed0ea7b9dc94683c6b9413addd005f4abb2481",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "source": "EU Funding & Tenders"
   },
   "eu-HORIZON-WIDERA-2025-04-ACCESS-01": {
@@ -1486,7 +1574,7 @@
    "enriched": "source",
    "first_seen": "2026-12-13",
    "hash": "f9b4c3cbe7b4e83905daf39cabdaa3320fc70329f30445399bb50f5033d73c56",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "source": "EU Funding & Tenders"
   },
   "eu-HORIZON-WIDERA-2025-06-ERA-01": {
@@ -1502,7 +1590,7 @@
    "enriched": "source",
    "first_seen": "2026-12-13",
    "hash": "af83f0634a430ced7234f29e48e0247e2dc77b9559cbff0f087cffecea2cc089",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "source": "EU Funding & Tenders"
   },
   "eu-HORIZON-WIDERA-2027-05-ERA-01": {
@@ -1510,7 +1598,7 @@
    "enriched": "source",
    "first_seen": "2026-12-13",
    "hash": "39870cb494ebe6ce5cf16c8a30611b1d35eb0e5433b0be8127881d5a2d4cac87",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "source": "EU Funding & Tenders"
   },
   "eu-HORIZON-WIDERA-2027-05-ERA-02": {
@@ -1518,7 +1606,7 @@
    "enriched": "source",
    "first_seen": "2026-12-13",
    "hash": "d2a2f0a6f5b96cfd863a3124740b55b759e6d487de901f4c58bc17cee71e6e5f",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "source": "EU Funding & Tenders"
   },
   "eu-HORIZON-WIDERA-2027-05-ERA-03": {
@@ -1526,7 +1614,7 @@
    "enriched": "source",
    "first_seen": "2026-12-13",
    "hash": "a8529aec081a33d47898d3d361a07b2a1bf0c8b6ce47c08d3ca57dcd01d0ec25",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "source": "EU Funding & Tenders"
   },
   "eu-HORIZON-WIDERA-2027-05-ERA-04": {
@@ -1534,7 +1622,7 @@
    "enriched": "source",
    "first_seen": "2026-12-13",
    "hash": "95aa635079e4165061ae5a4f3711353482e48b29bd7501ac0533590325f67606",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "source": "EU Funding & Tenders"
   },
   "eu-HORIZON-WIDERA-2027-05-ERA-05": {
@@ -1542,7 +1630,7 @@
    "enriched": "source",
    "first_seen": "2026-12-13",
    "hash": "755dfeefc3de91668755fd531de1bb4089d42cf6851c4447f869d84c84091242",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "source": "EU Funding & Tenders"
   },
   "eu-I3-2024-INV2a": {
@@ -1550,7 +1638,7 @@
    "enriched": "source",
    "first_seen": "2026-12-13",
    "hash": "8b1f3bc926ebe25debee3711f09d85964b1190a17c1cb55f482e940f6a4975b0",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "source": "EU Funding & Tenders"
   },
   "eu-ICT-49-2020": {
@@ -1558,7 +1646,15 @@
    "enriched": "source",
    "first_seen": "2026-12-13",
    "hash": "4c6441db5e2e2d80e3f269f31d731a318a683fb2043820eb372e86c4bb620355",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
+   "source": "EU Funding & Tenders"
+  },
+  "eu-ISF-2026-TF2-AG-CYBER-DIGITAL": {
+   "dropped": "no participation route for Nigerian/African organisations",
+   "enriched": "source",
+   "first_seen": "2026-12-15",
+   "hash": "d5806cf257fa8ca5f53fd271cef5dd88f035dcee6bb350c6ba14105b7e4b8f97",
+   "last_seen": "2026-12-15",
    "source": "EU Funding & Tenders"
   },
   "eu-LIFE-2025-CET-EUCF": {
@@ -1566,7 +1662,7 @@
    "enriched": "source",
    "first_seen": "2026-12-13",
    "hash": "4cfb5046073f6509d511d1e703be3cc91de83818359d3f7aea657b332ddea7b9",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "source": "EU Funding & Tenders"
   },
   "eu-NDICI-2023-MOBAF": {
@@ -1574,14 +1670,14 @@
    "enriched": "rules",
    "first_seen": "2026-12-13",
    "hash": "2a0140fcc4526316c513f301879feb73ac70c9e8c590456018d88267a062f827",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "source": "EU Funding & Tenders"
   },
   "eu-NDICI-2026-MOBAF": {
    "enriched": "rules",
    "first_seen": "2026-12-13",
    "hash": "bb5430f38b15c8d4c03675def3efb4def7408c99f2c0bf4ceab32ec1964b1133",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "source": "EU Funding & Tenders"
   },
   "eu-SMP-COSME-2021-CLUSTER-01": {
@@ -1589,7 +1685,7 @@
    "enriched": "source",
    "first_seen": "2026-12-13",
    "hash": "f521595d4f90c21235ae918f994af25570bef07755863596d3fb6fd6deaa7f4d",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "source": "EU Funding & Tenders"
   },
   "eu-SMP-COSME-2021-TOURSME-01": {
@@ -1597,7 +1693,7 @@
    "enriched": "source",
    "first_seen": "2026-12-13",
    "hash": "5517cf04ecb1014e18f1f1ab4e4982103419185422a134774a7c94af46a83ab3",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "source": "EU Funding & Tenders"
   },
   "eu-SMP-COSME-2024-CLUSTER-01": {
@@ -1605,7 +1701,7 @@
    "enriched": "source",
    "first_seen": "2026-12-13",
    "hash": "0f24dbe523fce6d03760ade0807957fcde90a5ace53060b87490f7b75602473c",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "source": "EU Funding & Tenders"
   },
   "eu-SMP-COSME-2026-EUJAPAN-IBA": {
@@ -1613,21 +1709,85 @@
    "enriched": "source",
    "first_seen": "2026-12-13",
    "hash": "55e4e5005171efbef0f3a2ff8cfd9c8c319ce26312f0afc3ea0ae8d8aeba324b",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "source": "EU Funding & Tenders"
+  },
+  "gg-360262": {
+   "dropped": "unrestricted but no international focus",
+   "enriched": "source",
+   "first_seen": "2026-12-15",
+   "hash": "cb9464425836e8e157d6ebf228c4d358357213a0ae29b3d1953b8dc9c6043cfa",
+   "last_seen": "2026-12-15",
+   "source": "Grants.gov"
+  },
+  "gg-360576": {
+   "dropped": "no close date and posted more than 365 days ago",
+   "enriched": "source",
+   "first_seen": "2026-12-15",
+   "hash": "b5b248179ec9c08bf41c81b895cd8a8491919f9c51d978ab4f31c6f86f8e84fb",
+   "last_seen": "2026-12-15",
+   "source": "Grants.gov"
+  },
+  "gg-360581": {
+   "dropped": "foreign applicants excluded",
+   "enriched": "source",
+   "first_seen": "2026-12-15",
+   "hash": "40cf61ec5099cbf63101fc041323c052f578e414f4b9ac44512d7fe2e66675a0",
+   "last_seen": "2026-12-15",
+   "source": "Grants.gov"
+  },
+  "gg-360593": {
+   "dropped": "foreign applicants excluded",
+   "enriched": "source",
+   "first_seen": "2026-12-15",
+   "hash": "80e7e5766248456670ee65084921e979882b8d0d3042c18542c2cbdcb2d8fde6",
+   "last_seen": "2026-12-15",
+   "source": "Grants.gov"
+  },
+  "gg-360611": {
+   "dropped": "foreign applicants excluded",
+   "enriched": "source",
+   "first_seen": "2026-12-15",
+   "hash": "a40daf8780ef22c7a075ac9fd661079e773bd9bcd7cc47a257c22bc67833c762",
+   "last_seen": "2026-12-15",
+   "source": "Grants.gov"
+  },
+  "gg-360613": {
+   "dropped": "foreign applicants excluded",
+   "enriched": "source",
+   "first_seen": "2026-12-15",
+   "hash": "0242bf103ec01c9eeba31c95729298bf6cb8151ab819d1b0fd000b1a51938885",
+   "last_seen": "2026-12-15",
+   "source": "Grants.gov"
+  },
+  "gg-360680": {
+   "dropped": "no close date and posted more than 365 days ago",
+   "enriched": "source",
+   "first_seen": "2026-12-15",
+   "hash": "06226553698853b1c67209cf0dede71a61a70e96304d3e8ce1c99306bf28b24f",
+   "last_seen": "2026-12-15",
+   "source": "Grants.gov"
+  },
+  "gg-360883": {
+   "dropped": "eligibility limited to US applicant types",
+   "enriched": "source",
+   "first_seen": "2026-12-15",
+   "hash": "d0b58a58fd8760028112c6811c5218235cd9bcb47216d8d765f699f21bf4a4e3",
+   "last_seen": "2026-12-15",
+   "source": "Grants.gov"
   },
   "gg-361239": {
    "enriched": "rules",
    "first_seen": "2026-12-14",
    "hash": "66936290bc39fe02c63575268404ef8beec1759b6c3d4e5f6b0c2ab586ebf22a",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "source": "Grants.gov"
   },
   "gg-361242": {
    "enriched": "rules",
    "first_seen": "2026-12-14",
    "hash": "2e876d9795473f41f1022459403e94f42946ddb6bbd1269d168db8fbd94b1be8",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "source": "Grants.gov"
   },
   "gg-361284": {
@@ -1635,7 +1795,7 @@
    "enriched": "source",
    "first_seen": "2026-12-14",
    "hash": "cbcc8810fc58bba975580bc2abbee57ba63edd368e2eae03684501810fa241e3",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "source": "Grants.gov"
   },
   "gg-361526": {
@@ -1643,7 +1803,7 @@
    "enriched": "source",
    "first_seen": "2026-12-14",
    "hash": "3aa6ade77e1f5e184f6fd6949274a5c16142bdb2dc40d850d2eaaa966648ee7c",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "source": "Grants.gov"
   },
   "gg-361608": {
@@ -1651,7 +1811,7 @@
    "enriched": "source",
    "first_seen": "2026-12-14",
    "hash": "74a56ecd476261b3f73f7f28e224e67b4d4b3d9396a57103c5162c082beb05bb",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "source": "Grants.gov"
   },
   "gg-361614": {
@@ -1659,7 +1819,7 @@
    "enriched": "source",
    "first_seen": "2026-12-14",
    "hash": "2e347451e545afbddfbd9be24bdb954da3438f73c8f58922201675b6b9656198",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "source": "Grants.gov"
   },
   "gg-361754": {
@@ -1667,7 +1827,7 @@
    "enriched": "source",
    "first_seen": "2026-12-14",
    "hash": "23697f499dfecd80e393e3320cf26a0715b6ce23896d8fe19a36f4a1c8026bf1",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "source": "Grants.gov"
   },
   "gg-362034": {
@@ -1675,28 +1835,28 @@
    "enriched": "source",
    "first_seen": "2026-12-14",
    "hash": "e1e6967c3762758907def71778a0bbb7aee462ebd2183995a62c313584d264ab",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "source": "Grants.gov"
   },
   "gg-362061": {
    "enriched": "rules",
    "first_seen": "2026-12-14",
    "hash": "0b167c38b055460dbd4c9291d431bc1620e6744708b151fea610a45c11bea69a",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "source": "Grants.gov"
   },
   "gg-362062": {
    "enriched": "rules",
    "first_seen": "2026-12-14",
    "hash": "6e68be3511688fba3ee10f6d527e010a50050b642c9d2894ce869e435c3c011e",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "source": "Grants.gov"
   },
   "gg-362063": {
    "enriched": "rules",
    "first_seen": "2026-12-14",
    "hash": "e4747e1e821a31d4a64e266c3ed7116be86591b1f581a680e7181abf30e6b197",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "source": "Grants.gov"
   },
   "gg-362303": {
@@ -1704,7 +1864,7 @@
    "enriched": "source",
    "first_seen": "2026-12-14",
    "hash": "8cd83843d0f2a40a7ec2de94321d25548d2404ed0f22cbe89ff3ad4d3d7cec4a",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "source": "Grants.gov"
   },
   "gg-362394": {
@@ -1712,7 +1872,7 @@
    "enriched": "source",
    "first_seen": "2026-12-14",
    "hash": "eca6dc68765b7c7c7919f9bf3c30801c21743131a90ae1be335d2d160c90dc0b",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "source": "Grants.gov"
   },
   "gg-362498": {
@@ -1720,7 +1880,7 @@
    "enriched": "source",
    "first_seen": "2026-12-14",
    "hash": "7840a1a323cfb85d4efd3c00e8c08b61af5ed29d3fd7f0ed34bcda7b334f2829",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "source": "Grants.gov"
   },
   "gg-362574": {
@@ -1728,7 +1888,7 @@
    "enriched": "source",
    "first_seen": "2026-12-14",
    "hash": "fdb7178f7e910eb4ef525bcc2286be590a9d4af0932a786e01f8b36985c30343",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "source": "Grants.gov"
   },
   "gg-362672": {
@@ -1736,7 +1896,7 @@
    "enriched": "source",
    "first_seen": "2026-12-14",
    "hash": "a990a6454d33abcc585a2401cb13f3953d07f394ae18bae7e400b17b7d38fd53",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "source": "Grants.gov"
   },
   "gg-362681": {
@@ -1744,7 +1904,7 @@
    "enriched": "source",
    "first_seen": "2026-12-14",
    "hash": "ac1743dc2ff6075042cd4dbf4462b64902c55f00fcde7e5d465a939e8286dd91",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "source": "Grants.gov"
   },
   "gg-362731": {
@@ -1752,7 +1912,7 @@
    "enriched": "source",
    "first_seen": "2026-12-14",
    "hash": "a0adf373ded74fdb2483b5bf43271fb21570f8e11d2b33099af79c88bb55910d",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "source": "Grants.gov"
   },
   "gg-362749": {
@@ -1760,7 +1920,7 @@
    "enriched": "source",
    "first_seen": "2026-12-14",
    "hash": "265c1aa81cb9e6b79df85bd6e49efac3a3b03796fd200c17861482882bdebd89",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "source": "Grants.gov"
   },
   "gg-363159": {
@@ -1768,7 +1928,7 @@
    "enriched": "source",
    "first_seen": "2026-12-14",
    "hash": "8380d6f9d38c86bb4215549021e0d7aa55a45c455e23764d4b26ff91878a148c",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "source": "Grants.gov"
   },
   "gg-363330": {
@@ -1776,7 +1936,7 @@
    "enriched": "source",
    "first_seen": "2026-12-14",
    "hash": "20cd90f1d924461d54816a3637b43514cf83db90a5b3da0ddef3248120e62953",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "source": "Grants.gov"
   },
   "gg-363383": {
@@ -1784,7 +1944,7 @@
    "enriched": "source",
    "first_seen": "2026-12-14",
    "hash": "a290eaa4f5be3b0d29c3ca187c32c0173a53d7483857c6a779bb2e2e2ce291e0",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "source": "Grants.gov"
   },
   "gg-363384": {
@@ -1792,7 +1952,7 @@
    "enriched": "source",
    "first_seen": "2026-12-14",
    "hash": "64dacecf8d83c6d254c09bac9075f25f2557dcc0d71a49a5d654d4b2c1faa120",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "source": "Grants.gov"
   },
   "gg-363416": {
@@ -1800,7 +1960,7 @@
    "enriched": "source",
    "first_seen": "2026-12-14",
    "hash": "a1de8baeedc3d3b169046c82db712a6e652298982d97ed059282105a7023f4a8",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "source": "Grants.gov"
   },
   "gg-363446": {
@@ -1808,14 +1968,14 @@
    "enriched": "source",
    "first_seen": "2026-12-14",
    "hash": "3373ba4792c63b5c1a500b584c83a1f190738bd3f055373189144dcb4e1e02f1",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "source": "Grants.gov"
   },
   "gg-363448": {
    "enriched": "rules",
    "first_seen": "2026-12-14",
    "hash": "e86e7b287b8f2dab0a25548fd4b79939068fbb5624dfda421a72c2c1ddacd679",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "source": "Grants.gov"
   },
   "gg-363526": {
@@ -1823,7 +1983,7 @@
    "enriched": "source",
    "first_seen": "2026-12-14",
    "hash": "bf6c788e8f945c14643fa40f265579bff1a0444e2d5abd1a32d452a5c4304c01",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "source": "Grants.gov"
   },
   "gg-363530": {
@@ -1831,14 +1991,14 @@
    "enriched": "source",
    "first_seen": "2026-12-14",
    "hash": "3f26ccfae9371d7009db39ce2f4ded41551b680f72d5b14a1649769abd045f5c",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "source": "Grants.gov"
   },
   "gg-363591": {
    "enriched": "rules",
    "first_seen": "2026-12-14",
    "hash": "6dc32363c64c92582b59ce288067e41fb330f4b3fc03556509be7d0b5e0b70d9",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "source": "Grants.gov"
   },
   "gg-363692": {
@@ -1846,7 +2006,7 @@
    "enriched": "source",
    "first_seen": "2026-12-14",
    "hash": "fa13005777431240b91e597315d53c4008d51d753f506c2afb8639844516ef64",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "source": "Grants.gov"
   },
   "gg-363715": {
@@ -1854,21 +2014,21 @@
    "enriched": "source",
    "first_seen": "2026-12-14",
    "hash": "b1c4c71105b9e081c29494356849f537ea3a5c9473c6b89577209db0c67a23c5",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "source": "Grants.gov"
   },
   "gg-363729": {
    "enriched": "rules",
    "first_seen": "2026-12-13",
    "hash": "b52d9d6bd0a5ff5620fe282142c516b197465e0abf48c9bea5516bf4f272ad27",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "source": "Grants.gov"
   },
   "gg-363745": {
    "enriched": "rules",
    "first_seen": "2026-12-13",
    "hash": "9a67938e639cb3ce085634ffd1e063081e59c4ffd09aa40ecc43796f712073aa",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "source": "Grants.gov"
   },
   "gg-363786": {
@@ -1876,7 +2036,7 @@
    "enriched": "source",
    "first_seen": "2026-12-13",
    "hash": "f799dc6efb778321ed24e3ff25ac2f4717d288fc79c962d16c8bdf1df77e1c7d",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "source": "Grants.gov"
   },
   "gg-363789": {
@@ -1884,21 +2044,21 @@
    "enriched": "source",
    "first_seen": "2026-12-13",
    "hash": "32de826fe27f1c9dc2f92f99cc2eb04243844939d610544961560b4b63644004",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "source": "Grants.gov"
   },
   "gg-363912": {
    "enriched": "rules",
    "first_seen": "2026-12-13",
    "hash": "338949715464b020d642fda60ba8fa6f6b768edc21385f15011dc548619b7782",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "source": "Grants.gov"
   },
   "gg-363945": {
    "enriched": "rules",
    "first_seen": "2026-12-13",
    "hash": "641b4780fa8c73c66990313b5a090c06823a91a2cf6fa40be17036740b129dd1",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "source": "Grants.gov"
   },
   "gg-363946": {
@@ -1906,7 +2066,7 @@
    "enriched": "source",
    "first_seen": "2026-12-13",
    "hash": "614b32827b52f4c987cf2532a92a0dbb62a19c7a8cef9b57b8be8326fcf6fa39",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "source": "Grants.gov"
   },
   "gg-363958": {
@@ -1914,7 +2074,7 @@
    "enriched": "source",
    "first_seen": "2026-12-13",
    "hash": "863f2c6359a6ea5933981f643c4f2a60896d80976e759b2b9dd76f84b833b65f",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "source": "Grants.gov"
   },
   "gg-363993": {
@@ -1922,7 +2082,7 @@
    "enriched": "source",
    "first_seen": "2026-12-13",
    "hash": "c2bd276c8c0bafc67e71e152f8aacf4c214b08b153ccf4ec99caa3433cf444d3",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "source": "Grants.gov"
   },
   "gg-364021": {
@@ -1930,7 +2090,7 @@
    "enriched": "source",
    "first_seen": "2026-12-13",
    "hash": "0005a4d1650a938f99250ff5aa7ccb3bc32dbaa6d5496e455430e27060b910d9",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "source": "Grants.gov"
   },
   "gg-364032": {
@@ -1938,7 +2098,7 @@
    "enriched": "source",
    "first_seen": "2026-12-13",
    "hash": "54081150ce1ba1e1985fd96326cea4480f65af80806a798c8733f89959d90d7e",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "source": "Grants.gov"
   },
   "gg-364039": {
@@ -1946,35 +2106,35 @@
    "enriched": "source",
    "first_seen": "2026-12-13",
    "hash": "dfb8c6ac7ce6e01c3f9f988aebc4ded4ed6f68f377d3a7057dfe7ac1fcfde2df",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "source": "Grants.gov"
   },
   "gg-364069": {
    "enriched": "rules",
    "first_seen": "2026-12-13",
    "hash": "ce744b4cd5e004ddb889e7f8c8a24f14f08be424315f6462e11dd2259b6bd141",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "source": "Grants.gov"
   },
   "gg-364099": {
    "enriched": "rules",
    "first_seen": "2026-12-13",
    "hash": "363e04e827958226c37f0a17aa5ad9f761160df563a3731e8f1c4db3e29ee2d2",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "source": "Grants.gov"
   },
   "gg-364130": {
    "enriched": "rules",
    "first_seen": "2026-12-13",
    "hash": "286edf7f8e05385d13df97aa0a420a219ff61f2f6184a89bde056ce0d755a44f",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "source": "Grants.gov"
   },
   "gg-364142": {
    "enriched": "rules",
    "first_seen": "2026-12-13",
    "hash": "4dea0df3ae65b6495bc4ab495e5c3a156ca6bb83ae015c3547311566f7862baa",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "source": "Grants.gov"
   },
   "gg-364144": {
@@ -1982,7 +2142,7 @@
    "enriched": "source",
    "first_seen": "2026-12-13",
    "hash": "4da2dff5ec6dffd8d3b741e9509c826daf21667eda84e49882050185a6e6d0f7",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "source": "Grants.gov"
   },
   "gg-364147": {
@@ -1990,7 +2150,7 @@
    "enriched": "source",
    "first_seen": "2026-12-13",
    "hash": "8e0e756346405193cb6e3d0bb69c96b41594ca34c89ceece97121f1e3f940c49",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "source": "Grants.gov"
   },
   "gg-364164": {
@@ -1998,7 +2158,7 @@
    "enriched": "source",
    "first_seen": "2026-12-13",
    "hash": "82a4c2f9566eb5add1e9f70af5aaaedbc36966b3ac31a5fbd6edefd15bb819c9",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "source": "Grants.gov"
   },
   "gg-364171": {
@@ -2006,14 +2166,14 @@
    "enriched": "source",
    "first_seen": "2026-12-13",
    "hash": "02c84eb15f19fcb3777f504fb8074a0ce9325bbbe369bfc9c67b5965fcadd641",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "source": "Grants.gov"
   },
   "gg-364174": {
    "enriched": "rules",
    "first_seen": "2026-12-13",
    "hash": "67ce92bf9b1181b7c04f9db766fe5eb2221bfbb49e0edfd8f0e87036658a5c8c",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "source": "Grants.gov"
   },
   "gg-364198": {
@@ -2021,7 +2181,7 @@
    "enriched": "source",
    "first_seen": "2026-12-13",
    "hash": "ad8aac5a4e05b69c8d4b0ac358f4ef175fe5ce7c7414e339751bc4cff972c1a3",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "source": "Grants.gov"
   },
   "gg-364199": {
@@ -2029,7 +2189,7 @@
    "enriched": "source",
    "first_seen": "2026-12-13",
    "hash": "f9d014ebbd0b676d09ca320ee9ac9af51a0be33e471b61a56fd19a1fdc9527c3",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "source": "Grants.gov"
   },
   "gg-364200": {
@@ -2037,7 +2197,7 @@
    "enriched": "source",
    "first_seen": "2026-12-13",
    "hash": "93a1e59e76da66d279e008d598a3b5d477bb2950038b397ec134b6a09f35d740",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "source": "Grants.gov"
   },
   "gg-364206": {
@@ -2045,7 +2205,7 @@
    "enriched": "source",
    "first_seen": "2026-12-13",
    "hash": "1ce33d06861f7939395bd42596d3f8186957a3b129937745b0544d5373ca4379",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "source": "Grants.gov"
   },
   "gg-364214": {
@@ -2053,7 +2213,7 @@
    "enriched": "source",
    "first_seen": "2026-12-13",
    "hash": "065fdebf10f26f4031efe76dfe36548fe5d98e9e42e4452bec9da5654f0e85b5",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "source": "Grants.gov"
   },
   "gg-364215": {
@@ -2061,7 +2221,7 @@
    "enriched": "source",
    "first_seen": "2026-12-13",
    "hash": "3eeb5372083812b42c5eb81fc89582ea847d54860fdafb1e7a32f24589ab8abd",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "source": "Grants.gov"
   },
   "gg-364217": {
@@ -2069,7 +2229,7 @@
    "enriched": "source",
    "first_seen": "2026-12-13",
    "hash": "5861278d42bdb4af3768a661884fac9be9306bc581aa25f605bdaac0e683b545",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "source": "Grants.gov"
   },
   "gg-364221": {
@@ -2077,7 +2237,7 @@
    "enriched": "source",
    "first_seen": "2026-12-13",
    "hash": "9563fefda9360aec03307dff6f751889d3595424f696758c4e1cc0b043554cd6",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "source": "Grants.gov"
   },
   "gg-364223": {
@@ -2085,7 +2245,7 @@
    "enriched": "source",
    "first_seen": "2026-12-13",
    "hash": "15113d513dc2ad8a951f4fffb6c4385dcd6f13e944abdab74afc0a44528c5386",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "source": "Grants.gov"
   },
   "gg-364255": {
@@ -2093,7 +2253,7 @@
    "enriched": "source",
    "first_seen": "2026-12-13",
    "hash": "a2ea6ecc6567efb33476e81813217496d79c95f6c8e713bd8efd41b2e6b8626b",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "source": "Grants.gov"
   },
   "gg-364280": {
@@ -2101,7 +2261,7 @@
    "enriched": "source",
    "first_seen": "2026-12-13",
    "hash": "d0765f523dce8bc83d922dae2a09e926c5e0d27981e7e3b27d43db5c7e6ab6e0",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "source": "Grants.gov"
   },
   "gg-364298": {
@@ -2109,7 +2269,7 @@
    "enriched": "source",
    "first_seen": "2026-12-13",
    "hash": "1375cd1c917212e299f948a6a111855d6a49404d81dce8f4405b3b6fb4a84de9",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "source": "Grants.gov"
   },
   "gg-364302": {
@@ -2117,7 +2277,7 @@
    "enriched": "source",
    "first_seen": "2026-12-13",
    "hash": "82a7b6d30de427d8687f1f6dd35271e4fb4809a7887939fdda53d69c8183eff1",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "source": "Grants.gov"
   },
   "gg-364304": {
@@ -2125,7 +2285,7 @@
    "enriched": "source",
    "first_seen": "2026-12-13",
    "hash": "33227bd73ac78ddc56a051e9b8fd9030d504259ce8a2f67c22496f9c7e058d00",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "source": "Grants.gov"
   },
   "gg-364307": {
@@ -2133,7 +2293,7 @@
    "enriched": "source",
    "first_seen": "2026-12-13",
    "hash": "f07c3ef6802e1356f96655050cccb92d21ccb58ddd8d2df1093f02adc4db5472",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "source": "Grants.gov"
   },
   "gg-364330": {
@@ -2141,7 +2301,7 @@
    "enriched": "source",
    "first_seen": "2026-12-13",
    "hash": "90c1cf220f04846dca673b33a6cfbfb6b3e0fc867166cc860ddaa36daf87fb04",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "source": "Grants.gov"
   },
   "gg-364360": {
@@ -2149,7 +2309,7 @@
    "enriched": "source",
    "first_seen": "2026-12-13",
    "hash": "bfca08907662fcc800cdb893770418bf7e4ad9a676d4eb03ab8dd5c606618b6c",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "source": "Grants.gov"
   },
   "gg-364378": {
@@ -2157,7 +2317,7 @@
    "enriched": "source",
    "first_seen": "2026-12-13",
    "hash": "172787055b79ab0d944ada630fd2f67437be84602afd8a62459416e7a5d669a5",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "source": "Grants.gov"
   },
   "gg-364383": {
@@ -2165,7 +2325,14 @@
    "enriched": "source",
    "first_seen": "2026-12-13",
    "hash": "821872f6535fdac056b757a517abfa1a79de1cd55f5f353a2d82b9b9b2661f75",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
+   "source": "Grants.gov"
+  },
+  "gg-364393": {
+   "enriched": "rules",
+   "first_seen": "2026-12-15",
+   "hash": "5f794d834aaff839850279619ecd54d3eed8599f9ff9bb3ae30c2a39fbe99519",
+   "last_seen": "2026-12-15",
    "source": "Grants.gov"
   },
   "rss-1ea747148277": {
@@ -2174,6 +2341,20 @@
    "hash": "01119fab10afe715ba15b0e93ccc4cd6109e8b6c76703995e7a4a06ba000c9d7",
    "last_seen": "2026-12-14",
    "source": "Opportunity Desk"
+  },
+  "rss-258ac0b182a0": {
+   "enriched": "ai",
+   "first_seen": "2026-12-15",
+   "hash": "956405381574f4eb92076943ba1594e32eeb814d62144edbca86e8f1ec8cd6ac",
+   "last_seen": "2026-12-15",
+   "source": "Opportunity Desk"
+  },
+  "rss-32251d2713c6": {
+   "enriched": "rules",
+   "first_seen": "2026-12-15",
+   "hash": "a9583786b538f5244c8fb00c0eae9b93b6f0161446f3a2811c58e35bfdd637a8",
+   "last_seen": "2026-12-15",
+   "source": "Opportunities for Africans"
   },
   "rss-3600faa43684": {
    "enriched": "ai",
@@ -2186,8 +2367,16 @@
    "enriched": "rules",
    "first_seen": "2026-12-13",
    "hash": "b10df563fad74a63b1540de48b098f5aa43b5aedf2604a5c06189dd07d6d5a51",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "source": "Opportunities for Africans"
+  },
+  "rss-4fa0fb40f725": {
+   "dropped": "not open to Nigerians",
+   "enriched": "ai",
+   "first_seen": "2026-12-15",
+   "hash": "68d31010f2c8c9cfbf4c34aec99793e6603307a2b9a7175826deb06983de75b5",
+   "last_seen": "2026-12-15",
+   "source": "Opportunity Desk"
   },
   "rss-50dc9581dece": {
    "dropped": "job posting (official link is a careers site)",
@@ -2205,24 +2394,46 @@
    "source": "Opportunity Desk"
   },
   "rss-6607eeab002c": {
-   "enriched": "rules",
+   "enriched": "ai",
    "first_seen": "2026-12-13",
    "hash": "b9f7ace5219bce2c7b0acfe426acdcc43c81fc64dfc20716771c4c0ad4b1bde6",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "source": "Opportunities for Africans"
   },
   "rss-765155d71680": {
    "enriched": "rules",
    "first_seen": "2026-12-13",
    "hash": "f503e1f6c3950fbcf14fc50599ea2d238045fe9f66f1f8409aaef998d82efd04",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "source": "Opportunities for Africans"
+  },
+  "rss-7e371eaa597d": {
+   "enriched": "rules",
+   "first_seen": "2026-12-15",
+   "hash": "30413b646aee660259cd1c71c728eee41f036d8bc3e92fb37706278b55a18350",
+   "last_seen": "2026-12-15",
+   "source": "Opportunity Desk"
   },
   "rss-8b32506c7d9a": {
    "enriched": "rules",
    "first_seen": "2026-12-13",
    "hash": "9ad0cbafabfd3d5365611a5512fb116dfdeb57452624b911321804a2b589c348",
    "last_seen": "2026-12-14",
+   "source": "Opportunity Desk"
+  },
+  "rss-9db65a288f5c": {
+   "enriched": "rules",
+   "first_seen": "2026-12-15",
+   "hash": "b1e5aca6813c1efded0481754d5cc94976c17b8145a62acefa64a3426cbd7dcb",
+   "last_seen": "2026-12-15",
+   "source": "Opportunity Desk"
+  },
+  "rss-a4ddf310a214": {
+   "dropped": "not open to Nigerians",
+   "enriched": "rules",
+   "first_seen": "2026-12-15",
+   "hash": "fc05d7e89c5e023672db2cfa5677176d66b1fbf9af5631568f24f1da1d37b161",
+   "last_seen": "2026-12-15",
    "source": "Opportunity Desk"
   },
   "rss-b8940e9ea28d": {
@@ -2232,11 +2443,34 @@
    "last_seen": "2026-12-14",
    "source": "Opportunity Desk"
   },
+  "rss-b8c8977e3109": {
+   "dropped": "not open to Nigerians",
+   "enriched": "ai",
+   "first_seen": "2026-12-15",
+   "hash": "f8c6509b73fbbde9458832fcb67a0523997f92bd6a2418b7f82603352266809f",
+   "last_seen": "2026-12-15",
+   "source": "Opportunity Desk"
+  },
   "rss-d20c7522e695": {
    "enriched": "rules",
    "first_seen": "2026-12-13",
    "hash": "e2c250f7a9436e2c55e12edde752bdbe65938257c1f8943276d488ac1b7408b5",
    "last_seen": "2026-12-14",
+   "source": "Opportunity Desk"
+  },
+  "rss-db850e53623d": {
+   "enriched": "rules",
+   "first_seen": "2026-12-15",
+   "hash": "a6721ef8b7b2e7ae3bad0429852b184c7b0ea8347428a3b4bf2517bda3e8984c",
+   "last_seen": "2026-12-15",
+   "source": "Opportunity Desk"
+  },
+  "rss-f2face9e3f68": {
+   "dropped": "not open to Nigerians",
+   "enriched": "ai",
+   "first_seen": "2026-12-15",
+   "hash": "0015261288dd4bb0af2f75412a90990a85defb785be6dc09ef900e5ee4cce2bf",
+   "last_seen": "2026-12-15",
    "source": "Opportunity Desk"
   },
   "rss-f9480f36f876": {
@@ -2247,11 +2481,11 @@
    "source": "Opportunity Desk"
   },
   "wl-02589a6e82a5": {
-   "dropped": "AI: no open funding call on this page",
-   "enriched": "ai",
+   "dropped": "rules: no open call detected on page",
+   "enriched": "rules",
    "first_seen": "2026-12-13",
-   "hash": "9082cffb98ea780aab943d8ca7c67bcd922e5ebfedd8d369443c9eeb7932a9b1",
-   "last_seen": "2026-12-14",
+   "hash": "33c48fa537e50c6b9c0696508bf2642342423de23b3009da5c6a60d640f858ec",
+   "last_seen": "2026-12-15",
    "source": "Grand Challenges Canada"
   },
   "wl-1027fdae841b": {
@@ -2259,7 +2493,7 @@
    "enriched": "ai",
    "first_seen": "2026-12-13",
    "hash": "52dfb3ce0d10f68b28c4925f18e42f7d62005413450501d5911159625bc05981",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "source": "Mozilla Foundation"
   },
   "wl-12cbd46e2e26": {
@@ -2267,29 +2501,29 @@
    "enriched": "ai",
    "first_seen": "2026-12-13",
    "hash": "fc632f74c9f9ffda61849558b4130f0c2eb2b78721d66b2f7a562ca1d94db076",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "source": "Google for Startups Accelerator Africa"
   },
   "wl-13e5005330f7": {
    "enriched": "ai",
    "first_seen": "2026-12-13",
    "hash": "44ddcf786a3c693ca476f82838dacfceda432a596a14513783b8b124b54cc3cd",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "source": "Orange Corners Nigeria"
   },
   "wl-1fa37813e84a": {
-   "dropped": "AI: no open funding call on this page",
-   "enriched": "ai",
+   "dropped": "rules: no open call detected on page",
+   "enriched": "rules",
    "first_seen": "2026-12-13",
-   "hash": "067d29b4c37b604c49d88c053f31ac7c99a377372af4e69e752b91f61752bda1",
-   "last_seen": "2026-12-14",
+   "hash": "02664fc4299ae6fab1c6d68db1da0749020aff206f6cd9e7a660b2f209445f9c",
+   "last_seen": "2026-12-15",
    "source": "NIRSAL"
   },
   "wl-2296638d9cd9": {
    "enriched": "ai",
    "first_seen": "2026-12-13",
    "hash": "a7c79c6d699b97576a139261039400bdb04620ca1756e3fc68cddb394d8185ca",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "source": "Wellcome funding schemes"
   },
   "wl-26f86749f1d8": {
@@ -2297,7 +2531,7 @@
    "enriched": "ai",
    "first_seen": "2026-12-13",
    "hash": "30db5c107d01e0509672cc8e2df7d89c91e2e24606fa84b6d7c64760d115b59c",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "source": "Mandela Washington Fellowship"
   },
   "wl-276341d0a5e3": {
@@ -2305,7 +2539,7 @@
    "enriched": "ai",
    "first_seen": "2026-12-13",
    "hash": "a003204748251782b8386998996ff14514b7f326be046a55fcbd38e836efd42c",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "source": "SMEDAN"
   },
   "wl-2ecfab710513": {
@@ -2313,7 +2547,7 @@
    "enriched": "ai",
    "first_seen": "2026-12-13",
    "hash": "c9629d3838897ae40f8dd897f24f1505b394ef8d43e3fe0cc166a167f250f65f",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "source": "AYuTe Africa Challenge"
   },
   "wl-323690e104f0": {
@@ -2321,7 +2555,7 @@
    "enriched": "ai",
    "first_seen": "2026-12-13",
    "hash": "4ee9f44ed097c7e6d6d2a1ec8e79d2f3f46073164d25bd7b424a0def8860435c",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "source": "Obama Foundation Leaders Africa"
   },
   "wl-39828ba42a2f": {
@@ -2329,7 +2563,7 @@
    "enriched": "ai",
    "first_seen": "2026-12-13",
    "hash": "25aaf91ff4d94a806e868a471dc67e166fc71359a276545844e72398b3951761",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "source": "Prince Claus Fund"
   },
   "wl-3e50aaeb3fa2": {
@@ -2337,7 +2571,7 @@
    "enriched": "rules",
    "first_seen": "2026-12-13",
    "hash": "d690f1340cae3e0cd36c50e1871746eb0038a9cf99d65d3de41f8666faf8d7a9",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "source": "Africa No Filter"
   },
   "wl-4ded05511136": {
@@ -2345,14 +2579,14 @@
    "enriched": "ai",
    "first_seen": "2026-12-13",
    "hash": "a43a1561d0d89be9387ca9e2aa5b7ba4cfcd06be9a76ab38d1630279af93e901",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "source": "FATE Foundation"
   },
   "wl-517b424521c6": {
    "enriched": "rules",
    "first_seen": "2026-12-13",
    "hash": "6df2f30772108e2f912c177577aa729852e48e659c4f49652f67970f726dcd65",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "source": "Commonwealth Scholarship Commission"
   },
   "wl-5a145a30156c": {
@@ -2360,7 +2594,7 @@
    "enriched": "ai",
    "first_seen": "2026-12-13",
    "hash": "12ef9bb2e0945cc04149e6bba5877a1a9922e22f514affade3b322426e81e9e0",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "source": "AECF (Africa Enterprise Challenge Fund)"
   },
   "wl-5b39c63baa32": {
@@ -2368,7 +2602,7 @@
    "enriched": "ai",
    "first_seen": "2026-12-13",
    "hash": "c189681e6cc4a248b7c46f2b5dd433b2b11adacb3c3d2aa88dea0a4716e4e061",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "source": "Ventures Platform"
   },
   "wl-60c6642873cf": {
@@ -2376,7 +2610,7 @@
    "enriched": "ai",
    "first_seen": "2026-12-13",
    "hash": "e566208549cfdd5a44788de609fa2db7551dafbe26aa2af0021b0d3a1a29c9bc",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "source": "Seedstars programs"
   },
   "wl-6987835a096f": {
@@ -2384,7 +2618,7 @@
    "enriched": "rules",
    "first_seen": "2026-12-13",
    "hash": "6ec88cc5d5ab9d089f0ff37bb776060e822cf0b3f91ebe769d9e4b559d1d8640",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "source": "Hult Prize"
   },
   "wl-73845ffe968c": {
@@ -2392,7 +2626,7 @@
    "enriched": "rules",
    "first_seen": "2026-12-13",
    "hash": "d6400477ddb204f495b5eb36ab002c1f1a22eeb770511430b6e27730e1adc63f",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "source": "African Women's Development Fund"
   },
   "wl-77b72f8382f4": {
@@ -2400,7 +2634,7 @@
    "enriched": "rules",
    "first_seen": "2026-12-13",
    "hash": "2ecc6f6166b2340ef504e06b6258cfe4d9d800a897cd345e59e0be3715b0c140",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "source": "African Culture Fund"
   },
   "wl-7ea5bea35e8a": {
@@ -2408,7 +2642,7 @@
    "enriched": "rules",
    "first_seen": "2026-12-13",
    "hash": "fefbfdcfe722448ff1fdb605fab765ea3c92b1d48dce0990eb64811181dbc08e",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "source": "Mastercard Foundation"
   },
   "wl-838ec2ed190e": {
@@ -2416,7 +2650,7 @@
    "enriched": "rules",
    "first_seen": "2026-12-13",
    "hash": "14a5e3a0002457460c1faf7a4a978936fd207d27756afa855793f92abe205e45",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "source": "Founders Factory Africa"
   },
   "wl-9d9eb9758b75": {
@@ -2424,15 +2658,15 @@
    "enriched": "rules",
    "first_seen": "2026-12-13",
    "hash": "dc7520320e0ca1e283dd3768a38bad03702b5ebaa53269dce5d9ec6d94f598b7",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "source": "Bank of Industry"
   },
   "wl-a8be5fa1ed37": {
    "dropped": "rules: no open call detected on page",
    "enriched": "rules",
    "first_seen": "2026-12-13",
-   "hash": "8576b9cbe073916c7b8c447b266a95622e2419ff6631bbd17aa2ae33c51b6504",
-   "last_seen": "2026-12-14",
+   "hash": "8e91b39d82d0078ee80621088653bfc2ee5188e333b90b9adfe805431a00a38e",
+   "last_seen": "2026-12-15",
    "source": "African Academy of Sciences"
   },
   "wl-a90aa7c61e9c": {
@@ -2440,14 +2674,14 @@
    "enriched": "rules",
    "first_seen": "2026-12-13",
    "hash": "7292fd29aa531ed610bf3b9546e736faedd3c57b2db7f107ad62f77b44d55484",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "source": "Echoing Green Fellowship"
   },
   "wl-b411c5d834ca": {
    "enriched": "rules",
    "first_seen": "2026-12-13",
    "hash": "d12bcef4813f40c24963ec12852866c53cce70a742dea49d12daed4f1b686278",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "source": "Y Combinator"
   },
   "wl-b47f41197c75": {
@@ -2455,7 +2689,7 @@
    "enriched": "rules",
    "first_seen": "2026-12-13",
    "hash": "b70f727c0024ab705c06130ed869422e041d69e28d947a6bc77b7b66af1f5727",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "source": "Africa's Business Heroes"
   },
   "wl-bd6b2e51aebb": {
@@ -2463,7 +2697,7 @@
    "enriched": "rules",
    "first_seen": "2026-12-13",
    "hash": "a1ece3ff48fad5bf7da6ed8c386969d6016b70bb294a6a83de3a2ebdcb7e814d",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "source": "Nigeria Startup Act portal"
   },
   "wl-ca128ae07f02": {
@@ -2471,7 +2705,7 @@
    "enriched": "rules",
    "first_seen": "2026-12-13",
    "hash": "cb2f49619b7871f85370e63d9e7d56baf9a07cae55ae71c67be2f86296c79a5a",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "source": "Meltwater Entrepreneurial School of Technology (MEST)"
   },
   "wl-cfd95a9baeda": {
@@ -2479,7 +2713,7 @@
    "enriched": "rules",
    "first_seen": "2026-12-13",
    "hash": "1a9414db7aa298b0700ad2c9ce8d1b94fa73213eeb36c6e155a5dde54f371d9e",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "source": "Federal Ministry of Communications, Innovation and Digital Economy"
   },
   "wl-d1815c95afeb": {
@@ -2487,7 +2721,7 @@
    "enriched": "rules",
    "first_seen": "2026-12-13",
    "hash": "559c749802959027a69bccf7154d6dffe5e6f53342a3e3f8ec5e17c91c087913",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "source": "Catalyst Fund"
   },
   "wl-e65939abe382": {
@@ -2495,7 +2729,7 @@
    "enriched": "rules",
    "first_seen": "2026-12-13",
    "hash": "70ce29d45b0ac22d5fe52e59e280e17397ff9a41087ae4ab1718abff83a883c5",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "source": "Gates Foundation Grand Challenges"
   },
   "wl-e853bac92cfa": {
@@ -2503,7 +2737,7 @@
    "enriched": "rules",
    "first_seen": "2026-12-13",
    "hash": "d3d491247b87e575d5163e08ed34b179f7184d65a0a883c4421f33aad383c3e6",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "source": "Chevening"
   },
   "wl-f2a9154455f2": {
@@ -2511,7 +2745,7 @@
    "enriched": "rules",
    "first_seen": "2026-12-13",
    "hash": "28860c85a1cf37e2b9483163592757b161d021fa4754fbccdb9f440993dafcb0",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "source": "Ashoka Nigeria"
   },
   "wl-f4a1f59d22b8": {
@@ -2519,7 +2753,7 @@
    "enriched": "rules",
    "first_seen": "2026-12-13",
    "hash": "f2f3f41d554dc70e5f29e34fd99369fbf396f83abb1c4665011912659810b075",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "source": "Tony Elumelu Foundation – TEF Entrepreneurship Programme"
   },
   "wl-f6f50d7b09df": {
@@ -2527,7 +2761,7 @@
    "enriched": "rules",
    "first_seen": "2026-12-13",
    "hash": "32651e56a07ab09add0a4ae6c07477f747c6940a263bd00fb7271040cd371465",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "source": "UNICEF Venture Fund"
   },
   "wl-fa8d8c6de32a": {
@@ -2535,7 +2769,7 @@
    "enriched": "rules",
    "first_seen": "2026-12-13",
    "hash": "557b7c1ade3061f76c53b6da69c172f90fa52b95aba3b457f46f6f843bf624fe",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "source": "Global Innovation Fund"
   },
   "wl-fe97d77b61c9": {
@@ -2543,7 +2777,7 @@
    "enriched": "rules",
    "first_seen": "2026-12-13",
    "hash": "2b632414d50bd3bfb31a6e38e0b69e0004de88445f378a24abe9ba0aca266efd",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "source": "TETFund"
   }
  },

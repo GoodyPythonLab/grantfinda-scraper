@@ -2435,6 +2435,13 @@
    "last_seen": "2026-12-17",
    "source": "Opportunities for Africans"
   },
+  "rss-35596668e247": {
+   "enriched": "rules",
+   "first_seen": "2026-12-17",
+   "hash": "879a37807209deaf0417f8cda858a0c60501eff026ac6a978d28637601760f33",
+   "last_seen": "2026-12-17",
+   "source": "Opportunity Desk"
+  },
   "rss-3600faa43684": {
    "enriched": "ai",
    "first_seen": "2026-12-13",
@@ -2522,6 +2529,20 @@
    "last_seen": "2026-12-16",
    "source": "Opportunity Desk"
   },
+  "rss-7a8ecdf1f0a2": {
+   "enriched": "rules",
+   "first_seen": "2026-12-17",
+   "hash": "02c6234ca0f7472f47fcbffa6ec9fbd3e7c9fa1948bd86a59a4f1a682d3d5736",
+   "last_seen": "2026-12-17",
+   "source": "Opportunity Desk"
+  },
+  "rss-7df39c319c59": {
+   "enriched": "rules",
+   "first_seen": "2026-12-17",
+   "hash": "073610f34daa8fc896578d54008d159be45a73d642cf4d4d7ae4ee6b412eebd2",
+   "last_seen": "2026-12-17",
+   "source": "Opportunity Desk"
+  },
   "rss-7e371eaa597d": {
    "enriched": "rules",
    "first_seen": "2026-12-15",
@@ -2534,6 +2555,13 @@
    "first_seen": "2026-12-13",
    "hash": "9ad0cbafabfd3d5365611a5512fb116dfdeb57452624b911321804a2b589c348",
    "last_seen": "2026-12-14",
+   "source": "Opportunity Desk"
+  },
+  "rss-8d7f797b1f85": {
+   "enriched": "rules",
+   "first_seen": "2026-12-17",
+   "hash": "e408bd3dfa99ac8bc4624eb56d3324128f6c7be2d7099fd9c9f896785cd77829",
+   "last_seen": "2026-12-17",
    "source": "Opportunity Desk"
   },
   "rss-9d1ffe7132d4": {
@@ -2701,7 +2729,7 @@
   "wl-2296638d9cd9": {
    "enriched": "ai",
    "first_seen": "2026-12-13",
-   "hash": "967cf79ab298a26426f3bf8bd594ebb49ce0534888617207720a354c07e082fa",
+   "hash": "30f898b96bb56b340c1d50bec801edb73d5fbbadee0d4b90a0bbc682f506e0f8",
    "last_seen": "2026-12-17",
    "source": "Wellcome funding schemes"
   },
@@ -2749,7 +2777,7 @@
    "dropped": "rules: no open call detected on page",
    "enriched": "rules",
    "first_seen": "2026-12-13",
-   "hash": "d690f1340cae3e0cd36c50e1871746eb0038a9cf99d65d3de41f8666faf8d7a9",
+   "hash": "726b4283e8649e6dca35b85f706ef744a3a4ea2345c5583905341eeada077fd7",
    "last_seen": "2026-12-17",
    "source": "Africa No Filter"
   },

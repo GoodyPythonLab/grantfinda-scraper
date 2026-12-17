@@ -961,7 +961,7 @@
   },
   "eu-HORIZON-CL5-2024-D2-01-02": {
    "dropped": "deadline passed",
-   "enriched": "rules",
+   "enriched": "ai",
    "first_seen": "2026-12-13",
    "hash": "0f5f38662bf70b42b9f42b6af51701478987118d5f5e146eea835c49597b4193",
    "last_seen": "2026-12-17",
@@ -969,7 +969,7 @@
   },
   "eu-HORIZON-CL5-2024-D3-01-04": {
    "dropped": "deadline passed",
-   "enriched": "rules",
+   "enriched": "ai",
    "first_seen": "2026-12-13",
    "hash": "d708d91c31d2405ac052d13cdbc001dc8aede2d0e253021fc54855ef3235e6f8",
    "last_seen": "2026-12-17",
@@ -977,14 +977,14 @@
   },
   "eu-HORIZON-CL5-2024-D3-01-09": {
    "dropped": "deadline passed",
-   "enriched": "rules",
+   "enriched": "ai",
    "first_seen": "2026-12-13",
    "hash": "f4ea88511731ecbce532c11bc431b64a93d660923265433d26a619c8ecd68c90",
    "last_seen": "2026-12-17",
    "source": "EU Funding & Tenders"
   },
   "eu-HORIZON-CL5-2027-01-D1-07": {
-   "enriched": "rules",
+   "enriched": "ai",
    "first_seen": "2026-12-13",
    "hash": "1720fd78ba6db5447ff50b0147575fb8d2bd30f1fc555d610764e98fca5d719b",
    "last_seen": "2026-12-17",
@@ -1015,7 +1015,7 @@
    "source": "EU Funding & Tenders"
   },
   "eu-HORIZON-CL5-2027-01-D1-11": {
-   "enriched": "rules",
+   "enriched": "ai",
    "first_seen": "2026-12-13",
    "hash": "0e96b4209dd201fb6ac880d1352622dc6b78cac9f4e7f4c26ca47900ef1590ce",
    "last_seen": "2026-12-17",
@@ -2407,6 +2407,13 @@
    "last_seen": "2026-12-17",
    "source": "Grants.gov"
   },
+  "gg-364440": {
+   "enriched": "rules",
+   "first_seen": "2026-12-17",
+   "hash": "a10bad42e9b84c8c9726e3d4f4ab5a2f78c5360234ac624f208e50d0d8068419",
+   "last_seen": "2026-12-17",
+   "source": "Grants.gov"
+  },
   "rss-1ea747148277": {
    "enriched": "rules",
    "first_seen": "2026-12-13",
@@ -2580,7 +2587,7 @@
    "source": "Opportunity Desk"
   },
   "rss-94ae69f8f76b": {
-   "enriched": "rules",
+   "enriched": "ai",
    "first_seen": "2026-12-17",
    "hash": "a9d825884833a70420f38fba5a662de1f62f25a31f0ec290107ba6a40f7825f9",
    "last_seen": "2026-12-17",
@@ -2781,7 +2788,7 @@
    "dropped": "AI: no open funding call on this page",
    "enriched": "ai",
    "first_seen": "2026-12-13",
-   "hash": "a003204748251782b8386998996ff14514b7f326be046a55fcbd38e836efd42c",
+   "hash": "9c0759d4106283f81685bb5ffffdc4f9055dc10a1d959d83d3c4731bffc5a71a",
    "last_seen": "2026-12-17",
    "source": "SMEDAN"
   },
@@ -2881,10 +2888,10 @@
    "source": "African Culture Fund"
   },
   "wl-7ea5bea35e8a": {
-   "dropped": "rules: no open call detected on page",
-   "enriched": "rules",
+   "dropped": "AI: no open funding call on this page",
+   "enriched": "ai",
    "first_seen": "2026-12-13",
-   "hash": "fefbfdcfe722448ff1fdb605fab765ea3c92b1d48dce0990eb64811181dbc08e",
+   "hash": "4342e7e7e329d28eb2dad3761977f47d112c82e1e12924c90b2ca90e7daa6908",
    "last_seen": "2026-12-17",
    "source": "Mastercard Foundation"
   },
@@ -2905,10 +2912,10 @@
    "source": "Bank of Industry"
   },
   "wl-a8be5fa1ed37": {
-   "dropped": "rules: no open call detected on page",
-   "enriched": "rules",
+   "dropped": "AI: no open funding call on this page",
+   "enriched": "ai",
    "first_seen": "2026-12-13",
-   "hash": "cac1eb246ba2ab2aac948dd1cc3ee16df5fb2ac04a35c6e4510b5657eddaa061",
+   "hash": "c35e3573505eb3936685ae44db4192c29f3f8155e95d8ae2812f586074d7f9dc",
    "last_seen": "2026-12-17",
    "source": "African Academy of Sciences"
   },

@@ -2463,6 +2463,13 @@
    "last_seen": "2026-12-17",
    "source": "Opportunities for Africans"
   },
+  "rss-4aa69f7e142a": {
+   "enriched": "rules",
+   "first_seen": "2026-12-17",
+   "hash": "0ab5b6968a90ff75e64cfc88a89b2949482e3bce265b9376bd1a2a0b3e4e6209",
+   "last_seen": "2026-12-17",
+   "source": "Opportunity Desk"
+  },
   "rss-4d59835d4d1d": {
    "enriched": "rules",
    "first_seen": "2026-12-16",
@@ -2550,6 +2557,14 @@
    "last_seen": "2026-12-16",
    "source": "Opportunity Desk"
   },
+  "rss-8ab20b9205a9": {
+   "dropped": "not open to Nigerians",
+   "enriched": "rules",
+   "first_seen": "2026-12-17",
+   "hash": "6489c299083de8ea84de92e07a8c6dbdc310ac6564e9876f1a9a948b3b40979b",
+   "last_seen": "2026-12-17",
+   "source": "Opportunity Desk"
+  },
   "rss-8b32506c7d9a": {
    "enriched": "rules",
    "first_seen": "2026-12-13",
@@ -2561,6 +2576,20 @@
    "enriched": "rules",
    "first_seen": "2026-12-17",
    "hash": "e408bd3dfa99ac8bc4624eb56d3324128f6c7be2d7099fd9c9f896785cd77829",
+   "last_seen": "2026-12-17",
+   "source": "Opportunity Desk"
+  },
+  "rss-94ae69f8f76b": {
+   "enriched": "rules",
+   "first_seen": "2026-12-17",
+   "hash": "a9d825884833a70420f38fba5a662de1f62f25a31f0ec290107ba6a40f7825f9",
+   "last_seen": "2026-12-17",
+   "source": "Opportunity Desk"
+  },
+  "rss-989f271ebe71": {
+   "enriched": "rules",
+   "first_seen": "2026-12-17",
+   "hash": "009238f29ccecd993a3266ddcac0e1c45d2f4b09c7b79ba0ad481e46c977d7a2",
    "last_seen": "2026-12-17",
    "source": "Opportunity Desk"
   },
@@ -2585,6 +2614,13 @@
    "hash": "fc05d7e89c5e023672db2cfa5677176d66b1fbf9af5631568f24f1da1d37b161",
    "last_seen": "2026-12-15",
    "source": "Opportunity Desk"
+  },
+  "rss-a6bddf078f18": {
+   "enriched": "rules",
+   "first_seen": "2026-12-17",
+   "hash": "32a077b3437479b0e3b64e7c7a7a17d5cdb1da58b566230d2b65d1bdfeaf46c1",
+   "last_seen": "2026-12-17",
+   "source": "Opportunities for Africans"
   },
   "rss-b1022e7f1127": {
    "enriched": "rules",
@@ -2722,14 +2758,14 @@
    "dropped": "rules: no open call detected on page",
    "enriched": "rules",
    "first_seen": "2026-12-13",
-   "hash": "02664fc4299ae6fab1c6d68db1da0749020aff206f6cd9e7a660b2f209445f9c",
+   "hash": "bdd841ba7c6b76db88e554530a1a4e98e2f09da6a7e4f4b8a7c8c4276f3b4252",
    "last_seen": "2026-12-17",
    "source": "NIRSAL"
   },
   "wl-2296638d9cd9": {
    "enriched": "ai",
    "first_seen": "2026-12-13",
-   "hash": "30f898b96bb56b340c1d50bec801edb73d5fbbadee0d4b90a0bbc682f506e0f8",
+   "hash": "967cf79ab298a26426f3bf8bd594ebb49ce0534888617207720a354c07e082fa",
    "last_seen": "2026-12-17",
    "source": "Wellcome funding schemes"
   },
@@ -2777,7 +2813,7 @@
    "dropped": "rules: no open call detected on page",
    "enriched": "rules",
    "first_seen": "2026-12-13",
-   "hash": "726b4283e8649e6dca35b85f706ef744a3a4ea2345c5583905341eeada077fd7",
+   "hash": "c601e479de9fb0f471a6b9068916ffef6d04e7121d39c590ad20e48fbe8602b6",
    "last_seen": "2026-12-17",
    "source": "Africa No Filter"
   },
@@ -2872,7 +2908,7 @@
    "dropped": "rules: no open call detected on page",
    "enriched": "rules",
    "first_seen": "2026-12-13",
-   "hash": "237e4cfb71418d958de414eb26ba99245f94a2e805c481b0663af70d5e0e4519",
+   "hash": "cac1eb246ba2ab2aac948dd1cc3ee16df5fb2ac04a35c6e4510b5657eddaa061",
    "last_seen": "2026-12-17",
    "source": "African Academy of Sciences"
   },

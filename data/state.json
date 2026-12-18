@@ -2352,6 +2352,14 @@
    "last_seen": "2026-12-18",
    "source": "Grants.gov"
   },
+  "gg-364322": {
+   "dropped": "eligibility limited to US applicant types",
+   "enriched": "source",
+   "first_seen": "2026-12-18",
+   "hash": "e1765892d41ed715d51ea490fa5aaf96f4bd9477c7950eeeb9c2a171e65efee1",
+   "last_seen": "2026-12-18",
+   "source": "Grants.gov"
+  },
   "gg-364330": {
    "dropped": "unrestricted but no international focus",
    "enriched": "source",
@@ -2931,10 +2939,10 @@
    "source": "African Culture Fund"
   },
   "wl-7ea5bea35e8a": {
-   "dropped": "AI: no open funding call on this page",
-   "enriched": "ai",
+   "dropped": "rules: no open call detected on page",
+   "enriched": "rules",
    "first_seen": "2026-12-13",
-   "hash": "4342e7e7e329d28eb2dad3761977f47d112c82e1e12924c90b2ca90e7daa6908",
+   "hash": "631dec15c624c616a4db7af6a3531ffe86c4aafb2046faf43f5bab01f4fece62",
    "last_seen": "2026-12-18",
    "source": "Mastercard Foundation"
   },
@@ -3045,7 +3053,7 @@
    "dropped": "rules: no open call detected on page",
    "enriched": "rules",
    "first_seen": "2026-12-13",
-   "hash": "f2f3f41d554dc70e5f29e34fd99369fbf396f83abb1c4665011912659810b075",
+   "hash": "ae95a068a877234e6f7dd2e553589947fe1cefcfee34287613f118e8d4d12784",
    "last_seen": "2026-12-18",
    "source": "Tony Elumelu Foundation – TEF Entrepreneurship Programme"
   },

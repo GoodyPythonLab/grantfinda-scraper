@@ -2869,8 +2869,8 @@
    "source": "Prince Claus Fund"
   },
   "wl-3e50aaeb3fa2": {
-   "dropped": "rules: no open call detected on page",
-   "enriched": "rules",
+   "dropped": "AI: no open funding call on this page",
+   "enriched": "ai",
    "first_seen": "2026-12-13",
    "hash": "c601e479de9fb0f471a6b9068916ffef6d04e7121d39c590ad20e48fbe8602b6",
    "last_seen": "2026-12-19",
@@ -2940,8 +2940,8 @@
    "source": "African Culture Fund"
   },
   "wl-7ea5bea35e8a": {
-   "dropped": "rules: no open call detected on page",
-   "enriched": "rules",
+   "dropped": "AI: no open funding call on this page",
+   "enriched": "ai",
    "first_seen": "2026-12-13",
    "hash": "631dec15c624c616a4db7af6a3531ffe86c4aafb2046faf43f5bab01f4fece62",
    "last_seen": "2026-12-19",

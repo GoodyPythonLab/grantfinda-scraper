@@ -1054,7 +1054,7 @@
    "source": "EU Funding & Tenders"
   },
   "eu-HORIZON-CL5-2027-02-D3-10": {
-   "enriched": "rules",
+   "enriched": "ai",
    "first_seen": "2026-12-13",
    "hash": "f0a004f94cb5e40fe3e79a52e6b02f7a446f3007676b832612bc01ebae1a6d36",
    "last_seen": "2026-12-19",
@@ -1238,7 +1238,7 @@
   },
   "eu-HORIZON-CL6-2024-FARM2FORK-01-10": {
    "dropped": "deadline passed",
-   "enriched": "rules",
+   "enriched": "ai",
    "first_seen": "2026-12-13",
    "hash": "74139073b5f0dd756d51473440bc0d26d509f73abd28f9f81f18a0e6cbaa821b",
    "last_seen": "2026-12-19",
@@ -1515,7 +1515,7 @@
   },
   "eu-HORIZON-JU-GH-EDCTP3-2023-01-01": {
    "dropped": "deadline passed",
-   "enriched": "rules",
+   "enriched": "ai",
    "first_seen": "2026-12-13",
    "hash": "a3fd56f64405a22a15d960f804bcf78c1d16d4bab98d472cb8caddf380caee40",
    "last_seen": "2026-12-19",
@@ -1523,7 +1523,7 @@
   },
   "eu-HORIZON-JU-GH-EDCTP3-2023-01-02": {
    "dropped": "deadline passed",
-   "enriched": "rules",
+   "enriched": "ai",
    "first_seen": "2026-12-13",
    "hash": "a8afea5f76b913af92bca3b50c51fcf036fc80bf699d49b13066b7b47a1440ef",
    "last_seen": "2026-12-19",
@@ -2423,7 +2423,7 @@
    "source": "Grants.gov"
   },
   "rss-0343d65202af": {
-   "enriched": "rules",
+   "enriched": "ai",
    "first_seen": "2026-12-18",
    "hash": "9fbb75c6b34d35cd3175cbedbaaf589331466322c42d43187c6f99e11e5050bc",
    "last_seen": "2026-12-19",
@@ -2437,7 +2437,7 @@
    "source": "Opportunity Desk"
   },
   "rss-0d2641028b00": {
-   "enriched": "rules",
+   "enriched": "ai",
    "first_seen": "2026-12-18",
    "hash": "0c205bbb8f2fb98914820af703498863828e9d6c36933211802ba6a0efe6d7c0",
    "last_seen": "2026-12-19",
@@ -2472,7 +2472,7 @@
    "source": "Opportunity Desk"
   },
   "rss-32251d2713c6": {
-   "enriched": "rules",
+   "enriched": "ai",
    "first_seen": "2026-12-15",
    "hash": "a9583786b538f5244c8fb00c0eae9b93b6f0161446f3a2811c58e35bfdd637a8",
    "last_seen": "2026-12-19",
@@ -2500,14 +2500,14 @@
    "source": "Opportunities for Africans"
   },
   "rss-469fdaea1ba8": {
-   "enriched": "rules",
+   "enriched": "ai",
    "first_seen": "2026-12-16",
    "hash": "b91eb3de63417668fbfe05b8744df0807655e69e627d1e8e8f411d41e4c4f07b",
    "last_seen": "2026-12-19",
    "source": "Opportunities for Africans"
   },
   "rss-4aa69f7e142a": {
-   "enriched": "rules",
+   "enriched": "ai",
    "first_seen": "2026-12-17",
    "hash": "0ab5b6968a90ff75e64cfc88a89b2949482e3bce265b9376bd1a2a0b3e4e6209",
    "last_seen": "2026-12-19",
@@ -2602,7 +2602,7 @@
   },
   "rss-8ab20b9205a9": {
    "dropped": "not open to Nigerians",
-   "enriched": "rules",
+   "enriched": "ai",
    "first_seen": "2026-12-17",
    "hash": "6489c299083de8ea84de92e07a8c6dbdc310ac6564e9876f1a9a948b3b40979b",
    "last_seen": "2026-12-19",
@@ -2631,7 +2631,7 @@
   },
   "rss-989f271ebe71": {
    "dropped": "deadline passed",
-   "enriched": "rules",
+   "enriched": "ai",
    "first_seen": "2026-12-17",
    "hash": "009238f29ccecd993a3266ddcac0e1c45d2f4b09c7b79ba0ad481e46c977d7a2",
    "last_seen": "2026-12-19",
@@ -2660,7 +2660,7 @@
    "source": "Opportunity Desk"
   },
   "rss-a6bddf078f18": {
-   "enriched": "rules",
+   "enriched": "ai",
    "first_seen": "2026-12-17",
    "hash": "32a077b3437479b0e3b64e7c7a7a17d5cdb1da58b566230d2b65d1bdfeaf46c1",
    "last_seen": "2026-12-19",
@@ -2718,7 +2718,7 @@
   },
   "rss-dedb271ed393": {
    "dropped": "not open to Nigerians",
-   "enriched": "rules",
+   "enriched": "ai",
    "first_seen": "2026-12-18",
    "hash": "82b359656ec27d35882d9f56252c92d7a93416b0b6a87a8506f950b938375711",
    "last_seen": "2026-12-19",
@@ -2732,7 +2732,7 @@
    "source": "Opportunity Desk"
   },
   "rss-e98136729f11": {
-   "enriched": "rules",
+   "enriched": "ai",
    "first_seen": "2026-12-16",
    "hash": "1d31357db1d0bdea0f6951ae742b3a6f163e7d19852d170441c6e2f7dc42d59c",
    "last_seen": "2026-12-19",
@@ -2754,7 +2754,7 @@
    "source": "Opportunity Desk"
   },
   "rss-f4dc87bc9f41": {
-   "enriched": "rules",
+   "enriched": "ai",
    "first_seen": "2026-12-18",
    "hash": "12bf542e9a54ea0055d1ae2698a9d881111fa18a4044f332d63e0dfe3244f4f2",
    "last_seen": "2026-12-19",

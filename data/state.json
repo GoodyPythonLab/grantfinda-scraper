@@ -2948,8 +2948,8 @@
    "source": "Mastercard Foundation"
   },
   "wl-838ec2ed190e": {
-   "dropped": "rules: no open call detected on page",
-   "enriched": "rules",
+   "dropped": "AI: no open funding call on this page",
+   "enriched": "ai",
    "first_seen": "2026-12-13",
    "hash": "14a5e3a0002457460c1faf7a4a978936fd207d27756afa855793f92abe205e45",
    "last_seen": "2026-12-20",
@@ -3003,8 +3003,8 @@
    "source": "Nigeria Startup Act portal"
   },
   "wl-ca128ae07f02": {
-   "dropped": "rules: no open call detected on page",
-   "enriched": "rules",
+   "dropped": "AI: no open funding call on this page",
+   "enriched": "ai",
    "first_seen": "2026-12-13",
    "hash": "cb2f49619b7871f85370e63d9e7d56baf9a07cae55ae71c67be2f86296c79a5a",
    "last_seen": "2026-12-20",
@@ -3027,8 +3027,8 @@
    "source": "Catalyst Fund"
   },
   "wl-e65939abe382": {
-   "dropped": "rules: no open call detected on page",
-   "enriched": "rules",
+   "dropped": "AI: no open funding call on this page",
+   "enriched": "ai",
    "first_seen": "2026-12-13",
    "hash": "70ce29d45b0ac22d5fe52e59e280e17397ff9a41087ae4ab1718abff83a883c5",
    "last_seen": "2026-12-20",

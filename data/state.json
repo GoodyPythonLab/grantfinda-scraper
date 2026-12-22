@@ -216,6 +216,14 @@
    "last_seen": "2026-12-22",
    "source": "EU Funding & Tenders"
   },
+  "eu-EMFAF-2027-PIA-ScientificAdviceFisheries": {
+   "dropped": "no participation route for Nigerian/African organisations",
+   "enriched": "source",
+   "first_seen": "2026-12-22",
+   "hash": "9db1601a43676562c7769a018d0ef545883ec11c8ad023f3740a2ae406d07209",
+   "last_seen": "2026-12-22",
+   "source": "EU Funding & Tenders"
+  },
   "eu-ERASMUS-EDU-2026-EUED": {
    "dropped": "no participation route for Nigerian/African organisations",
    "enriched": "source",
@@ -2756,6 +2764,13 @@
    "last_seen": "2026-12-22",
    "source": "Opportunities for Africans"
   },
+  "rss-aa3be1883ced": {
+   "enriched": "rules",
+   "first_seen": "2026-12-22",
+   "hash": "6837bd6921a9b0bce506c94201ced7d1bff96c8d97d795947bd73ce8fcc88dfa",
+   "last_seen": "2026-12-22",
+   "source": "Opportunities for Africans"
+  },
   "rss-b1022e7f1127": {
    "enriched": "rules",
    "first_seen": "2026-12-16",
@@ -2800,6 +2815,7 @@
    "source": "Opportunity Desk"
   },
   "rss-c73210b2dfb1": {
+   "dropped": "not open to Nigerians",
    "enriched": "rules",
    "first_seen": "2026-12-22",
    "hash": "d18f801a089bb84aed3cc13ed3ff9de15a8db1b373d270ef022e6e248428da83",

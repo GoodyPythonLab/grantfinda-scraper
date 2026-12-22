@@ -240,9 +240,9 @@
    "source": "EU Funding & Tenders"
   },
   "eu-ERASMUS-EDU-2027-CBHE-CROSS-REGIONAL": {
-   "enriched": "ai",
+   "enriched": "rules",
    "first_seen": "2026-12-13",
-   "hash": "b43f1227490a035fa2d5a5cb0d816995e873e39baabe8cf1a6835c80ba883346",
+   "hash": "87b84bda39112deb9a739a4b7a8ccbac7ea86b2b45857ee329f1388b475197d8",
    "last_seen": "2026-12-22",
    "source": "EU Funding & Tenders"
   },
@@ -250,7 +250,7 @@
    "dropped": "no participation route for Nigerian/African organisations",
    "enriched": "source",
    "first_seen": "2026-12-13",
-   "hash": "35efeefe0314eac147a401640ac86b0ab4773d5b2f085395384eff59d8458f03",
+   "hash": "ed04f2d3070586789c2ce0d97fea278f1b5e9e966a45117c6817bdcbd589b81d",
    "last_seen": "2026-12-22",
    "source": "EU Funding & Tenders"
   },
@@ -258,7 +258,7 @@
    "dropped": "no participation route for Nigerian/African organisations",
    "enriched": "source",
    "first_seen": "2026-12-13",
-   "hash": "d5f87b3d12082ecf468daf64df018ce291fe6f7dbe6e0fa47a49b7416c7af007",
+   "hash": "25c0948b59d1ab658354bd97d45f3235c149f1f908d20da2157441c8390028ae",
    "last_seen": "2026-12-22",
    "source": "EU Funding & Tenders"
   },
@@ -266,7 +266,7 @@
    "dropped": "no participation route for Nigerian/African organisations",
    "enriched": "source",
    "first_seen": "2026-12-13",
-   "hash": "fd7741d19c5cbbb5a4d4ad8b85e8db2b20b480084a1ef41db01b662ec0fe9c78",
+   "hash": "8adc736fa476f6997a56c5d9cf7b0ee4b146aa81f60da3c3b92fd9f0c2cbe3e6",
    "last_seen": "2026-12-22",
    "source": "EU Funding & Tenders"
   },
@@ -274,7 +274,7 @@
    "dropped": "no participation route for Nigerian/African organisations",
    "enriched": "source",
    "first_seen": "2026-12-13",
-   "hash": "5dfb9bc190d41a6349f9d8ec1a3195c2b33bfdb996f26c9627551db2038898ae",
+   "hash": "826648a99541d867f7a50a1480dd5a7e96484a9d017f6fc2015e0030829f595a",
    "last_seen": "2026-12-22",
    "source": "EU Funding & Tenders"
   },
@@ -282,7 +282,7 @@
    "dropped": "no participation route for Nigerian/African organisations",
    "enriched": "source",
    "first_seen": "2026-12-13",
-   "hash": "c2d01a3591f19d05e520b9cf79009bb138889fb21a229544f4546ed1c233e505",
+   "hash": "c9d51ed4e4bed87326210551b0ae18d92f0a9900f31f3b150705ab35ec47cd09",
    "last_seen": "2026-12-22",
    "source": "EU Funding & Tenders"
   },
@@ -290,7 +290,7 @@
    "dropped": "no participation route for Nigerian/African organisations",
    "enriched": "source",
    "first_seen": "2026-12-13",
-   "hash": "db1fba3dedad452c877d9054a0973542889cfd49436f6a85611f5292d5c69685",
+   "hash": "3814776ca3369808ebed99138a8291879b5b839371f0488d11d6c84c1972f9b1",
    "last_seen": "2026-12-22",
    "source": "EU Funding & Tenders"
   },
@@ -298,7 +298,7 @@
    "dropped": "no participation route for Nigerian/African organisations",
    "enriched": "source",
    "first_seen": "2026-12-13",
-   "hash": "8d06aea19d4fad3fa78a611e1cc48a0c9f17eaa0123909424ceb920c7079dc03",
+   "hash": "886adc802ee8e97ccdd43cb1a43de69f50dbb0511a3ada5993400c2ce1eb656b",
    "last_seen": "2026-12-22",
    "source": "EU Funding & Tenders"
   },
@@ -306,7 +306,7 @@
    "dropped": "no participation route for Nigerian/African organisations",
    "enriched": "source",
    "first_seen": "2026-12-13",
-   "hash": "ea054dc55c9c4f4f112596070a070d840dc7088f4e48443160d09a7c777f0f50",
+   "hash": "7ee9f7ba15ddb88bd8ed5ae2f53bc28d46fd42c52fcdd7c3d26ecc04f6c07698",
    "last_seen": "2026-12-22",
    "source": "EU Funding & Tenders"
   },
@@ -314,14 +314,14 @@
    "dropped": "no participation route for Nigerian/African organisations",
    "enriched": "source",
    "first_seen": "2026-12-13",
-   "hash": "3125d780353c1e23038f61d14a143c36b1e315d7f3ed7167547f3f98a09faba4",
+   "hash": "a8b9f620d53175cc40611d3c0fd613aa7b756d77ff2ba89fb883004d5fdd43f6",
    "last_seen": "2026-12-22",
    "source": "EU Funding & Tenders"
   },
   "eu-ERASMUS-EDU-2027-CBHE-REGION-9": {
-   "enriched": "ai",
+   "enriched": "rules",
    "first_seen": "2026-12-13",
-   "hash": "343d69125e2ab5ce374ca736b0abac9bc1a622a2a5fd3d4f16fd9def61027a07",
+   "hash": "8be88058ab54b70faac1dc2d00199df74dc2bb4721dbbddcad803abb91f06105",
    "last_seen": "2026-12-22",
    "source": "EU Funding & Tenders"
   },
@@ -1291,6 +1291,14 @@
    "last_seen": "2026-12-22",
    "source": "EU Funding & Tenders"
   },
+  "eu-HORIZON-EIC-2024-BOOSTER": {
+   "dropped": "no participation route for Nigerian/African organisations",
+   "enriched": "source",
+   "first_seen": "2026-12-22",
+   "hash": "5a16b4f2a0034e5a18783ebc775560b70427727a8ca2cbec4e867e994c78968d",
+   "last_seen": "2026-12-22",
+   "source": "EU Funding & Tenders"
+  },
   "eu-HORIZON-EIC-2025-WOMENTECH": {
    "dropped": "no participation route for Nigerian/African organisations",
    "enriched": "source",
@@ -1547,7 +1555,7 @@
   },
   "eu-HORIZON-JU-GH-EDCTP3-2023-01-04": {
    "dropped": "deadline passed",
-   "enriched": "rules",
+   "enriched": "ai",
    "first_seen": "2026-12-13",
    "hash": "d0dd322abba715d60a13b3d540f25ed233796746f0a77c8a085834c542473988",
    "last_seen": "2026-12-22",
@@ -2503,6 +2511,21 @@
    "last_seen": "2026-12-22",
    "source": "Opportunity Desk"
   },
+  "rss-1ca5e3f27039": {
+   "dropped": "not open to Nigerians",
+   "enriched": "rules",
+   "first_seen": "2026-12-22",
+   "hash": "dcb5090c49eaef77ec5ed5976e55ad9c3afcf2930808d2bfbdb779435db43eb2",
+   "last_seen": "2026-12-22",
+   "source": "Opportunities for Africans"
+  },
+  "rss-1dd1beadbd4f": {
+   "enriched": "rules",
+   "first_seen": "2026-12-22",
+   "hash": "50c3e6aa6cb0fd21abe726e9b479523efe5768028228179d10f55122be8f0fcb",
+   "last_seen": "2026-12-22",
+   "source": "Opportunities for Africans"
+  },
   "rss-1ea747148277": {
    "enriched": "rules",
    "first_seen": "2026-12-13",
@@ -2775,6 +2798,13 @@
    "hash": "e07d669e7d0656fdbad49021e6155f405f33cd2f1082eb23ddf756c119086572",
    "last_seen": "2026-12-22",
    "source": "Opportunity Desk"
+  },
+  "rss-c73210b2dfb1": {
+   "enriched": "rules",
+   "first_seen": "2026-12-22",
+   "hash": "d18f801a089bb84aed3cc13ed3ff9de15a8db1b373d270ef022e6e248428da83",
+   "last_seen": "2026-12-22",
+   "source": "Opportunities for Africans"
   },
   "rss-d20c7522e695": {
    "enriched": "rules",

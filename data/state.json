@@ -2260,7 +2260,7 @@
    "dropped": "eligibility limited to US applicant types",
    "enriched": "source",
    "first_seen": "2026-12-13",
-   "hash": "ad8aac5a4e05b69c8d4b0ac358f4ef175fe5ce7c7414e339751bc4cff972c1a3",
+   "hash": "9e6691731c169b1075706b39b4da79579b4dc140d78acf38529d143447f96697",
    "last_seen": "2026-12-23",
    "source": "Grants.gov"
   },
@@ -2268,7 +2268,7 @@
    "dropped": "eligibility limited to US applicant types",
    "enriched": "source",
    "first_seen": "2026-12-13",
-   "hash": "f9d014ebbd0b676d09ca320ee9ac9af51a0be33e471b61a56fd19a1fdc9527c3",
+   "hash": "cdb9801017a1687914e29500eba1401327b07e65f411a17094084a5a31d37bb7",
    "last_seen": "2026-12-23",
    "source": "Grants.gov"
   },
@@ -2276,7 +2276,7 @@
    "dropped": "eligibility limited to US applicant types",
    "enriched": "source",
    "first_seen": "2026-12-13",
-   "hash": "93a1e59e76da66d279e008d598a3b5d477bb2950038b397ec134b6a09f35d740",
+   "hash": "0b85063485f58fd74c3101d066f7f875f87ccd19b19959be48ed569cabf4afdc",
    "last_seen": "2026-12-23",
    "source": "Grants.gov"
   },
@@ -2509,14 +2509,14 @@
    "enriched": "rules",
    "first_seen": "2026-12-22",
    "hash": "25e374d147f5ed1b0ba9ef10e086e2f16a9eb9fb05320c7ea07d1f089b5f0bbe",
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "source": "Opportunity Desk"
   },
   "rss-1a88653844a4": {
    "enriched": "rules",
    "first_seen": "2026-12-22",
    "hash": "80cc3fd732fd37c1d39f29ae2d833e4f1cd63347190ce96a26173f5850e93166",
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "source": "Opportunity Desk"
   },
   "rss-1ca5e3f27039": {
@@ -2594,7 +2594,7 @@
    "enriched": "rules",
    "first_seen": "2026-12-22",
    "hash": "bb5e327f391550c49663dc5284c4bc5a4f8bcdb953117ce4538ec6525f4f9cec",
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "source": "Opportunity Desk"
   },
   "rss-4aa69f7e142a": {
@@ -2675,7 +2675,7 @@
    "enriched": "rules",
    "first_seen": "2026-12-22",
    "hash": "995120e54774d9bcf7b1fd9583038063b63902ea51dd1d08f8e159e78a9e645b",
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "source": "Opportunity Desk"
   },
   "rss-7a8ecdf1f0a2": {
@@ -2805,14 +2805,14 @@
    "enriched": "rules",
    "first_seen": "2026-12-22",
    "hash": "4803776059abcdab491432aca8801cdb3dc091fe327fb9bbd1f64c0b07c5639e",
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "source": "Opportunity Desk"
   },
   "rss-c44fc0aba035": {
    "enriched": "rules",
    "first_seen": "2026-12-22",
    "hash": "e07d669e7d0656fdbad49021e6155f405f33cd2f1082eb23ddf756c119086572",
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "source": "Opportunity Desk"
   },
   "rss-c73210b2dfb1": {
@@ -2859,6 +2859,13 @@
    "last_seen": "2026-12-16",
    "source": "Opportunity Desk"
   },
+  "rss-e154fb787699": {
+   "enriched": "rules",
+   "first_seen": "2026-12-23",
+   "hash": "641e52c653bef3dbc24ea8f2780e030d8b3cbf73061034fa3f8fc476e3465a7b",
+   "last_seen": "2026-12-23",
+   "source": "Opportunities for Africans"
+  },
   "rss-e98136729f11": {
    "enriched": "ai",
    "first_seen": "2026-12-16",
@@ -2892,7 +2899,7 @@
    "enriched": "rules",
    "first_seen": "2026-12-22",
    "hash": "326b0b40687551dfef77127f2a891aff990e5b167ce7a4c605709885816abee5",
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "source": "Opportunity Desk"
   },
   "rss-f9480f36f876": {
@@ -3130,8 +3137,7 @@
    "source": "Africa's Business Heroes"
   },
   "wl-bd6b2e51aebb": {
-   "dropped": "rules: no open call detected on page",
-   "enriched": "rules",
+   "enriched": "ai",
    "first_seen": "2026-12-13",
    "hash": "a1ece3ff48fad5bf7da6ed8c386969d6016b70bb294a6a83de3a2ebdcb7e814d",
    "last_seen": "2026-12-23",
@@ -3146,8 +3152,8 @@
    "source": "Meltwater Entrepreneurial School of Technology (MEST)"
   },
   "wl-cfd95a9baeda": {
-   "dropped": "rules: no open call detected on page",
-   "enriched": "rules",
+   "dropped": "AI: no open funding call on this page",
+   "enriched": "ai",
    "first_seen": "2026-12-13",
    "hash": "1a9414db7aa298b0700ad2c9ce8d1b94fa73213eeb36c6e155a5dde54f371d9e",
    "last_seen": "2026-12-23",
@@ -3186,8 +3192,7 @@
    "source": "Ashoka Nigeria"
   },
   "wl-f4a1f59d22b8": {
-   "dropped": "rules: no open call detected on page",
-   "enriched": "rules",
+   "enriched": "ai",
    "first_seen": "2026-12-13",
    "hash": "ae95a068a877234e6f7dd2e553589947fe1cefcfee34287613f118e8d4d12784",
    "last_seen": "2026-12-23",

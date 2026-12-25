@@ -3095,7 +3095,7 @@
    "source": "NIRSAL"
   },
   "wl-2296638d9cd9": {
-   "enriched": "rules",
+   "enriched": "ai",
    "first_seen": "2026-12-13",
    "hash": "967cf79ab298a26426f3bf8bd594ebb49ce0534888617207720a354c07e082fa",
    "last_seen": "2026-12-25",
@@ -3205,8 +3205,8 @@
    "source": "African Women's Development Fund"
   },
   "wl-77b72f8382f4": {
-   "dropped": "rules: no open call detected on page",
-   "enriched": "rules",
+   "dropped": "AI: no open funding call on this page",
+   "enriched": "ai",
    "first_seen": "2026-12-13",
    "hash": "2ecc6f6166b2340ef504e06b6258cfe4d9d800a897cd345e59e0be3715b0c140",
    "last_seen": "2026-12-25",

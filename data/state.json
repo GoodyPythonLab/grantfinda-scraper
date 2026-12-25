@@ -1829,7 +1829,7 @@
    "enriched": "source",
    "first_seen": "2026-12-15",
    "hash": "a40daf8780ef22c7a075ac9fd661079e773bd9bcd7cc47a257c22bc67833c762",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "source": "Grants.gov"
   },
   "gg-360613": {
@@ -1837,7 +1837,7 @@
    "enriched": "source",
    "first_seen": "2026-12-15",
    "hash": "0242bf103ec01c9eeba31c95729298bf6cb8151ab819d1b0fd000b1a51938885",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "source": "Grants.gov"
   },
   "gg-360680": {
@@ -1845,7 +1845,7 @@
    "enriched": "source",
    "first_seen": "2026-12-15",
    "hash": "06226553698853b1c67209cf0dede71a61a70e96304d3e8ce1c99306bf28b24f",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "source": "Grants.gov"
   },
   "gg-360883": {
@@ -1853,21 +1853,21 @@
    "enriched": "source",
    "first_seen": "2026-12-15",
    "hash": "d0b58a58fd8760028112c6811c5218235cd9bcb47216d8d765f699f21bf4a4e3",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "source": "Grants.gov"
   },
   "gg-361239": {
    "enriched": "rules",
    "first_seen": "2026-12-14",
    "hash": "66936290bc39fe02c63575268404ef8beec1759b6c3d4e5f6b0c2ab586ebf22a",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "source": "Grants.gov"
   },
   "gg-361242": {
    "enriched": "rules",
    "first_seen": "2026-12-14",
    "hash": "2e876d9795473f41f1022459403e94f42946ddb6bbd1269d168db8fbd94b1be8",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "source": "Grants.gov"
   },
   "gg-361284": {
@@ -1875,7 +1875,7 @@
    "enriched": "source",
    "first_seen": "2026-12-14",
    "hash": "cbcc8810fc58bba975580bc2abbee57ba63edd368e2eae03684501810fa241e3",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "source": "Grants.gov"
   },
   "gg-361526": {
@@ -1883,7 +1883,7 @@
    "enriched": "source",
    "first_seen": "2026-12-14",
    "hash": "7d0027cdf92da01a964f20e2903eca4892d9a30bf6ca050d464b4289b7ea9968",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "source": "Grants.gov"
   },
   "gg-361608": {
@@ -1891,7 +1891,7 @@
    "enriched": "source",
    "first_seen": "2026-12-14",
    "hash": "74a56ecd476261b3f73f7f28e224e67b4d4b3d9396a57103c5162c082beb05bb",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "source": "Grants.gov"
   },
   "gg-361614": {
@@ -1899,7 +1899,7 @@
    "enriched": "source",
    "first_seen": "2026-12-14",
    "hash": "2e347451e545afbddfbd9be24bdb954da3438f73c8f58922201675b6b9656198",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "source": "Grants.gov"
   },
   "gg-361754": {
@@ -1907,7 +1907,7 @@
    "enriched": "source",
    "first_seen": "2026-12-14",
    "hash": "23697f499dfecd80e393e3320cf26a0715b6ce23896d8fe19a36f4a1c8026bf1",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "source": "Grants.gov"
   },
   "gg-362034": {
@@ -1915,28 +1915,28 @@
    "enriched": "source",
    "first_seen": "2026-12-14",
    "hash": "e1e6967c3762758907def71778a0bbb7aee462ebd2183995a62c313584d264ab",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "source": "Grants.gov"
   },
   "gg-362061": {
    "enriched": "rules",
    "first_seen": "2026-12-14",
    "hash": "0b167c38b055460dbd4c9291d431bc1620e6744708b151fea610a45c11bea69a",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "source": "Grants.gov"
   },
   "gg-362062": {
    "enriched": "rules",
    "first_seen": "2026-12-14",
    "hash": "6e68be3511688fba3ee10f6d527e010a50050b642c9d2894ce869e435c3c011e",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "source": "Grants.gov"
   },
   "gg-362063": {
    "enriched": "rules",
    "first_seen": "2026-12-14",
    "hash": "e4747e1e821a31d4a64e266c3ed7116be86591b1f581a680e7181abf30e6b197",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "source": "Grants.gov"
   },
   "gg-362303": {
@@ -1944,7 +1944,7 @@
    "enriched": "source",
    "first_seen": "2026-12-14",
    "hash": "8cd83843d0f2a40a7ec2de94321d25548d2404ed0f22cbe89ff3ad4d3d7cec4a",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "source": "Grants.gov"
   },
   "gg-362394": {
@@ -1960,7 +1960,7 @@
    "enriched": "source",
    "first_seen": "2026-12-14",
    "hash": "7840a1a323cfb85d4efd3c00e8c08b61af5ed29d3fd7f0ed34bcda7b334f2829",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "source": "Grants.gov"
   },
   "gg-362574": {
@@ -1968,7 +1968,7 @@
    "enriched": "source",
    "first_seen": "2026-12-14",
    "hash": "fdb7178f7e910eb4ef525bcc2286be590a9d4af0932a786e01f8b36985c30343",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "source": "Grants.gov"
   },
   "gg-362672": {
@@ -1976,7 +1976,7 @@
    "enriched": "source",
    "first_seen": "2026-12-14",
    "hash": "a990a6454d33abcc585a2401cb13f3953d07f394ae18bae7e400b17b7d38fd53",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "source": "Grants.gov"
   },
   "gg-362681": {
@@ -1984,7 +1984,7 @@
    "enriched": "source",
    "first_seen": "2026-12-14",
    "hash": "ac1743dc2ff6075042cd4dbf4462b64902c55f00fcde7e5d465a939e8286dd91",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "source": "Grants.gov"
   },
   "gg-362731": {
@@ -1992,7 +1992,7 @@
    "enriched": "source",
    "first_seen": "2026-12-14",
    "hash": "a0adf373ded74fdb2483b5bf43271fb21570f8e11d2b33099af79c88bb55910d",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "source": "Grants.gov"
   },
   "gg-362749": {
@@ -2000,7 +2000,7 @@
    "enriched": "source",
    "first_seen": "2026-12-14",
    "hash": "265c1aa81cb9e6b79df85bd6e49efac3a3b03796fd200c17861482882bdebd89",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "source": "Grants.gov"
   },
   "gg-363159": {
@@ -2008,7 +2008,7 @@
    "enriched": "source",
    "first_seen": "2026-12-14",
    "hash": "8380d6f9d38c86bb4215549021e0d7aa55a45c455e23764d4b26ff91878a148c",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "source": "Grants.gov"
   },
   "gg-363330": {
@@ -2016,7 +2016,7 @@
    "enriched": "source",
    "first_seen": "2026-12-14",
    "hash": "20cd90f1d924461d54816a3637b43514cf83db90a5b3da0ddef3248120e62953",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "source": "Grants.gov"
   },
   "gg-363383": {
@@ -2024,7 +2024,7 @@
    "enriched": "source",
    "first_seen": "2026-12-14",
    "hash": "a290eaa4f5be3b0d29c3ca187c32c0173a53d7483857c6a779bb2e2e2ce291e0",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "source": "Grants.gov"
   },
   "gg-363384": {
@@ -2032,7 +2032,7 @@
    "enriched": "source",
    "first_seen": "2026-12-14",
    "hash": "64dacecf8d83c6d254c09bac9075f25f2557dcc0d71a49a5d654d4b2c1faa120",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "source": "Grants.gov"
   },
   "gg-363416": {
@@ -2040,7 +2040,7 @@
    "enriched": "source",
    "first_seen": "2026-12-14",
    "hash": "a1de8baeedc3d3b169046c82db712a6e652298982d97ed059282105a7023f4a8",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "source": "Grants.gov"
   },
   "gg-363446": {
@@ -2055,7 +2055,7 @@
    "enriched": "rules",
    "first_seen": "2026-12-14",
    "hash": "e86e7b287b8f2dab0a25548fd4b79939068fbb5624dfda421a72c2c1ddacd679",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "source": "Grants.gov"
   },
   "gg-363526": {
@@ -2063,7 +2063,7 @@
    "enriched": "source",
    "first_seen": "2026-12-14",
    "hash": "bf6c788e8f945c14643fa40f265579bff1a0444e2d5abd1a32d452a5c4304c01",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "source": "Grants.gov"
   },
   "gg-363530": {
@@ -2071,14 +2071,14 @@
    "enriched": "source",
    "first_seen": "2026-12-14",
    "hash": "3f26ccfae9371d7009db39ce2f4ded41551b680f72d5b14a1649769abd045f5c",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "source": "Grants.gov"
   },
   "gg-363591": {
    "enriched": "rules",
    "first_seen": "2026-12-14",
    "hash": "6dc32363c64c92582b59ce288067e41fb330f4b3fc03556509be7d0b5e0b70d9",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "source": "Grants.gov"
   },
   "gg-363692": {
@@ -2086,7 +2086,7 @@
    "enriched": "source",
    "first_seen": "2026-12-14",
    "hash": "fa13005777431240b91e597315d53c4008d51d753f506c2afb8639844516ef64",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "source": "Grants.gov"
   },
   "gg-363715": {
@@ -2101,14 +2101,14 @@
    "enriched": "rules",
    "first_seen": "2026-12-13",
    "hash": "cff005d8f66bcd1956efc636d2ce4e7aaaa42f67d30ae25bb71044dc8f1dda26",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "source": "Grants.gov"
   },
   "gg-363745": {
    "enriched": "rules",
    "first_seen": "2026-12-13",
    "hash": "9a67938e639cb3ce085634ffd1e063081e59c4ffd09aa40ecc43796f712073aa",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "source": "Grants.gov"
   },
   "gg-363786": {
@@ -2116,7 +2116,7 @@
    "enriched": "source",
    "first_seen": "2026-12-13",
    "hash": "f799dc6efb778321ed24e3ff25ac2f4717d288fc79c962d16c8bdf1df77e1c7d",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "source": "Grants.gov"
   },
   "gg-363789": {
@@ -2124,21 +2124,21 @@
    "enriched": "source",
    "first_seen": "2026-12-13",
    "hash": "32de826fe27f1c9dc2f92f99cc2eb04243844939d610544961560b4b63644004",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "source": "Grants.gov"
   },
   "gg-363912": {
    "enriched": "rules",
    "first_seen": "2026-12-13",
    "hash": "338949715464b020d642fda60ba8fa6f6b768edc21385f15011dc548619b7782",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "source": "Grants.gov"
   },
   "gg-363945": {
    "enriched": "rules",
    "first_seen": "2026-12-13",
    "hash": "641b4780fa8c73c66990313b5a090c06823a91a2cf6fa40be17036740b129dd1",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "source": "Grants.gov"
   },
   "gg-363946": {
@@ -2146,7 +2146,7 @@
    "enriched": "source",
    "first_seen": "2026-12-13",
    "hash": "614b32827b52f4c987cf2532a92a0dbb62a19c7a8cef9b57b8be8326fcf6fa39",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "source": "Grants.gov"
   },
   "gg-363958": {
@@ -2154,7 +2154,7 @@
    "enriched": "source",
    "first_seen": "2026-12-13",
    "hash": "863f2c6359a6ea5933981f643c4f2a60896d80976e759b2b9dd76f84b833b65f",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "source": "Grants.gov"
   },
   "gg-363993": {
@@ -2162,7 +2162,7 @@
    "enriched": "source",
    "first_seen": "2026-12-13",
    "hash": "c2bd276c8c0bafc67e71e152f8aacf4c214b08b153ccf4ec99caa3433cf444d3",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "source": "Grants.gov"
   },
   "gg-364021": {
@@ -2170,7 +2170,7 @@
    "enriched": "source",
    "first_seen": "2026-12-13",
    "hash": "0005a4d1650a938f99250ff5aa7ccb3bc32dbaa6d5496e455430e27060b910d9",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "source": "Grants.gov"
   },
   "gg-364032": {
@@ -2178,7 +2178,7 @@
    "enriched": "source",
    "first_seen": "2026-12-13",
    "hash": "54081150ce1ba1e1985fd96326cea4480f65af80806a798c8733f89959d90d7e",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "source": "Grants.gov"
   },
   "gg-364039": {
@@ -2186,35 +2186,35 @@
    "enriched": "source",
    "first_seen": "2026-12-13",
    "hash": "dfb8c6ac7ce6e01c3f9f988aebc4ded4ed6f68f377d3a7057dfe7ac1fcfde2df",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "source": "Grants.gov"
   },
   "gg-364069": {
    "enriched": "rules",
    "first_seen": "2026-12-13",
    "hash": "ce744b4cd5e004ddb889e7f8c8a24f14f08be424315f6462e11dd2259b6bd141",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "source": "Grants.gov"
   },
   "gg-364099": {
    "enriched": "rules",
    "first_seen": "2026-12-13",
    "hash": "363e04e827958226c37f0a17aa5ad9f761160df563a3731e8f1c4db3e29ee2d2",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "source": "Grants.gov"
   },
   "gg-364130": {
    "enriched": "rules",
    "first_seen": "2026-12-13",
    "hash": "286edf7f8e05385d13df97aa0a420a219ff61f2f6184a89bde056ce0d755a44f",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "source": "Grants.gov"
   },
   "gg-364142": {
    "enriched": "rules",
    "first_seen": "2026-12-13",
    "hash": "4dea0df3ae65b6495bc4ab495e5c3a156ca6bb83ae015c3547311566f7862baa",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "source": "Grants.gov"
   },
   "gg-364144": {
@@ -2222,7 +2222,7 @@
    "enriched": "source",
    "first_seen": "2026-12-13",
    "hash": "4da2dff5ec6dffd8d3b741e9509c826daf21667eda84e49882050185a6e6d0f7",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "source": "Grants.gov"
   },
   "gg-364147": {
@@ -2230,7 +2230,7 @@
    "enriched": "source",
    "first_seen": "2026-12-13",
    "hash": "8e0e756346405193cb6e3d0bb69c96b41594ca34c89ceece97121f1e3f940c49",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "source": "Grants.gov"
   },
   "gg-364164": {
@@ -2238,7 +2238,7 @@
    "enriched": "source",
    "first_seen": "2026-12-13",
    "hash": "82a4c2f9566eb5add1e9f70af5aaaedbc36966b3ac31a5fbd6edefd15bb819c9",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "source": "Grants.gov"
   },
   "gg-364171": {
@@ -2246,14 +2246,14 @@
    "enriched": "source",
    "first_seen": "2026-12-13",
    "hash": "02c84eb15f19fcb3777f504fb8074a0ce9325bbbe369bfc9c67b5965fcadd641",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "source": "Grants.gov"
   },
   "gg-364174": {
    "enriched": "rules",
    "first_seen": "2026-12-13",
    "hash": "67ce92bf9b1181b7c04f9db766fe5eb2221bfbb49e0edfd8f0e87036658a5c8c",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "source": "Grants.gov"
   },
   "gg-364198": {
@@ -2261,7 +2261,7 @@
    "enriched": "source",
    "first_seen": "2026-12-13",
    "hash": "9e6691731c169b1075706b39b4da79579b4dc140d78acf38529d143447f96697",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "source": "Grants.gov"
   },
   "gg-364199": {
@@ -2269,7 +2269,7 @@
    "enriched": "source",
    "first_seen": "2026-12-13",
    "hash": "cdb9801017a1687914e29500eba1401327b07e65f411a17094084a5a31d37bb7",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "source": "Grants.gov"
   },
   "gg-364200": {
@@ -2277,7 +2277,7 @@
    "enriched": "source",
    "first_seen": "2026-12-13",
    "hash": "0b85063485f58fd74c3101d066f7f875f87ccd19b19959be48ed569cabf4afdc",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "source": "Grants.gov"
   },
   "gg-364206": {
@@ -2285,7 +2285,7 @@
    "enriched": "source",
    "first_seen": "2026-12-13",
    "hash": "1ce33d06861f7939395bd42596d3f8186957a3b129937745b0544d5373ca4379",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "source": "Grants.gov"
   },
   "gg-364214": {
@@ -2293,7 +2293,7 @@
    "enriched": "source",
    "first_seen": "2026-12-13",
    "hash": "065fdebf10f26f4031efe76dfe36548fe5d98e9e42e4452bec9da5654f0e85b5",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "source": "Grants.gov"
   },
   "gg-364215": {
@@ -2301,7 +2301,7 @@
    "enriched": "source",
    "first_seen": "2026-12-13",
    "hash": "3eeb5372083812b42c5eb81fc89582ea847d54860fdafb1e7a32f24589ab8abd",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "source": "Grants.gov"
   },
   "gg-364217": {
@@ -2309,7 +2309,7 @@
    "enriched": "source",
    "first_seen": "2026-12-13",
    "hash": "5861278d42bdb4af3768a661884fac9be9306bc581aa25f605bdaac0e683b545",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "source": "Grants.gov"
   },
   "gg-364221": {
@@ -2317,7 +2317,7 @@
    "enriched": "source",
    "first_seen": "2026-12-13",
    "hash": "9563fefda9360aec03307dff6f751889d3595424f696758c4e1cc0b043554cd6",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "source": "Grants.gov"
   },
   "gg-364223": {
@@ -2325,7 +2325,7 @@
    "enriched": "source",
    "first_seen": "2026-12-13",
    "hash": "15113d513dc2ad8a951f4fffb6c4385dcd6f13e944abdab74afc0a44528c5386",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "source": "Grants.gov"
   },
   "gg-364255": {
@@ -2333,7 +2333,7 @@
    "enriched": "source",
    "first_seen": "2026-12-13",
    "hash": "a2ea6ecc6567efb33476e81813217496d79c95f6c8e713bd8efd41b2e6b8626b",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "source": "Grants.gov"
   },
   "gg-364280": {
@@ -2341,7 +2341,7 @@
    "enriched": "source",
    "first_seen": "2026-12-13",
    "hash": "d0765f523dce8bc83d922dae2a09e926c5e0d27981e7e3b27d43db5c7e6ab6e0",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "source": "Grants.gov"
   },
   "gg-364298": {
@@ -2349,7 +2349,7 @@
    "enriched": "source",
    "first_seen": "2026-12-13",
    "hash": "1375cd1c917212e299f948a6a111855d6a49404d81dce8f4405b3b6fb4a84de9",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "source": "Grants.gov"
   },
   "gg-364302": {
@@ -2357,7 +2357,7 @@
    "enriched": "source",
    "first_seen": "2026-12-13",
    "hash": "82a7b6d30de427d8687f1f6dd35271e4fb4809a7887939fdda53d69c8183eff1",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "source": "Grants.gov"
   },
   "gg-364304": {
@@ -2365,7 +2365,7 @@
    "enriched": "source",
    "first_seen": "2026-12-13",
    "hash": "33227bd73ac78ddc56a051e9b8fd9030d504259ce8a2f67c22496f9c7e058d00",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "source": "Grants.gov"
   },
   "gg-364307": {
@@ -2373,7 +2373,7 @@
    "enriched": "source",
    "first_seen": "2026-12-13",
    "hash": "f07c3ef6802e1356f96655050cccb92d21ccb58ddd8d2df1093f02adc4db5472",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "source": "Grants.gov"
   },
   "gg-364322": {
@@ -2381,7 +2381,7 @@
    "enriched": "source",
    "first_seen": "2026-12-18",
    "hash": "e1765892d41ed715d51ea490fa5aaf96f4bd9477c7950eeeb9c2a171e65efee1",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "source": "Grants.gov"
   },
   "gg-364330": {
@@ -2389,7 +2389,7 @@
    "enriched": "source",
    "first_seen": "2026-12-13",
    "hash": "90c1cf220f04846dca673b33a6cfbfb6b3e0fc867166cc860ddaa36daf87fb04",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "source": "Grants.gov"
   },
   "gg-364360": {
@@ -2397,7 +2397,7 @@
    "enriched": "source",
    "first_seen": "2026-12-13",
    "hash": "bfca08907662fcc800cdb893770418bf7e4ad9a676d4eb03ab8dd5c606618b6c",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "source": "Grants.gov"
   },
   "gg-364378": {
@@ -2405,7 +2405,7 @@
    "enriched": "source",
    "first_seen": "2026-12-13",
    "hash": "172787055b79ab0d944ada630fd2f67437be84602afd8a62459416e7a5d669a5",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "source": "Grants.gov"
   },
   "gg-364383": {
@@ -2413,21 +2413,21 @@
    "enriched": "source",
    "first_seen": "2026-12-13",
    "hash": "821872f6535fdac056b757a517abfa1a79de1cd55f5f353a2d82b9b9b2661f75",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "source": "Grants.gov"
   },
   "gg-364393": {
    "enriched": "rules",
    "first_seen": "2026-12-15",
    "hash": "5f794d834aaff839850279619ecd54d3eed8599f9ff9bb3ae30c2a39fbe99519",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "source": "Grants.gov"
   },
   "gg-364394": {
    "enriched": "rules",
    "first_seen": "2026-12-22",
    "hash": "cdb2790ec9cba77c3fb3a7d0f3b6e3f771e54395d6df36a1d1cee553a9360c91",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "source": "Grants.gov"
   },
   "gg-364408": {
@@ -2435,7 +2435,7 @@
    "enriched": "source",
    "first_seen": "2026-12-16",
    "hash": "cb582709379f68d5c15cdbab4b66900ee0985bbf8a43dfbcebdebe53f3d6ba20",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "source": "Grants.gov"
   },
   "gg-364424": {
@@ -2443,7 +2443,7 @@
    "enriched": "source",
    "first_seen": "2026-12-16",
    "hash": "0484b354dd8fb54391448e0ce1b0b9f6551b48071b33e7bee8262766dc3863bf",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "source": "Grants.gov"
   },
   "gg-364440": {
@@ -2458,7 +2458,7 @@
    "enriched": "source",
    "first_seen": "2026-12-22",
    "hash": "4176edea9ad0978454fefa909718c27c5bb5d14eb496b5870fd847d8b4c78742",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "source": "Grants.gov"
   },
   "gg-364469": {
@@ -2466,7 +2466,7 @@
    "enriched": "source",
    "first_seen": "2026-12-22",
    "hash": "dd19551a5e1d13adb6086eea1e06a907f6f41b9ce873933cbb75c882f77f1c5d",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "source": "Grants.gov"
   },
   "gg-364470": {
@@ -2474,7 +2474,7 @@
    "enriched": "source",
    "first_seen": "2026-12-22",
    "hash": "645b934a6800026826683672c28e63b48edc862c874a4fa6a1126b55fb72eccd",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "source": "Grants.gov"
   },
   "rss-0343d65202af": {
@@ -2504,6 +2504,13 @@
    "hash": "0c205bbb8f2fb98914820af703498863828e9d6c36933211802ba6a0efe6d7c0",
    "last_seen": "2026-12-22",
    "source": "Opportunities for Africans"
+  },
+  "rss-11227675c97b": {
+   "enriched": "rules",
+   "first_seen": "2026-12-25",
+   "hash": "c8bb9353adc4585d00d7d8daaf58a5f8d6d0339a675c62dcb515244e216f761b",
+   "last_seen": "2026-12-25",
+   "source": "Opportunity Desk"
   },
   "rss-1397d15184c3": {
    "enriched": "ai",
@@ -2545,7 +2552,7 @@
    "enriched": "rules",
    "first_seen": "2026-12-22",
    "hash": "50c3e6aa6cb0fd21abe726e9b479523efe5768028228179d10f55122be8f0fcb",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "source": "Opportunities for Africans"
   },
   "rss-1ea747148277": {
@@ -2553,6 +2560,13 @@
    "first_seen": "2026-12-13",
    "hash": "01119fab10afe715ba15b0e93ccc4cd6109e8b6c76703995e7a4a06ba000c9d7",
    "last_seen": "2026-12-14",
+   "source": "Opportunity Desk"
+  },
+  "rss-21c00cc1004e": {
+   "enriched": "rules",
+   "first_seen": "2026-12-25",
+   "hash": "033d940e5b6cb4ee90e5be3fb16000844e18a065d3d067244bf1f88fd77fa296",
+   "last_seen": "2026-12-25",
    "source": "Opportunity Desk"
   },
   "rss-24385473eb8a": {
@@ -2608,7 +2622,7 @@
    "enriched": "rules",
    "first_seen": "2026-12-24",
    "hash": "3de6533530804e73c43100abe8cc9d23603be8e24cec0dc1858329bd516303a3",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "source": "Opportunities for Africans"
   },
   "rss-45201f0b27a5": {
@@ -2648,6 +2662,7 @@
    "source": "Opportunity Desk"
   },
   "rss-4e1cc323720d": {
+   "dropped": "deadline passed",
    "enriched": "rules",
    "first_seen": "2026-12-16",
    "hash": "902cec3aee90b97d98c7f486b31675588d071b7667f9a4dd4d41857f63c589da",
@@ -2668,6 +2683,13 @@
    "first_seen": "2026-12-13",
    "hash": "24564fdf23cf1cea9ddee24fd312831660241094225a0ea3351c752bf9933791",
    "last_seen": "2026-12-14",
+   "source": "Opportunity Desk"
+  },
+  "rss-55ae3b3ad98e": {
+   "enriched": "rules",
+   "first_seen": "2026-12-25",
+   "hash": "27b6df3cefe4a582532f5793aff8fe632292c2878e9e17e8657fe914e454a63c",
+   "last_seen": "2026-12-25",
    "source": "Opportunity Desk"
   },
   "rss-55e1a6a88a42": {
@@ -2691,6 +2713,13 @@
    "hash": "b9f7ace5219bce2c7b0acfe426acdcc43c81fc64dfc20716771c4c0ad4b1bde6",
    "last_seen": "2026-12-15",
    "source": "Opportunities for Africans"
+  },
+  "rss-6a7fd4c26e46": {
+   "enriched": "rules",
+   "first_seen": "2026-12-25",
+   "hash": "16131eb316f94fb3e54ce01ab7878f687b3bd6a7b6dfa9204aa14a94ec8606af",
+   "last_seen": "2026-12-25",
+   "source": "Opportunity Desk"
   },
   "rss-765155d71680": {
    "dropped": "deadline passed",
@@ -2719,6 +2748,13 @@
    "first_seen": "2026-12-17",
    "hash": "02c6234ca0f7472f47fcbffa6ec9fbd3e7c9fa1948bd86a59a4f1a682d3d5736",
    "last_seen": "2026-12-18",
+   "source": "Opportunity Desk"
+  },
+  "rss-7b7222dfa412": {
+   "enriched": "rules",
+   "first_seen": "2026-12-25",
+   "hash": "d0bace2e6ca3f582a507e5cb4608f49b343ecd952620baf42040191ea41ce70c",
+   "last_seen": "2026-12-25",
    "source": "Opportunity Desk"
   },
   "rss-7df39c319c59": {
@@ -2813,8 +2849,15 @@
    "enriched": "rules",
    "first_seen": "2026-12-22",
    "hash": "6837bd6921a9b0bce506c94201ced7d1bff96c8d97d795947bd73ce8fcc88dfa",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "source": "Opportunities for Africans"
+  },
+  "rss-aace081e978f": {
+   "enriched": "rules",
+   "first_seen": "2026-12-25",
+   "hash": "be5ff2cb67cdb2e2ec15adab37e4f4c86c0ab83abf935f9f4e48114f703a21de",
+   "last_seen": "2026-12-25",
+   "source": "Opportunity Desk"
   },
   "rss-b1022e7f1127": {
    "enriched": "rules",
@@ -2887,8 +2930,15 @@
    "enriched": "rules",
    "first_seen": "2026-12-22",
    "hash": "d18f801a089bb84aed3cc13ed3ff9de15a8db1b373d270ef022e6e248428da83",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "source": "Opportunities for Africans"
+  },
+  "rss-ca3828a99371": {
+   "enriched": "rules",
+   "first_seen": "2026-12-25",
+   "hash": "ce2f397940cf339c8d8d0462cf6630a64d71e47794a41c2f06bc47021c3e92fe",
+   "last_seen": "2026-12-25",
+   "source": "Opportunity Desk"
   },
   "rss-d20c7522e695": {
    "enriched": "rules",
@@ -2930,7 +2980,7 @@
    "enriched": "rules",
    "first_seen": "2026-12-23",
    "hash": "641e52c653bef3dbc24ea8f2780e030d8b3cbf73061034fa3f8fc476e3465a7b",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "source": "Opportunities for Africans"
   },
   "rss-e98136729f11": {
@@ -2976,6 +3026,13 @@
    "last_seen": "2026-12-24",
    "source": "Opportunity Desk"
   },
+  "rss-f6e4a2b771fc": {
+   "enriched": "rules",
+   "first_seen": "2026-12-25",
+   "hash": "c291715c54a0c80abed1d9fb3aa436d4e54c61152d4eeb5c2714b34989a753ff",
+   "last_seen": "2026-12-25",
+   "source": "Opportunity Desk"
+  },
   "rss-f9480f36f876": {
    "enriched": "rules",
    "first_seen": "2026-12-13",
@@ -2996,7 +3053,7 @@
    "enriched": "ai",
    "first_seen": "2026-12-13",
    "hash": "33c48fa537e50c6b9c0696508bf2642342423de23b3009da5c6a60d640f858ec",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "source": "Grand Challenges Canada"
   },
   "wl-1027fdae841b": {
@@ -3004,7 +3061,7 @@
    "enriched": "ai",
    "first_seen": "2026-12-13",
    "hash": "52dfb3ce0d10f68b28c4925f18e42f7d62005413450501d5911159625bc05981",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "source": "Mozilla Foundation"
   },
   "wl-12cbd46e2e26": {
@@ -3012,14 +3069,14 @@
    "enriched": "ai",
    "first_seen": "2026-12-13",
    "hash": "fc632f74c9f9ffda61849558b4130f0c2eb2b78721d66b2f7a562ca1d94db076",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "source": "Google for Startups Accelerator Africa"
   },
   "wl-13e5005330f7": {
    "enriched": "rules",
    "first_seen": "2026-12-13",
    "hash": "c606a9940a0cb1487b30a50d3019eb736c856638edae0c1e34e07d81ba8e94d0",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "source": "Orange Corners Nigeria"
   },
   "wl-17866864bb31": {
@@ -3034,14 +3091,14 @@
    "enriched": "ai",
    "first_seen": "2026-12-13",
    "hash": "bdd841ba7c6b76db88e554530a1a4e98e2f09da6a7e4f4b8a7c8c4276f3b4252",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "source": "NIRSAL"
   },
   "wl-2296638d9cd9": {
    "enriched": "rules",
    "first_seen": "2026-12-13",
    "hash": "967cf79ab298a26426f3bf8bd594ebb49ce0534888617207720a354c07e082fa",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "source": "Wellcome funding schemes"
   },
   "wl-26f86749f1d8": {
@@ -3049,7 +3106,7 @@
    "enriched": "ai",
    "first_seen": "2026-12-13",
    "hash": "30db5c107d01e0509672cc8e2df7d89c91e2e24606fa84b6d7c64760d115b59c",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "source": "Mandela Washington Fellowship"
   },
   "wl-276341d0a5e3": {
@@ -3057,7 +3114,7 @@
    "enriched": "ai",
    "first_seen": "2026-12-13",
    "hash": "9c0759d4106283f81685bb5ffffdc4f9055dc10a1d959d83d3c4731bffc5a71a",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "source": "SMEDAN"
   },
   "wl-2ecfab710513": {
@@ -3065,7 +3122,7 @@
    "enriched": "ai",
    "first_seen": "2026-12-13",
    "hash": "c9629d3838897ae40f8dd897f24f1505b394ef8d43e3fe0cc166a167f250f65f",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "source": "AYuTe Africa Challenge"
   },
   "wl-323690e104f0": {
@@ -3073,7 +3130,7 @@
    "enriched": "ai",
    "first_seen": "2026-12-13",
    "hash": "4ee9f44ed097c7e6d6d2a1ec8e79d2f3f46073164d25bd7b424a0def8860435c",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "source": "Obama Foundation Leaders Africa"
   },
   "wl-39828ba42a2f": {
@@ -3081,7 +3138,7 @@
    "enriched": "ai",
    "first_seen": "2026-12-13",
    "hash": "25aaf91ff4d94a806e868a471dc67e166fc71359a276545844e72398b3951761",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "source": "Prince Claus Fund"
   },
   "wl-3e50aaeb3fa2": {
@@ -3089,7 +3146,7 @@
    "enriched": "ai",
    "first_seen": "2026-12-13",
    "hash": "c601e479de9fb0f471a6b9068916ffef6d04e7121d39c590ad20e48fbe8602b6",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "source": "Africa No Filter"
   },
   "wl-4ded05511136": {
@@ -3097,14 +3154,14 @@
    "enriched": "ai",
    "first_seen": "2026-12-13",
    "hash": "a43a1561d0d89be9387ca9e2aa5b7ba4cfcd06be9a76ab38d1630279af93e901",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "source": "FATE Foundation"
   },
   "wl-517b424521c6": {
    "enriched": "rules",
    "first_seen": "2026-12-13",
    "hash": "6df2f30772108e2f912c177577aa729852e48e659c4f49652f67970f726dcd65",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "source": "Commonwealth Scholarship Commission"
   },
   "wl-5a145a30156c": {
@@ -3112,7 +3169,7 @@
    "enriched": "ai",
    "first_seen": "2026-12-13",
    "hash": "12ef9bb2e0945cc04149e6bba5877a1a9922e22f514affade3b322426e81e9e0",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "source": "AECF (Africa Enterprise Challenge Fund)"
   },
   "wl-5b39c63baa32": {
@@ -3120,7 +3177,7 @@
    "enriched": "ai",
    "first_seen": "2026-12-13",
    "hash": "c189681e6cc4a248b7c46f2b5dd433b2b11adacb3c3d2aa88dea0a4716e4e061",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "source": "Ventures Platform"
   },
   "wl-60c6642873cf": {
@@ -3128,7 +3185,7 @@
    "enriched": "ai",
    "first_seen": "2026-12-13",
    "hash": "e566208549cfdd5a44788de609fa2db7551dafbe26aa2af0021b0d3a1a29c9bc",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "source": "Seedstars programs"
   },
   "wl-6987835a096f": {
@@ -3136,7 +3193,7 @@
    "enriched": "rules",
    "first_seen": "2026-12-13",
    "hash": "6ec88cc5d5ab9d089f0ff37bb776060e822cf0b3f91ebe769d9e4b559d1d8640",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "source": "Hult Prize"
   },
   "wl-73845ffe968c": {
@@ -3144,7 +3201,7 @@
    "enriched": "rules",
    "first_seen": "2026-12-13",
    "hash": "3e4625c8f7c1fa1836c6eb97f9018b69f6317db93e37d7fcb50530938f5981cc",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "source": "African Women's Development Fund"
   },
   "wl-77b72f8382f4": {
@@ -3152,7 +3209,7 @@
    "enriched": "rules",
    "first_seen": "2026-12-13",
    "hash": "2ecc6f6166b2340ef504e06b6258cfe4d9d800a897cd345e59e0be3715b0c140",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "source": "African Culture Fund"
   },
   "wl-7ea5bea35e8a": {
@@ -3160,7 +3217,7 @@
    "enriched": "ai",
    "first_seen": "2026-12-13",
    "hash": "631dec15c624c616a4db7af6a3531ffe86c4aafb2046faf43f5bab01f4fece62",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "source": "Mastercard Foundation"
   },
   "wl-838ec2ed190e": {
@@ -3168,7 +3225,7 @@
    "enriched": "ai",
    "first_seen": "2026-12-13",
    "hash": "14a5e3a0002457460c1faf7a4a978936fd207d27756afa855793f92abe205e45",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "source": "Founders Factory Africa"
   },
   "wl-9d9eb9758b75": {
@@ -3176,7 +3233,7 @@
    "enriched": "rules",
    "first_seen": "2026-12-13",
    "hash": "dc7520320e0ca1e283dd3768a38bad03702b5ebaa53269dce5d9ec6d94f598b7",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "source": "Bank of Industry"
   },
   "wl-a8be5fa1ed37": {
@@ -3184,7 +3241,7 @@
    "enriched": "ai",
    "first_seen": "2026-12-13",
    "hash": "c35e3573505eb3936685ae44db4192c29f3f8155e95d8ae2812f586074d7f9dc",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "source": "African Academy of Sciences"
   },
   "wl-a90aa7c61e9c": {
@@ -3192,14 +3249,14 @@
    "enriched": "rules",
    "first_seen": "2026-12-13",
    "hash": "7292fd29aa531ed610bf3b9546e736faedd3c57b2db7f107ad62f77b44d55484",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "source": "Echoing Green Fellowship"
   },
   "wl-b411c5d834ca": {
    "enriched": "rules",
    "first_seen": "2026-12-13",
    "hash": "7f8130fb8f699e6663b3ed296db2526541eb97ad7ae3688e91301b1c055ca7cf",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "source": "Y Combinator"
   },
   "wl-b47f41197c75": {
@@ -3207,14 +3264,14 @@
    "enriched": "rules",
    "first_seen": "2026-12-13",
    "hash": "b70f727c0024ab705c06130ed869422e041d69e28d947a6bc77b7b66af1f5727",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "source": "Africa's Business Heroes"
   },
   "wl-bd6b2e51aebb": {
    "enriched": "ai",
    "first_seen": "2026-12-13",
    "hash": "a1ece3ff48fad5bf7da6ed8c386969d6016b70bb294a6a83de3a2ebdcb7e814d",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "source": "Nigeria Startup Act portal"
   },
   "wl-ca128ae07f02": {
@@ -3222,7 +3279,7 @@
    "enriched": "ai",
    "first_seen": "2026-12-13",
    "hash": "cb2f49619b7871f85370e63d9e7d56baf9a07cae55ae71c67be2f86296c79a5a",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "source": "Meltwater Entrepreneurial School of Technology (MEST)"
   },
   "wl-cfd95a9baeda": {
@@ -3230,7 +3287,7 @@
    "enriched": "ai",
    "first_seen": "2026-12-13",
    "hash": "1a9414db7aa298b0700ad2c9ce8d1b94fa73213eeb36c6e155a5dde54f371d9e",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "source": "Federal Ministry of Communications, Innovation and Digital Economy"
   },
   "wl-d1815c95afeb": {
@@ -3238,7 +3295,7 @@
    "enriched": "rules",
    "first_seen": "2026-12-13",
    "hash": "559c749802959027a69bccf7154d6dffe5e6f53342a3e3f8ec5e17c91c087913",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "source": "Catalyst Fund"
   },
   "wl-e65939abe382": {
@@ -3246,7 +3303,7 @@
    "enriched": "ai",
    "first_seen": "2026-12-13",
    "hash": "70ce29d45b0ac22d5fe52e59e280e17397ff9a41087ae4ab1718abff83a883c5",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "source": "Gates Foundation Grand Challenges"
   },
   "wl-e853bac92cfa": {
@@ -3254,7 +3311,7 @@
    "enriched": "rules",
    "first_seen": "2026-12-13",
    "hash": "d3d491247b87e575d5163e08ed34b179f7184d65a0a883c4421f33aad383c3e6",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "source": "Chevening"
   },
   "wl-f2a9154455f2": {
@@ -3262,14 +3319,14 @@
    "enriched": "rules",
    "first_seen": "2026-12-13",
    "hash": "28860c85a1cf37e2b9483163592757b161d021fa4754fbccdb9f440993dafcb0",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "source": "Ashoka Nigeria"
   },
   "wl-f4a1f59d22b8": {
    "enriched": "ai",
    "first_seen": "2026-12-13",
    "hash": "ae95a068a877234e6f7dd2e553589947fe1cefcfee34287613f118e8d4d12784",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "source": "Tony Elumelu Foundation – TEF Entrepreneurship Programme"
   },
   "wl-f6f50d7b09df": {
@@ -3277,7 +3334,7 @@
    "enriched": "rules",
    "first_seen": "2026-12-13",
    "hash": "32651e56a07ab09add0a4ae6c07477f747c6940a263bd00fb7271040cd371465",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "source": "UNICEF Venture Fund"
   },
   "wl-fa8d8c6de32a": {
@@ -3285,7 +3342,7 @@
    "enriched": "rules",
    "first_seen": "2026-12-13",
    "hash": "557b7c1ade3061f76c53b6da69c172f90fa52b95aba3b457f46f6f843bf624fe",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "source": "Global Innovation Fund"
   },
   "wl-fe97d77b61c9": {
@@ -3293,7 +3350,7 @@
    "enriched": "rules",
    "first_seen": "2026-12-13",
    "hash": "2b632414d50bd3bfb31a6e38e0b69e0004de88445f378a24abe9ba0aca266efd",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "source": "TETFund"
   }
  },

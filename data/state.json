@@ -2526,6 +2526,13 @@
    "last_seen": "2026-12-23",
    "source": "Opportunity Desk"
   },
+  "rss-1699c5a35427": {
+   "enriched": "rules",
+   "first_seen": "2026-12-26",
+   "hash": "5f64567107a3353e0d40f1a6002f7a1b23a2eaba92499900beb054071f0fd57c",
+   "last_seen": "2026-12-26",
+   "source": "Opportunities for Africans"
+  },
   "rss-1a88653844a4": {
    "enriched": "rules",
    "first_seen": "2026-12-22",
@@ -2563,7 +2570,7 @@
    "source": "Opportunity Desk"
   },
   "rss-21c00cc1004e": {
-   "enriched": "ai",
+   "enriched": "rules",
    "first_seen": "2026-12-25",
    "hash": "033d940e5b6cb4ee90e5be3fb16000844e18a065d3d067244bf1f88fd77fa296",
    "last_seen": "2026-12-26",
@@ -3169,7 +3176,7 @@
    "enriched": "ai",
    "first_seen": "2026-12-13",
    "hash": "12ef9bb2e0945cc04149e6bba5877a1a9922e22f514affade3b322426e81e9e0",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "source": "AECF (Africa Enterprise Challenge Fund)"
   },
   "wl-5b39c63baa32": {

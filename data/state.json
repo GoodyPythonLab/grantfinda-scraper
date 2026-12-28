@@ -2526,6 +2526,13 @@
    "last_seen": "2026-12-23",
    "source": "Opportunity Desk"
   },
+  "rss-15798a4e5714": {
+   "enriched": "rules",
+   "first_seen": "2026-12-28",
+   "hash": "328ecf33dfebecd60eb7c8350835d1307f581366cb4858e7c9e4d6ff2dd956cd",
+   "last_seen": "2026-12-28",
+   "source": "Opportunity Desk"
+  },
   "rss-1699c5a35427": {
    "enriched": "rules",
    "first_seen": "2026-12-26",
@@ -2534,7 +2541,6 @@
    "source": "Opportunities for Africans"
   },
   "rss-17a7399951ba": {
-   "dropped": "not open to Nigerians",
    "enriched": "rules",
    "first_seen": "2026-12-27",
    "hash": "f121f88a837bbd50fff2b34b5654689a3a1f66d43bb0565285eb2ab4e62c8a75",
@@ -2700,6 +2706,13 @@
    "last_seen": "2026-12-14",
    "source": "Opportunity Desk"
   },
+  "rss-54b8d53a5245": {
+   "enriched": "rules",
+   "first_seen": "2026-12-28",
+   "hash": "0f48629f9410eddd103f014c4f041866bc999916ee9cfa345d70cfbc4d22de35",
+   "last_seen": "2026-12-28",
+   "source": "Opportunity Desk"
+  },
   "rss-55ae3b3ad98e": {
    "enriched": "rules",
    "first_seen": "2026-12-25",
@@ -2712,6 +2725,13 @@
    "first_seen": "2026-12-13",
    "hash": "25075da40bb4e703021f82823bffb71b1b5b14d9be56be9adea2bcc53ce62ee9",
    "last_seen": "2026-12-14",
+   "source": "Opportunity Desk"
+  },
+  "rss-56f7c70dbc5f": {
+   "enriched": "rules",
+   "first_seen": "2026-12-28",
+   "hash": "bbb0853225a60fcbe63cfa405aa73ad41a7b1cd4d0b19747bbf539a2ca1bf454",
+   "last_seen": "2026-12-28",
    "source": "Opportunity Desk"
   },
   "rss-5da90f853aab": {
@@ -2938,6 +2958,14 @@
    "first_seen": "2026-12-22",
    "hash": "e07d669e7d0656fdbad49021e6155f405f33cd2f1082eb23ddf756c119086572",
    "last_seen": "2026-12-24",
+   "source": "Opportunity Desk"
+  },
+  "rss-c526b7604f41": {
+   "dropped": "not open to Nigerians",
+   "enriched": "rules",
+   "first_seen": "2026-12-28",
+   "hash": "38d3b4817547683163778f5e81d47f9382d821e1775662b4159f9437cc99bac8",
+   "last_seen": "2026-12-28",
    "source": "Opportunity Desk"
   },
   "rss-c73210b2dfb1": {
@@ -3213,7 +3241,7 @@
   },
   "wl-73845ffe968c": {
    "dropped": "deadline passed",
-   "enriched": "rules",
+   "enriched": "ai",
    "first_seen": "2026-12-13",
    "hash": "3e4625c8f7c1fa1836c6eb97f9018b69f6317db93e37d7fcb50530938f5981cc",
    "last_seen": "2026-12-28",
@@ -3252,8 +3280,8 @@
    "source": "Bank of Industry"
   },
   "wl-a8be5fa1ed37": {
-   "dropped": "rules: no open call detected on page",
-   "enriched": "rules",
+   "dropped": "AI: no open funding call on this page",
+   "enriched": "ai",
    "first_seen": "2026-12-13",
    "hash": "90a4788df943ae8d2f9f7fbaaf9b61d680ac2214a34ec95e2ac71294803e1bf9",
    "last_seen": "2026-12-28",
@@ -3275,8 +3303,7 @@
    "source": "Y Combinator"
   },
   "wl-b47f41197c75": {
-   "dropped": "rules: no open call detected on page",
-   "enriched": "rules",
+   "enriched": "ai",
    "first_seen": "2026-12-13",
    "hash": "b70f727c0024ab705c06130ed869422e041d69e28d947a6bc77b7b66af1f5727",
    "last_seen": "2026-12-28",
@@ -3330,8 +3357,7 @@
    "source": "Chevening"
   },
   "wl-f2a9154455f2": {
-   "dropped": "rules: no open call detected on page",
-   "enriched": "rules",
+   "enriched": "ai",
    "first_seen": "2026-12-13",
    "hash": "28860c85a1cf37e2b9483163592757b161d021fa4754fbccdb9f440993dafcb0",
    "last_seen": "2026-12-28",

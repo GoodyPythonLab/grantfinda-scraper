@@ -40,6 +40,14 @@
    "last_seen": "2026-12-29",
    "source": "EU Funding & Tenders"
   },
+  "eu-CREA-CULT-2024-MME": {
+   "dropped": "no participation route for Nigerian/African organisations",
+   "enriched": "source",
+   "first_seen": "2026-12-29",
+   "hash": "29e715877a4a041a10fc334040c8385971a94aa6819bb7b9a9430d2179cd2d2c",
+   "last_seen": "2026-12-29",
+   "source": "EU Funding & Tenders"
+  },
   "eu-CREA-CULT-2025-COOP-UA-1": {
    "dropped": "no participation route for Nigerian/African organisations",
    "enriched": "source",
@@ -248,7 +256,7 @@
    "source": "EU Funding & Tenders"
   },
   "eu-ERASMUS-EDU-2027-CBHE-CROSS-REGIONAL": {
-   "enriched": "rules",
+   "enriched": "ai",
    "first_seen": "2026-12-13",
    "hash": "87b84bda39112deb9a739a4b7a8ccbac7ea86b2b45857ee329f1388b475197d8",
    "last_seen": "2026-12-29",
@@ -327,7 +335,7 @@
    "source": "EU Funding & Tenders"
   },
   "eu-ERASMUS-EDU-2027-CBHE-REGION-9": {
-   "enriched": "rules",
+   "enriched": "ai",
    "first_seen": "2026-12-13",
    "hash": "8be88058ab54b70faac1dc2d00199df74dc2bb4721dbbddcad803abb91f06105",
    "last_seen": "2026-12-29",
@@ -2521,6 +2529,22 @@
    "last_seen": "2026-12-22",
    "source": "Opportunities for Africans"
   },
+  "rss-0dd60369ca3b": {
+   "dropped": "not open to Nigerians",
+   "enriched": "ai",
+   "first_seen": "2026-12-29",
+   "hash": "a0a86463d2cf87db94f89c1aea5828c073f4200cc278a9b903be0dcb62a7b0cb",
+   "last_seen": "2026-12-29",
+   "source": "Opportunity Desk"
+  },
+  "rss-0f5f9389c660": {
+   "dropped": "not open to Nigerians",
+   "enriched": "ai",
+   "first_seen": "2026-12-29",
+   "hash": "fafbd403969d946bcfba24da30e19cb13dddc6884337070666b3d67826ac20b2",
+   "last_seen": "2026-12-29",
+   "source": "Opportunity Desk"
+  },
   "rss-11227675c97b": {
    "enriched": "ai",
    "first_seen": "2026-12-25",
@@ -2550,14 +2574,14 @@
    "source": "Opportunity Desk"
   },
   "rss-1699c5a35427": {
-   "enriched": "rules",
+   "enriched": "ai",
    "first_seen": "2026-12-26",
    "hash": "5f64567107a3353e0d40f1a6002f7a1b23a2eaba92499900beb054071f0fd57c",
    "last_seen": "2026-12-29",
    "source": "Opportunities for Africans"
   },
   "rss-17a7399951ba": {
-   "enriched": "rules",
+   "enriched": "ai",
    "first_seen": "2026-12-27",
    "hash": "f121f88a837bbd50fff2b34b5654689a3a1f66d43bb0565285eb2ab4e62c8a75",
    "last_seen": "2026-12-29",
@@ -2641,6 +2665,14 @@
    "last_seen": "2026-12-14",
    "source": "Opportunity Desk"
   },
+  "rss-3cf7812c9183": {
+   "dropped": "not open to Nigerians",
+   "enriched": "ai",
+   "first_seen": "2026-12-29",
+   "hash": "29072c22351acacd1c1c308ef229a2feed1fb07b42fbca861a68d7a500b462c0",
+   "last_seen": "2026-12-29",
+   "source": "Opportunity Desk"
+  },
   "rss-3ed9e8ddb2c1": {
    "enriched": "rules",
    "first_seen": "2026-12-24",
@@ -2714,6 +2746,13 @@
    "last_seen": "2026-12-15",
    "source": "Opportunity Desk"
   },
+  "rss-4fa9108cf388": {
+   "enriched": "ai",
+   "first_seen": "2026-12-29",
+   "hash": "19d617e3417b264ee6e37059a7daf91e518c1c8400c01342b965f41628ae1edc",
+   "last_seen": "2026-12-29",
+   "source": "Opportunity Desk"
+  },
   "rss-50dc9581dece": {
    "dropped": "job posting (official link is a careers site)",
    "enriched": "source",
@@ -2769,6 +2808,14 @@
    "enriched": "rules",
    "first_seen": "2026-12-25",
    "hash": "16131eb316f94fb3e54ce01ab7878f687b3bd6a7b6dfa9204aa14a94ec8606af",
+   "last_seen": "2026-12-29",
+   "source": "Opportunity Desk"
+  },
+  "rss-6f4687a4245b": {
+   "dropped": "job posting (official link is a careers site)",
+   "enriched": "source",
+   "first_seen": "2026-12-29",
+   "hash": "29583b7b36623a231c0ea0283ef9970691de11357f1e78ad63b57e915f272d94",
    "last_seen": "2026-12-29",
    "source": "Opportunity Desk"
   },
@@ -2961,6 +3008,13 @@
    "hash": "4803776059abcdab491432aca8801cdb3dc091fe327fb9bbd1f64c0b07c5639e",
    "last_seen": "2026-12-23",
    "source": "Opportunity Desk"
+  },
+  "rss-c03281b8bb54": {
+   "enriched": "ai",
+   "first_seen": "2026-12-29",
+   "hash": "15cabb29b6a80d3b64aa4c202bb7fa6d098cbbcdb8a4d1dc0cc7e0a720bdce25",
+   "last_seen": "2026-12-29",
+   "source": "Opportunities for Africans"
   },
   "rss-c2d607227114": {
    "enriched": "rules",
@@ -3217,7 +3271,8 @@
    "source": "FATE Foundation"
   },
   "wl-517b424521c6": {
-   "enriched": "rules",
+   "dropped": "not open to Nigerians",
+   "enriched": "ai",
    "first_seen": "2026-12-13",
    "hash": "6df2f30772108e2f912c177577aa729852e48e659c4f49652f67970f726dcd65",
    "last_seen": "2026-12-29",
@@ -3248,8 +3303,7 @@
    "source": "Seedstars programs"
   },
   "wl-6987835a096f": {
-   "dropped": "rules: no open call detected on page",
-   "enriched": "rules",
+   "enriched": "ai",
    "first_seen": "2026-12-13",
    "hash": "6ec88cc5d5ab9d089f0ff37bb776060e822cf0b3f91ebe769d9e4b559d1d8640",
    "last_seen": "2026-12-29",
@@ -3288,8 +3342,8 @@
    "source": "Founders Factory Africa"
   },
   "wl-9d9eb9758b75": {
-   "dropped": "rules: no open call detected on page",
-   "enriched": "rules",
+   "dropped": "AI: no open funding call on this page",
+   "enriched": "ai",
    "first_seen": "2026-12-13",
    "hash": "dc7520320e0ca1e283dd3768a38bad03702b5ebaa53269dce5d9ec6d94f598b7",
    "last_seen": "2026-12-29",
@@ -3304,15 +3358,15 @@
    "source": "African Academy of Sciences"
   },
   "wl-a90aa7c61e9c": {
-   "dropped": "rules: no open call detected on page",
-   "enriched": "rules",
+   "dropped": "AI: no open funding call on this page",
+   "enriched": "ai",
    "first_seen": "2026-12-13",
    "hash": "7292fd29aa531ed610bf3b9546e736faedd3c57b2db7f107ad62f77b44d55484",
    "last_seen": "2026-12-29",
    "source": "Echoing Green Fellowship"
   },
   "wl-b411c5d834ca": {
-   "enriched": "rules",
+   "enriched": "ai",
    "first_seen": "2026-12-13",
    "hash": "7f8130fb8f699e6663b3ed296db2526541eb97ad7ae3688e91301b1c055ca7cf",
    "last_seen": "2026-12-29",
@@ -3349,8 +3403,7 @@
    "source": "Federal Ministry of Communications, Innovation and Digital Economy"
   },
   "wl-d1815c95afeb": {
-   "dropped": "rules: no open call detected on page",
-   "enriched": "rules",
+   "enriched": "ai",
    "first_seen": "2026-12-13",
    "hash": "559c749802959027a69bccf7154d6dffe5e6f53342a3e3f8ec5e17c91c087913",
    "last_seen": "2026-12-29",
@@ -3395,16 +3448,16 @@
    "source": "UNICEF Venture Fund"
   },
   "wl-fa8d8c6de32a": {
-   "dropped": "rules: no open call detected on page",
-   "enriched": "rules",
+   "dropped": "AI: no open funding call on this page",
+   "enriched": "ai",
    "first_seen": "2026-12-13",
    "hash": "557b7c1ade3061f76c53b6da69c172f90fa52b95aba3b457f46f6f843bf624fe",
    "last_seen": "2026-12-29",
    "source": "Global Innovation Fund"
   },
   "wl-fe97d77b61c9": {
-   "dropped": "rules: no open call detected on page",
-   "enriched": "rules",
+   "dropped": "AI: no open funding call on this page",
+   "enriched": "ai",
    "first_seen": "2026-12-13",
    "hash": "2b632414d50bd3bfb31a6e38e0b69e0004de88445f378a24abe9ba0aca266efd",
    "last_seen": "2026-12-29",

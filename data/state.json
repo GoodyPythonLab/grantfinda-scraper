@@ -2777,6 +2777,13 @@
    "last_seen": "2026-12-14",
    "source": "Opportunity Desk"
   },
+  "rss-5301426064ad": {
+   "enriched": "rules",
+   "first_seen": "2026-12-30",
+   "hash": "730391d4cac955cb263a0b1cd11d61df649b4d28e7cfdd2bb5ce620743d484b7",
+   "last_seen": "2026-12-30",
+   "source": "Opportunities for Africans"
+  },
   "rss-54b8d53a5245": {
    "enriched": "rules",
    "first_seen": "2026-12-28",
@@ -2832,6 +2839,13 @@
    "enriched": "source",
    "first_seen": "2026-12-29",
    "hash": "29583b7b36623a231c0ea0283ef9970691de11357f1e78ad63b57e915f272d94",
+   "last_seen": "2026-12-30",
+   "source": "Opportunity Desk"
+  },
+  "rss-6f7437905c04": {
+   "enriched": "rules",
+   "first_seen": "2026-12-30",
+   "hash": "dfeab1839dcda4d82d7a0e364695be36cceb3410a79d1c7ed7d6d903299bdf0e",
    "last_seen": "2026-12-30",
    "source": "Opportunity Desk"
   },
@@ -2892,6 +2906,13 @@
    "hash": "7ad614b4e4f550e50df96261e7fc90ec035d02076da1303d9b81c35e5320cedd",
    "last_seen": "2026-12-24",
    "source": "Opportunity Desk"
+  },
+  "rss-899861024720": {
+   "enriched": "rules",
+   "first_seen": "2026-12-30",
+   "hash": "60d0aa85e9e29c5b4e190a21b04368aa0b7f8f1ac31e5757069b1107b26fdedb",
+   "last_seen": "2026-12-30",
+   "source": "Opportunities for Africans"
   },
   "rss-8ab20b9205a9": {
    "dropped": "not open to Nigerians",
@@ -3030,6 +3051,13 @@
    "first_seen": "2026-12-15",
    "hash": "f8c6509b73fbbde9458832fcb67a0523997f92bd6a2418b7f82603352266809f",
    "last_seen": "2026-12-15",
+   "source": "Opportunity Desk"
+  },
+  "rss-be1420725426": {
+   "enriched": "rules",
+   "first_seen": "2026-12-30",
+   "hash": "17087d7f0d0ad96f770f72f085c90fed230b6dfa17ef18a8d9dabf9e6d7553a3",
+   "last_seen": "2026-12-30",
    "source": "Opportunity Desk"
   },
   "rss-bebc3ea4608e": {
@@ -3192,11 +3220,10 @@
    "source": "Opportunity Desk"
   },
   "wl-01641d049522": {
-   "dropped": "rules: no open call detected on page",
-   "enriched": "rules",
+   "enriched": "ai",
    "first_seen": "2026-12-16",
    "hash": "cd85b7e24c2f2c9b35198964af6fb76ce13d512ced5c14bdc515d0f94ad3004c",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-30",
    "source": "WFP Innovation Accelerator"
   },
   "wl-02589a6e82a5": {
@@ -3231,10 +3258,10 @@
    "source": "Orange Corners Nigeria"
   },
   "wl-17866864bb31": {
-   "enriched": "rules",
+   "enriched": "ai",
    "first_seen": "2026-12-16",
    "hash": "b5b2fbf727382403c6a4ce2ef1db1578ebeb56df34dafd2bac4e4b6c91a43226",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-30",
    "source": "GSMA Innovation Fund"
   },
   "wl-1fa37813e84a": {
@@ -3456,8 +3483,7 @@
    "source": "Gates Foundation Grand Challenges"
   },
   "wl-e853bac92cfa": {
-   "dropped": "rules: no open call detected on page",
-   "enriched": "rules",
+   "enriched": "ai",
    "first_seen": "2026-12-13",
    "hash": "d3d491247b87e575d5163e08ed34b179f7184d65a0a883c4421f33aad383c3e6",
    "last_seen": "2026-12-30",
@@ -3478,8 +3504,7 @@
    "source": "Tony Elumelu Foundation – TEF Entrepreneurship Programme"
   },
   "wl-f6f50d7b09df": {
-   "dropped": "rules: no open call detected on page",
-   "enriched": "rules",
+   "enriched": "ai",
    "first_seen": "2026-12-13",
    "hash": "32651e56a07ab09add0a4ae6c07477f747c6940a263bd00fb7271040cd371465",
    "last_seen": "2026-12-30",

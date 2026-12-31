@@ -1571,7 +1571,7 @@
   },
   "eu-HORIZON-JU-GH-EDCTP3-2023-01-03": {
    "dropped": "deadline passed",
-   "enriched": "rules",
+   "enriched": "ai",
    "first_seen": "2026-12-13",
    "hash": "d924730727ac58d1b88b540b7ca65d69a2fa882c9db9d3c491cfd9054a64ae7b",
    "last_seen": "2026-12-31",
@@ -1587,7 +1587,7 @@
   },
   "eu-HORIZON-JU-GH-EDCTP3-2023-01-05": {
    "dropped": "deadline passed",
-   "enriched": "rules",
+   "enriched": "ai",
    "first_seen": "2026-12-13",
    "hash": "151d49a232e727314a4d9074ff41b06af57123ec93058aab390b882f34265a18",
    "last_seen": "2026-12-31",
@@ -1595,7 +1595,7 @@
   },
   "eu-HORIZON-JU-GH-EDCTP3-2023-02-01-two-stage": {
    "dropped": "deadline passed",
-   "enriched": "rules",
+   "enriched": "ai",
    "first_seen": "2026-12-13",
    "hash": "91da066711602f95ae9276bdf2acc930b3a4718e298072ddd05b0eaacd2f46a4",
    "last_seen": "2026-12-31",
@@ -1603,7 +1603,7 @@
   },
   "eu-HORIZON-JU-GH-EDCTP3-2023-02-02-two-stage": {
    "dropped": "deadline passed",
-   "enriched": "rules",
+   "enriched": "ai",
    "first_seen": "2026-12-13",
    "hash": "20d000439d6053bbd94b8529be73263babffb5ddf76357d9b533972a7df665af",
    "last_seen": "2026-12-31",
@@ -1619,7 +1619,7 @@
   },
   "eu-HORIZON-MISS-2023-OCEAN-SOIL-01-01": {
    "dropped": "deadline passed",
-   "enriched": "rules",
+   "enriched": "ai",
    "first_seen": "2026-12-13",
    "hash": "7bc143d065fed5f3566c0294b2ec968265d2f98eabcd06ca9aa4d7931ec92123",
    "last_seen": "2026-12-31",
@@ -1779,14 +1779,14 @@
   },
   "eu-NDICI-2023-MOBAF": {
    "dropped": "deadline passed",
-   "enriched": "rules",
+   "enriched": "ai",
    "first_seen": "2026-12-13",
    "hash": "2a0140fcc4526316c513f301879feb73ac70c9e8c590456018d88267a062f827",
    "last_seen": "2026-12-31",
    "source": "EU Funding & Tenders"
   },
   "eu-NDICI-2026-MOBAF": {
-   "enriched": "rules",
+   "enriched": "ai",
    "first_seen": "2026-12-13",
    "hash": "bb5430f38b15c8d4c03675def3efb4def7408c99f2c0bf4ceab32ec1964b1133",
    "last_seen": "2026-12-31",
@@ -2517,6 +2517,13 @@
    "last_seen": "2026-12-31",
    "source": "Grants.gov"
   },
+  "rss-0230f3a0f0d2": {
+   "enriched": "rules",
+   "first_seen": "2026-12-31",
+   "hash": "785bc0be57c4fa2c6365d442712d00be5d63ac1f3c00d6a1b2f704e443450b16",
+   "last_seen": "2026-12-31",
+   "source": "Opportunity Desk"
+  },
   "rss-0343d65202af": {
    "enriched": "ai",
    "first_seen": "2026-12-18",
@@ -2529,6 +2536,14 @@
    "first_seen": "2026-12-18",
    "hash": "2ce286a2a4fe053a16f48b863a06ee2e5774369bd503c883d7b2ed2553df1488",
    "last_seen": "2026-12-21",
+   "source": "Opportunity Desk"
+  },
+  "rss-098ab2c87267": {
+   "dropped": "not open to Nigerians",
+   "enriched": "rules",
+   "first_seen": "2026-12-31",
+   "hash": "719e9583d0992b4c568518822394408e85894e67cd752356d86e6b94c684caa6",
+   "last_seen": "2026-12-31",
    "source": "Opportunity Desk"
   },
   "rss-0c77429c7dd0": {
@@ -2820,6 +2835,14 @@
    "last_seen": "2026-12-17",
    "source": "Opportunity Desk"
   },
+  "rss-5f8eb2fd3fd0": {
+   "dropped": "not open to Nigerians",
+   "enriched": "rules",
+   "first_seen": "2026-12-31",
+   "hash": "83298edb603fd6d62c9eb8985627034630089c81593d18160b0c8ca61b2d3511",
+   "last_seen": "2026-12-31",
+   "source": "Opportunities for Africans"
+  },
   "rss-6607eeab002c": {
    "enriched": "ai",
    "first_seen": "2026-12-13",
@@ -2827,12 +2850,27 @@
    "last_seen": "2026-12-15",
    "source": "Opportunities for Africans"
   },
+  "rss-692262719c24": {
+   "enriched": "rules",
+   "first_seen": "2026-12-31",
+   "hash": "7acfcc7d97fd7a4f20b79d07411471b947b6422866d298e489e1f0de142ad1fa",
+   "last_seen": "2026-12-31",
+   "source": "Opportunity Desk"
+  },
   "rss-6a7fd4c26e46": {
    "enriched": "rules",
    "first_seen": "2026-12-25",
    "hash": "16131eb316f94fb3e54ce01ab7878f687b3bd6a7b6dfa9204aa14a94ec8606af",
    "last_seen": "2026-12-29",
    "source": "Opportunity Desk"
+  },
+  "rss-6dab77cef452": {
+   "dropped": "not open to Nigerians",
+   "enriched": "rules",
+   "first_seen": "2026-12-31",
+   "hash": "d184855215e87f514e9851e4473d8c6d0e1644112071a739c4c9cf1a3b18b82b",
+   "last_seen": "2026-12-31",
+   "source": "Opportunities for Africans"
   },
   "rss-6f4687a4245b": {
    "dropped": "job posting (official link is a careers site)",
@@ -2899,6 +2937,14 @@
    "last_seen": "2026-12-16",
    "source": "Opportunity Desk"
   },
+  "rss-80d2b8e0f0e9": {
+   "dropped": "not open to Nigerians",
+   "enriched": "ai",
+   "first_seen": "2026-12-31",
+   "hash": "22110cd785cfd02b9a72fdf3d2d942f340382639162c6883d51096609488b120",
+   "last_seen": "2026-12-31",
+   "source": "Opportunity Desk"
+  },
   "rss-890936a92693": {
    "dropped": "not open to Nigerians",
    "enriched": "rules",
@@ -2908,7 +2954,7 @@
    "source": "Opportunity Desk"
   },
   "rss-899861024720": {
-   "enriched": "rules",
+   "enriched": "ai",
    "first_seen": "2026-12-30",
    "hash": "60d0aa85e9e29c5b4e190a21b04368aa0b7f8f1ac31e5757069b1107b26fdedb",
    "last_seen": "2026-12-31",
@@ -2964,6 +3010,13 @@
    "hash": "b1e5aca6813c1efded0481754d5cc94976c17b8145a62acefa64a3426cbd7dcb",
    "last_seen": "2026-12-15",
    "source": "Opportunity Desk"
+  },
+  "rss-9ddbc0c0ab9f": {
+   "enriched": "ai",
+   "first_seen": "2026-12-31",
+   "hash": "f45e70845b3b835beeb66018ea55ccfe5a0faf5f171c15720d5b54e1ada37e2f",
+   "last_seen": "2026-12-31",
+   "source": "Opportunities for Africans"
   },
   "rss-a4ddf310a214": {
    "dropped": "not open to Nigerians",
@@ -3029,6 +3082,13 @@
    "first_seen": "2026-12-24",
    "hash": "ad9acf79a8aa855316fc6d8ed8f0d4886aa4ddeb2bbd7cb3fd3a0cc8d80c0f96",
    "last_seen": "2026-12-24",
+   "source": "Opportunity Desk"
+  },
+  "rss-b65c17358064": {
+   "enriched": "ai",
+   "first_seen": "2026-12-31",
+   "hash": "3f75fe6fc7f14ef794b1e421b5ac5705b465ee0504bb757fed8d8f2617a80377",
+   "last_seen": "2026-12-31",
    "source": "Opportunity Desk"
   },
   "rss-b7d017434660": {
@@ -3146,6 +3206,13 @@
    "first_seen": "2026-12-18",
    "hash": "82b359656ec27d35882d9f56252c92d7a93416b0b6a87a8506f950b938375711",
    "last_seen": "2026-12-21",
+   "source": "Opportunity Desk"
+  },
+  "rss-dee285497417": {
+   "enriched": "ai",
+   "first_seen": "2026-12-31",
+   "hash": "a8ea6dc043fbb879c1f95b3db810bbeb66fda400264bfe642bf4e3ca3e42e20f",
+   "last_seen": "2026-12-31",
    "source": "Opportunity Desk"
   },
   "rss-df8bd740ddd1": {
@@ -3273,9 +3340,9 @@
    "source": "NIRSAL"
   },
   "wl-2296638d9cd9": {
-   "enriched": "ai",
+   "enriched": "rules",
    "first_seen": "2026-12-13",
-   "hash": "967cf79ab298a26426f3bf8bd594ebb49ce0534888617207720a354c07e082fa",
+   "hash": "c2db723c5c1a5b575ece0b56e600f2b65019ab86e303924cdbd16f289ae83a77",
    "last_seen": "2026-12-31",
    "source": "Wellcome funding schemes"
   },
